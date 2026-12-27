@@ -1,0 +1,22 @@
+M5 固定门店每日总量的 Poisson 混合预测
+
+沿用 requirements.txt 和现有 M5 工作区，使用已锁定的 boosting-rounds
+预测、round02、snapshot-replacement 与第一轮 Kaggle 回执。--outputs 指向
+回执和提交 CSV 的所在目录。重新运行确认请使用新的 --out-dir。
+
+python audit_boosting_reversal.py --out outputs/M5-boosting-reversal-audit.json
+python run_store_day_mix.py freeze --outputs outputs
+python run_store_day_mix.py confirm --outputs outputs
+
+冻结前使用已有的四窗做回溯诊断。冻结后，只在 2013-04-29 至 2013-05-26
+对全近期 100 轮及所选搭配评分。对照和候选从一次 200 轮训练取得。对每家
+门店、每个预测日，先将 200 轮的单品预测归一化为份额，再乘 100 轮的门店
+总量。逐行预测和哈希先写入确认锁，再读取标签评分。
+
+确认通过后从 Kaggle 的原始五文件归档生成两个提交区块。
+
+python build_store_day_mix_submission.py --outputs outputs --out-dir store-day-mix-submission
+
+validation 与 evaluation 分别只读取截至 d1913 和 d1941 的实际销量。公开
+区块的两个检查点与已评分压力窗逐值核对。最终 CSV 使用官方模板顺序和 28 列
+预测，回读后校验所有数值有限非负。manifest.json 记录归档及提交文件的哈希。

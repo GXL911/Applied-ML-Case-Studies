@@ -1,0 +1,119 @@
+{
+  "scope": "Attribution of frozen forecast changes in the development windows.",
+  "protocol_sha256": "9fa57a24e38c2e069c4be84742a10cc3ff0f42542f1e979508efeec8cd37395b",
+  "windows": [
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "score_gains_by_factor": {
+        "store_total": -0.0006308705794166036,
+        "department_share_within_store": -0.0012889540445790992,
+        "item_share_within_store_department": 0.0012807412882273606
+      },
+      "single_factor_gains": {
+        "store_total": -0.0007754294352250168,
+        "department_share_within_store": -0.0013708877879690107,
+        "item_share_within_store_department": 0.0012097066443966242
+      },
+      "scores_by_case": {
+        "000": 0.5008474089994103,
+        "100": 0.5016228384346353,
+        "010": 0.5022182967873793,
+        "001": 0.49963770235501365,
+        "110": 0.5028376503820898,
+        "101": 0.5002788541488425,
+        "011": 0.5009995627264235,
+        "111": 0.5014864923351786
+      }
+    },
+    {
+      "origin": 1577,
+      "dates": [
+        "2015-05-25",
+        "2015-06-21"
+      ],
+      "score_gains_by_factor": {
+        "store_total": 0.008551859814162677,
+        "department_share_within_store": -0.0008063471328202954,
+        "item_share_within_store_department": -0.0018045564756017374
+      },
+      "single_factor_gains": {
+        "store_total": 0.008494813877675367,
+        "department_share_within_store": -0.0008504286679941186,
+        "item_share_within_store_department": -0.0017951983876109967
+      },
+      "scores_by_case": {
+        "000": 0.7380086091595494,
+        "100": 0.729513795281874,
+        "010": 0.7388590378275435,
+        "001": 0.7398038075471604,
+        "110": 0.7302536417513034,
+        "101": 0.7313052907172494,
+        "011": 0.7406764620655458,
+        "111": 0.7320676529538087
+      }
+    },
+    {
+      "origin": 1605,
+      "dates": [
+        "2015-06-22",
+        "2015-07-19"
+      ],
+      "score_gains_by_factor": {
+        "store_total": 0.009226431787203651,
+        "department_share_within_store": -0.0012001080077040556,
+        "item_share_within_store_department": -0.0017465821463821991
+      },
+      "single_factor_gains": {
+        "store_total": 0.009212087230223376,
+        "department_share_within_store": -0.0011828789692912567,
+        "item_share_within_store_department": -0.001727890470054727
+      },
+      "scores_by_case": {
+        "000": 0.7292563840884663,
+        "100": 0.7200442968582429,
+        "010": 0.7304392630577575,
+        "001": 0.730984274558521,
+        "110": 0.7212112637855056,
+        "101": 0.7217592005620984,
+        "011": 0.7322173139523992,
+        "111": 0.7229766424553489
+      }
+    },
+    {
+      "origin": 1675,
+      "dates": [
+        "2015-08-31",
+        "2015-09-27"
+      ],
+      "score_gains_by_factor": {
+        "store_total": 0.0028607010072302375,
+        "department_share_within_store": 0.002883919059341822,
+        "item_share_within_store_department": -0.010603363378045683
+      },
+      "single_factor_gains": {
+        "store_total": 0.002534308124917062,
+        "department_share_within_store": 0.00254951858916308,
+        "item_share_within_store_department": -0.009844458369547504
+      },
+      "scores_by_case": {
+        "000": 0.6256310891113396,
+        "100": 0.6230967809864225,
+        "010": 0.6230815705221765,
+        "001": 0.6354755474808871,
+        "110": 0.6191291077266169,
+        "101": 0.6337096956426813,
+        "011": 0.6336784700027042,
+        "111": 0.6304898324228132
+      }
+    }
+  ],
+  "mean_gain_by_factor": {
+    "store_total": 0.00500203050729499,
+    "department_share_within_store": -0.00010287253144040709,
+    "item_share_within_store_department": -0.003218440177950565
+  }
+}

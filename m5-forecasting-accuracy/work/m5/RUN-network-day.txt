@@ -1,0 +1,23 @@
+M5 周内节奏快筛
+
+network_day_question.json 保存事前的问题、对照和判断门槛。
+三种方案沿用原日历提交版的逐店周总量和逐店逐日商品占比。
+对照包括扩大日历模型历史、按独立全网日历模型协调每天总量，
+以及两套预测固定各半。
+
+使用 Python 3.12 安装 requirements.txt。按 protocol.json 下载
+赛后归档到 data/m5.zip。用已有的 store-day-profiles 运行目录，
+所需文件是 development.json、development_predictions.npz、
+confirmation.json 和 confirmation_lock.json。也可按上一轮的
+M5-store-day-replay.zip 说明重算这些文件。
+
+把 M5-calendar-submission.csv 保存为
+calendar-submission-a/submission.csv。配套的 manifest.json
+已包含在本包的 calendar-submission-a 目录。
+
+python run_network_day.py develop
+python run_network_day.py confirm
+python run_network_gap_details.py
+
+前两项输出 network-day 下的开发和确认结果。第三项在已经评分的
+确认窗中把 WRMSSE 差异按预测日分摊，同各层分数对表。

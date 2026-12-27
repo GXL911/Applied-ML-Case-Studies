@@ -1,0 +1,56 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "retrieved_at_utc": "2026-11-28T19:45:53.495355+00:00",
+  "comparators": {
+    "E030_approval_availability": {
+      "submission_id": 59065835,
+      "public_auc": "0.79906",
+      "private_auc": "0.78941",
+      "receipt_sha256": "c4f5fbe246a522bfaff16d83884714fc24922bac2e4d2b985700f685e8a52a75"
+    },
+    "E030_K5_ORDER_equal_blend": {
+      "submission_id": 59066127,
+      "public_auc": "0.79771",
+      "private_auc": "0.79095",
+      "receipt_sha256": "5e7804840eb5819c018ad0ad1fee7d4c00fd7f7969ff61141e6e47f1c4a8ec0b"
+    }
+  },
+  "submissions": {
+    "E039_pos_remaining": {
+      "submission_id": 59067417,
+      "filename": "E039_pos_remaining.csv",
+      "description": "HCDR P6 E039 POS remaining 20261128T193914186921Z",
+      "submitted_at_utc": "2026-11-28T19:45:21.743000",
+      "rows": 48744,
+      "csv_sha256": "0ff6f41ef659273b8331f19fb7a9354abd58828ce9134537dbe108b4d2f80339",
+      "csv_bytes": 1328409,
+      "run_manifest_sha256": "49c4c686c9c9e41a435ca4f5e64100f7fae4e0bf03d362d9f299d61eb84baf59",
+      "public_auc": "0.79670",
+      "private_auc": "0.79164",
+      "comparator": "E030_approval_availability",
+      "delta_vs_comparator": {
+        "public_auc": "-0.00236",
+        "private_auc": "0.00223"
+      }
+    },
+    "E030_K5_ORDER_E018_fixed_blend": {
+      "submission_id": 59067424,
+      "filename": "E030_K5_ORDER_E018_fixed_blend.csv",
+      "description": "HCDR P6 E030 K5 E018 fixed blend 20261128T191916145780Z",
+      "submitted_at_utc": "2026-11-28T19:45:28.860000",
+      "rows": 48744,
+      "csv_sha256": "0e9f2df6106c9149f5e197fa6f36280ce73120dc0f1c9100b33009b9e63437e6",
+      "csv_bytes": 1327136,
+      "run_manifest_sha256": "f517fd37766bc3478d650a3eedb5b74476bcc2b022256421dc385ded43c7a547",
+      "public_auc": "0.79724",
+      "private_auc": "0.79085",
+      "comparator": "E030_K5_ORDER_equal_blend",
+      "delta_vs_comparator": {
+        "public_auc": "-0.00047",
+        "private_auc": "-0.00010"
+      }
+    }
+  }
+}

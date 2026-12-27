@@ -1,0 +1,18 @@
+{
+  "observation": "当前混合基线私榜 0.62908，门店每日总量仍有误差空间。",
+  "competing_explanations": "同名节日的门店效应可能跨年复用，也可能随同日事件、支付周期和需求状态变化。",
+  "baseline": "100 轮门店日总量和 200 轮店内商品份额。",
+  "change": "对未来已知的同名节日，按最近两次历史活动计算门店活动日销量对当地过去四次普通同星期几的中位数之比，再取两次比值的中位数。以当前基线对预测窗普通同星期几的中位数作为尺度，与原活动日预测等权混合。多事件同日按获支持的比值平均。按门店周归一化，店内商品份额沿用基线。",
+  "decision": "d1213 与 d1577 都改善，平均至少 0.005，且 d1605 最多退步 0.010，才去 d1675 确认；确认须至少改善 0.005。",
+  "primary_origins": [1213, 1577],
+  "stress_origin": 1605,
+  "confirmation_origin": 1675,
+  "confirmation_dates": ["2015-08-31", "2015-09-27"],
+  "confirmation_events": ["EidAlAdha", "LaborDay"],
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "minimum_confirmation_gain": 0.005,
+  "historical_occurrences": 2,
+  "ordinary_weekdays_before_each_occurrence": 4,
+  "event_adjustment_share": 0.5
+}

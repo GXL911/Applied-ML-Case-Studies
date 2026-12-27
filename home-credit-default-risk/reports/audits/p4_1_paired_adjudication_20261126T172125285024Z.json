@@ -1,0 +1,680 @@
+{
+  "status": "PAIRED_OOF_ADJUDICATION_COMPLETE_PENDING_REVIEW",
+  "run_id": "20261126T172125285024Z",
+  "validation_version": "HCDR-VAL-v1.0",
+  "data_version": "8d51d902f6cc3c0dd6e3b48378b7adc6afa8d3abfa98b17bd273d12ac3f9b654",
+  "scope": "within-labelled-distribution; conditional on frozen fold-trained OOF models",
+  "population": {
+    "rows": 246008,
+    "positive": 19860,
+    "negative": 226148,
+    "folds": [
+      {
+        "fold": 0,
+        "rows": 49202,
+        "positive": 3972
+      },
+      {
+        "fold": 1,
+        "rows": 49202,
+        "positive": 3972
+      },
+      {
+        "fold": 2,
+        "rows": 49202,
+        "positive": 3972
+      },
+      {
+        "fold": 3,
+        "rows": 49201,
+        "positive": 3972
+      },
+      {
+        "fold": 4,
+        "rows": 49201,
+        "positive": 3972
+      }
+    ]
+  },
+  "inputs": {
+    "p3c_summary": "reports\\audits\\p3c_temporal_summary.json",
+    "p3c_summary_sha256": "3dd250dd634d49f9d859d6e72a2ca19b9baeecda58e93b960960f91e6e947f5d",
+    "p3c_oof": "artifacts\\experiments\\P3C-20261125T131148990162Z\\oof.parquet",
+    "p3c_oof_sha256": "e50fcd10358d519e2804c840a265b20cb55efacdef0cd7cf39e67954f1210a07",
+    "p4_catxgb_summary": "reports\\audits\\p4_gpu_summary.json",
+    "p4_catxgb_summary_sha256": "8ca3421f7708f38b71c633bc923b50f9661eae80b49b24d29f82af948f46e83d",
+    "p4_catxgb_oof": "artifacts\\experiments\\P4-20261125T143940295466Z\\oof.parquet",
+    "p4_catxgb_oof_sha256": "de42540afdf8dad840269e4e3aeb0c95df872452ed44f35b3ce9023280344bc3",
+    "p4_lgbm_summary": "reports\\audits\\p4_gpu_lightgbm_summary.json",
+    "p4_lgbm_summary_sha256": "e3f4d4fef6a9a940bc78b24dad760e322aa801c635fc3eff8d438decb130760b",
+    "p4_lgbm_oof": "artifacts\\experiments\\P4-20261125T161030683544Z\\oof.parquet",
+    "p4_lgbm_oof_sha256": "b4e6d1efac6edb41da1deb3382654fee243efaaeebf3afec78b14bed462d113d",
+    "fold_assignments_sha256": "256b32981582892885ea82d405ee4fa80d0f221b21db6b3e445f92ac59805683"
+  },
+  "baseline": {
+    "experiment": "E015_recent",
+    "metrics": {
+      "roc_auc": 0.7852201550460917,
+      "average_precision": 0.2780008745829728,
+      "log_loss": 0.2377863615463183,
+      "brier": 0.06608116757372309
+    }
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 2026,
+    "resampling": "paired; stratified within fold x TARGET class"
+  },
+  "multiple_comparison_correction": "Holm across E018, E019 and E020 vs E015",
+  "numeric_precision_policy": {
+    "historical_fold_metric_replay": {
+      "E018_catboost_gpu": "float64",
+      "E019_xgboost_gpu": "float32",
+      "E020_lightgbm_gpu": "float64"
+    },
+    "canonical_statistical_analysis_dtype": "float64",
+    "metric_reconciliation_absolute_tolerance": 1e-12,
+    "pooled_metric_basis": "P4 pooled summaries are recomputed from the float64 OOF storage arrays; P4 fold_results are recomputed from the original model prediction dtype."
+  },
+  "candidates": {
+    "E018_catboost_gpu": {
+      "metrics": {
+        "roc_auc": 0.7842263722403287,
+        "average_precision": 0.27880433725633114,
+        "log_loss": 0.23795085546129954,
+        "brier": 0.06603139887255267
+      },
+      "delta_vs_reference": {
+        "roc_auc": -0.0009937828057630105,
+        "average_precision": 0.0008034626733583461,
+        "log_loss": 0.00016449391498124522,
+        "brier": -4.976870117041898e-05
+      },
+      "historical_fold_reconciliation": {
+        "status": "EXACT_MATCH",
+        "prediction_dtype": "float64",
+        "absolute_tolerance": 1e-12,
+        "basis": "Exact replay of all five saved P4 fold metrics across ROC-AUC, average precision, Log Loss and Brier using the original model prediction dtype."
+      },
+      "canonical_analysis": {
+        "prediction_dtype": "float64",
+        "scope": "pooled and fold-level comparative metrics and paired statistics"
+      },
+      "delong": {
+        "delta_auc": -0.0009937828057630105,
+        "standard_error": 0.000554731259392038,
+        "ci_95": [
+          -0.0020810360952699517,
+          9.347048374393077e-05
+        ],
+        "z_score": -1.7914671094110584,
+        "p_value_two_sided": 0.07321836807166655,
+        "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+        "p_value_holm": 0.1464367361433331
+      },
+      "bootstrap_auc": {
+        "replicates": 1000,
+        "seed": 2026,
+        "ci_95_percentile": [
+          -0.002123819991795195,
+          8.709414038417515e-05
+        ],
+        "probability_delta_positive": 0.035,
+        "bootstrap_delta_median": -0.0010052837093502132,
+        "resampling": "paired; stratified within frozen fold x TARGET class",
+        "scope": "conditional on existing fold-trained models; not retraining uncertainty"
+      },
+      "paired_log_loss": {
+        "delta_candidate_minus_reference": 0.00016449391498124164,
+        "standard_error": 0.00017751880124630833,
+        "ci_95_normal": [
+          -0.00018343654204024676,
+          0.0005124243720027301
+        ],
+        "fraction_rows_candidate_better": 0.38040632824948784,
+        "interpretation": "negative delta favours candidate"
+      },
+      "paired_brier": {
+        "delta_candidate_minus_reference": -4.9768701170417594e-05,
+        "standard_error": 4.82183623378175e-05,
+        "ci_95_normal": [
+          -0.00014427495474604246,
+          4.4737552405207266e-05
+        ],
+        "fraction_rows_candidate_better": 0.38040632824948784,
+        "interpretation": "negative delta favours candidate"
+      },
+      "prediction_similarity": {
+        "pearson": 0.9499606954259365,
+        "spearman": 0.9490071533960346,
+        "mean_absolute_probability_difference": 0.017301989053060213,
+        "median_absolute_probability_difference": 0.009226375854321855,
+        "p95_absolute_probability_difference": 0.06203302671547845
+      },
+      "fold_stability": {
+        "positive_auc_folds": 1,
+        "mean_fold_auc_delta": -0.000999531464032044,
+        "sd_fold_auc_delta": 0.0021169349068671604,
+        "fold_results": [
+          {
+            "fold": 0,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7859297694963573,
+              "average_precision": 0.28069690182166573,
+              "log_loss": 0.23743683838743176,
+              "brier": 0.0659427320021307
+            },
+            "candidate": {
+              "roc_auc": 0.7871882805996163,
+              "average_precision": 0.2826252441144526,
+              "log_loss": 0.23711082253628263,
+              "brier": 0.06584621117431091
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": 0.0012585111032590302,
+              "average_precision": 0.0019283422927868776,
+              "log_loss": -0.0003260158511491362,
+              "brier": -9.652082781978766e-05
+            }
+          },
+          {
+            "fold": 1,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7870199232344742,
+              "average_precision": 0.28123596135278967,
+              "log_loss": 0.23711631704426334,
+              "brier": 0.06596484878522904
+            },
+            "candidate": {
+              "roc_auc": 0.786503022817917,
+              "average_precision": 0.28274640155580233,
+              "log_loss": 0.2371757463759303,
+              "brier": 0.06585859905999487
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.0005169004165572755,
+              "average_precision": 0.001510440203012664,
+              "log_loss": 5.94293316669714e-05,
+              "brier": -0.00010624972523416709
+            }
+          },
+          {
+            "fold": 2,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.78108121542373,
+              "average_precision": 0.27425886624645435,
+              "log_loss": 0.23917470091177057,
+              "brier": 0.06634831815920418
+            },
+            "candidate": {
+              "roc_auc": 0.7806111384600449,
+              "average_precision": 0.2728772602761269,
+              "log_loss": 0.23917618890853184,
+              "brier": 0.06631574210969696
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.00047007696368506213,
+              "average_precision": -0.0013816059703274375,
+              "log_loss": 1.4879967612790868e-06,
+              "brier": -3.257604950722415e-05
+            }
+          },
+          {
+            "fold": 3,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7832962411246943,
+              "average_precision": 0.2702302463219194,
+              "log_loss": 0.23878210901265529,
+              "brier": 0.06637662733919235
+            },
+            "candidate": {
+              "roc_auc": 0.7825280289537874,
+              "average_precision": 0.2735471564509967,
+              "log_loss": 0.2386426388158602,
+              "brier": 0.06623231646319476
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.0007682121709069456,
+              "average_precision": 0.0033169101290773106,
+              "log_loss": -0.00013947019679508288,
+              "brier": -0.00014431087599758863
+            }
+          },
+          {
+            "fold": 4,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7888281992608855,
+              "average_precision": 0.2850714184231417,
+              "log_loss": 0.23642183488026314,
+              "brier": 0.06577331133090848
+            },
+            "candidate": {
+              "roc_auc": 0.7843272203886156,
+              "average_precision": 0.28385708596651843,
+              "log_loss": 0.23764888859267003,
+              "brier": 0.06590412705237025
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.004500978872269967,
+              "average_precision": -0.0012143324566232794,
+              "log_loss": 0.0012270537124068892,
+              "brier": 0.00013081572146177167
+            }
+          }
+        ]
+      }
+    },
+    "E019_xgboost_gpu": {
+      "metrics": {
+        "roc_auc": 0.7828955069099737,
+        "average_precision": 0.2752042117963925,
+        "log_loss": 0.23869197664285638,
+        "brier": 0.06623231948296018
+      },
+      "delta_vs_reference": {
+        "roc_auc": -0.0023246481361179905,
+        "average_precision": -0.002796662786580306,
+        "log_loss": 0.0009056150965380816,
+        "brier": 0.00015115190923709054
+      },
+      "historical_fold_reconciliation": {
+        "status": "EXACT_MATCH",
+        "prediction_dtype": "float32",
+        "absolute_tolerance": 1e-12,
+        "basis": "Exact replay of all five saved P4 fold metrics across ROC-AUC, average precision, Log Loss and Brier using the original model prediction dtype."
+      },
+      "canonical_analysis": {
+        "prediction_dtype": "float64",
+        "scope": "pooled and fold-level comparative metrics and paired statistics"
+      },
+      "delong": {
+        "delta_auc": -0.0023246481361179905,
+        "standard_error": 0.0004509537373677635,
+        "ci_95": [
+          -0.003208501220052541,
+          -0.0014407950521834398
+        ],
+        "z_score": -5.154959241910406,
+        "p_value_two_sided": 2.536861017874259e-07,
+        "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+        "p_value_holm": 7.610583053622777e-07
+      },
+      "bootstrap_auc": {
+        "replicates": 1000,
+        "seed": 2026,
+        "ci_95_percentile": [
+          -0.0032168105289346245,
+          -0.0014855092110450136
+        ],
+        "probability_delta_positive": 0.0,
+        "bootstrap_delta_median": -0.0022991649757082566,
+        "resampling": "paired; stratified within frozen fold x TARGET class",
+        "scope": "conditional on existing fold-trained models; not retraining uncertainty"
+      },
+      "paired_log_loss": {
+        "delta_candidate_minus_reference": 0.0009056150965380717,
+        "standard_error": 0.0001514758270464633,
+        "ci_95_normal": [
+          0.0006087279309985854,
+          0.001202502262077558
+        ],
+        "fraction_rows_candidate_better": 0.5881922539104419,
+        "interpretation": "negative delta favours candidate"
+      },
+      "paired_brier": {
+        "delta_candidate_minus_reference": 0.00015115190923709268,
+        "standard_error": 4.029585365158076e-05,
+        "ci_95_normal": [
+          7.217348735369757e-05,
+          0.0002301303311204878
+        ],
+        "fraction_rows_candidate_better": 0.5881922539104419,
+        "interpretation": "negative delta favours candidate"
+      },
+      "prediction_similarity": {
+        "pearson": 0.9658917226132137,
+        "spearman": 0.9667373458534201,
+        "mean_absolute_probability_difference": 0.013979973140886632,
+        "median_absolute_probability_difference": 0.006851990167356025,
+        "p95_absolute_probability_difference": 0.05252832992680521
+      },
+      "fold_stability": {
+        "positive_auc_folds": 0,
+        "mean_fold_auc_delta": -0.0023139564866466954,
+        "sd_fold_auc_delta": 0.0010772334908105369,
+        "fold_results": [
+          {
+            "fold": 0,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7859297694963573,
+              "average_precision": 0.28069690182166573,
+              "log_loss": 0.23743683838743176,
+              "brier": 0.0659427320021307
+            },
+            "candidate": {
+              "roc_auc": 0.7844124074134684,
+              "average_precision": 0.2799694109589097,
+              "log_loss": 0.23800230215158044,
+              "brier": 0.06598487005946066
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.0015173620828888845,
+              "average_precision": -0.0007274908627560306,
+              "log_loss": 0.000565463764148677,
+              "brier": 4.2138057329957346e-05
+            }
+          },
+          {
+            "fold": 1,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7870199232344742,
+              "average_precision": 0.28123596135278967,
+              "log_loss": 0.23711631704426334,
+              "brier": 0.06596484878522904
+            },
+            "candidate": {
+              "roc_auc": 0.7847063898984246,
+              "average_precision": 0.27770885255752487,
+              "log_loss": 0.23800381195575104,
+              "brier": 0.06613044056098426
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.002313533336049667,
+              "average_precision": -0.0035271087952647995,
+              "log_loss": 0.0008874949114877073,
+              "brier": 0.00016559177575521666
+            }
+          },
+          {
+            "fold": 2,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.78108121542373,
+              "average_precision": 0.27425886624645435,
+              "log_loss": 0.23917470091177057,
+              "brier": 0.06634831815920418
+            },
+            "candidate": {
+              "roc_auc": 0.7796622065268286,
+              "average_precision": 0.2704678452566076,
+              "log_loss": 0.23995080681323694,
+              "brier": 0.0665181001887914
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.0014190088969013859,
+              "average_precision": -0.0037910209898467384,
+              "log_loss": 0.0007761059014663729,
+              "brier": 0.0001697820295872149
+            }
+          },
+          {
+            "fold": 3,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7832962411246943,
+              "average_precision": 0.2702302463219194,
+              "log_loss": 0.23878210901265529,
+              "brier": 0.06637662733919235
+            },
+            "candidate": {
+              "roc_auc": 0.7810783373463679,
+              "average_precision": 0.268433083933908,
+              "log_loss": 0.23968885727825856,
+              "brier": 0.0664882328599228
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.0022179037783264244,
+              "average_precision": -0.001797162388011364,
+              "log_loss": 0.0009067482656032744,
+              "brier": 0.0001116055207304456
+            }
+          },
+          {
+            "fold": 4,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7888281992608855,
+              "average_precision": 0.2850714184231417,
+              "log_loss": 0.23642183488026314,
+              "brier": 0.06577331133090848
+            },
+            "candidate": {
+              "roc_auc": 0.7847262249218184,
+              "average_precision": 0.2817465403576398,
+              "log_loss": 0.2378141074342881,
+              "brier": 0.06603995503723421
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.004101974339067116,
+              "average_precision": -0.0033248780655019128,
+              "log_loss": 0.0013922725540249647,
+              "brier": 0.000266643706325731
+            }
+          }
+        ]
+      }
+    },
+    "E020_lightgbm_gpu": {
+      "metrics": {
+        "roc_auc": 0.7852998179626988,
+        "average_precision": 0.27843103359838545,
+        "log_loss": 0.23771524299095861,
+        "brier": 0.06606163108122153
+      },
+      "delta_vs_reference": {
+        "roc_auc": 7.96629166071039e-05,
+        "average_precision": 0.00043015901541265666,
+        "log_loss": -7.111855535968381e-05,
+        "brier": -1.953649250156786e-05
+      },
+      "historical_fold_reconciliation": {
+        "status": "EXACT_MATCH",
+        "prediction_dtype": "float64",
+        "absolute_tolerance": 1e-12,
+        "basis": "Exact replay of all five saved P4 fold metrics across ROC-AUC, average precision, Log Loss and Brier using the original model prediction dtype."
+      },
+      "canonical_analysis": {
+        "prediction_dtype": "float64",
+        "scope": "pooled and fold-level comparative metrics and paired statistics"
+      },
+      "delong": {
+        "delta_auc": 7.96629166071039e-05,
+        "standard_error": 0.0002734486429794622,
+        "ci_95": [
+          -0.0004562865752539935,
+          0.0006156124084682013
+        ],
+        "z_score": 0.29132679445436893,
+        "p_value_two_sided": 0.7708013967307641,
+        "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+        "p_value_holm": 0.7708013967307641
+      },
+      "bootstrap_auc": {
+        "replicates": 1000,
+        "seed": 2026,
+        "ci_95_percentile": [
+          -0.00043250300278368793,
+          0.000654577048136537
+        ],
+        "probability_delta_positive": 0.621,
+        "bootstrap_delta_median": 9.638469249367843e-05,
+        "resampling": "paired; stratified within frozen fold x TARGET class",
+        "scope": "conditional on existing fold-trained models; not retraining uncertainty"
+      },
+      "paired_log_loss": {
+        "delta_candidate_minus_reference": -7.111855535968794e-05,
+        "standard_error": 8.442468513101728e-05,
+        "ci_95_normal": [
+          -0.000236587897622616,
+          9.435078690324014e-05
+        ],
+        "fraction_rows_candidate_better": 0.5008211115085688,
+        "interpretation": "negative delta favours candidate"
+      },
+      "paired_brier": {
+        "delta_candidate_minus_reference": -1.953649250157246e-05,
+        "standard_error": 2.1954901552891363e-05,
+        "ci_95_normal": [
+          -6.256730882936204e-05,
+          2.3494323826217112e-05
+        ],
+        "fraction_rows_candidate_better": 0.5008211115085688,
+        "interpretation": "negative delta favours candidate"
+      },
+      "prediction_similarity": {
+        "pearson": 0.9894613039360673,
+        "spearman": 0.9872267659524451,
+        "mean_absolute_probability_difference": 0.007835833601561967,
+        "median_absolute_probability_difference": 0.003908059514717338,
+        "p95_absolute_probability_difference": 0.029225784620460084
+      },
+      "fold_stability": {
+        "positive_auc_folds": 3,
+        "mean_fold_auc_delta": 8.038424200806915e-05,
+        "sd_fold_auc_delta": 0.0003073992473471769,
+        "fold_results": [
+          {
+            "fold": 0,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7859297694963573,
+              "average_precision": 0.28069690182166573,
+              "log_loss": 0.23743683838743176,
+              "brier": 0.0659427320021307
+            },
+            "candidate": {
+              "roc_auc": 0.7863486367873813,
+              "average_precision": 0.2806564897298184,
+              "log_loss": 0.23721075686049134,
+              "brier": 0.06589640727731852
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": 0.00041886729102402764,
+              "average_precision": -4.041209184735273e-05,
+              "log_loss": -0.00022608152694042483,
+              "brier": -4.632472481218286e-05
+            }
+          },
+          {
+            "fold": 1,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7870199232344742,
+              "average_precision": 0.28123596135278967,
+              "log_loss": 0.23711631704426334,
+              "brier": 0.06596484878522904
+            },
+            "candidate": {
+              "roc_auc": 0.7869914740348034,
+              "average_precision": 0.28236387070493724,
+              "log_loss": 0.23705800609111205,
+              "brier": 0.065926347216335
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -2.844919967082138e-05,
+              "average_precision": 0.0011279093521475714,
+              "log_loss": -5.831095315128598e-05,
+              "brier": -3.850156889403933e-05
+            }
+          },
+          {
+            "fold": 2,
+            "rows": 49202,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.78108121542373,
+              "average_precision": 0.27425886624645435,
+              "log_loss": 0.23917470091177057,
+              "brier": 0.06634831815920418
+            },
+            "candidate": {
+              "roc_auc": 0.7806958849020303,
+              "average_precision": 0.2753056280663769,
+              "log_loss": 0.23925914894725794,
+              "brier": 0.0663479540762877
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": -0.000385330521699645,
+              "average_precision": 0.001046761819922526,
+              "log_loss": 8.444803548737778e-05,
+              "brier": -3.640829164819337e-07
+            }
+          },
+          {
+            "fold": 3,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7832962411246943,
+              "average_precision": 0.2702302463219194,
+              "log_loss": 0.23878210901265529,
+              "brier": 0.06637662733919235
+            },
+            "candidate": {
+              "roc_auc": 0.7835530020809176,
+              "average_precision": 0.27011063649862965,
+              "log_loss": 0.23874310890482667,
+              "brier": 0.06638785255893721
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": 0.00025676095622328976,
+              "average_precision": -0.00011960982328973468,
+              "log_loss": -3.90001078286184e-05,
+              "brier": 1.122521974486479e-05
+            }
+          },
+          {
+            "fold": 4,
+            "rows": 49201,
+            "positive": 3972,
+            "reference": {
+              "roc_auc": 0.7888281992608855,
+              "average_precision": 0.2850714184231417,
+              "log_loss": 0.23642183488026314,
+              "brier": 0.06577331133090848
+            },
+            "candidate": {
+              "roc_auc": 0.788968271945049,
+              "average_precision": 0.28578906029829276,
+              "log_loss": 0.23630518638331743,
+              "brier": 0.06574959456552967
+            },
+            "delta_candidate_minus_reference": {
+              "roc_auc": 0.00014007268416349472,
+              "average_precision": 0.0007176418751510538,
+              "log_loss": -0.00011664849694570378,
+              "brier": -2.3716765378808957e-05
+            }
+          }
+        ]
+      }
+    }
+  },
+  "restrictions": [
+    "No holdout labels were read or evaluated.",
+    "No application_test predictions were generated.",
+    "No models were fitted in P4.1.",
+    "OOF uncertainty is conditional on the saved fold-trained models and excludes retraining variability.",
+    "Random stratified CV estimates within-labelled-distribution performance, not test-domain performance.",
+    "No candidate is automatically promoted; inspect effect size, uncertainty, fold stability and secondary metrics."
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "source_report_sha256": "5371f10f5f5df471db3a33d9bd3ec05ee2fe9a3ca9a9c55371522b4d02822dee",
+  "comparison": "batch_minus_past_for_each_key",
+  "window_diagnostics": {
+    "w1": {
+      "wide": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1796,
+            "negatives": 69364
+          },
+          "incomplete_key": {
+            "positives": 1553,
+            "negatives": 10603
+          },
+          "new_peer_in_batch": {
+            "positives": 41,
+            "negatives": 898
+          },
+          "no_peer": {
+            "positives": 96,
+            "negatives": 2463
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.42886649736977317,
+            "recent_auc": 0.8230209001055598,
+            "gap_auc": 0.8224823368129062,
+            "delta": -0.000538563292653622,
+            "contribution": -0.00023097175293229093
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.06555665001458544,
+            "recent_auc": 0.6433312881360845,
+            "gap_auc": 0.6407207209288794,
+            "delta": -0.0026105672072050876,
+            "contribution": -0.00017114004074229768
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.005552190107808897,
+            "recent_auc": 0.7870397468266527,
+            "gap_auc": 0.8006774519967659,
+            "delta": 0.013637705170113243,
+            "contribution": 7.571913173871699e-05
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.01522833433801037,
+            "recent_auc": 0.830713038493083,
+            "gap_auc": 0.8075743724268393,
+            "delta": -0.02313866606624366,
+            "contribution": -0.0003523633429923336
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.37084057372787177,
+            "recent_auc": 0.9776250676136746,
+            "gap_auc": 0.976668181178321,
+            "delta": -0.0009568864353536035,
+            "contribution": -0.0003548523146789484
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.05668679146584142,
+            "recent_auc": 0.9333991600744277,
+            "gap_auc": 0.9305662194889623,
+            "delta": -0.002832940585465278,
+            "contribution": -0.00016059031220338893
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.0048009750765184945,
+            "recent_auc": 0.9712009373337329,
+            "gap_auc": 0.972830802369722,
+            "delta": 0.0016298650359889688,
+            "contribution": 7.824941415871958e-06
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.013167930527243932,
+            "recent_auc": 0.979867656251348,
+            "gap_auc": 0.975369140027069,
+            "delta": -0.004498516224279021,
+            "contribution": -5.923614911698583e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.009790382178263196,
+            "recent_auc": 0.7933376559992461,
+            "gap_auc": 0.7807237464854898,
+            "delta": -0.012613909513756344,
+            "contribution": -0.0001234949949017047
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.001496560495878621,
+            "recent_auc": 0.6119621000039105,
+            "gap_auc": 0.5999866581708352,
+            "delta": -0.011975441833075315,
+            "contribution": -1.7921973168072775e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00012674821515599373,
+            "recent_auc": 0.7571025042098973,
+            "gap_auc": 0.7568580585583139,
+            "delta": -0.00024444565158346463,
+            "contribution": -3.0983050040848054e-08
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.0003476401491416621,
+            "recent_auc": 0.7989166493370171,
+            "gap_auc": 0.7583058534604834,
+            "delta": -0.04061079587653368,
+            "contribution": -1.4117943135279763e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.022923821685689433,
+            "recent_auc": 0.8966289549814506,
+            "gap_auc": 0.9043705728716145,
+            "delta": 0.007741617890163966,
+            "contribution": 0.000177467468072862
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.003504141648886527,
+            "recent_auc": 0.7707360731239586,
+            "gap_auc": 0.7846865273979062,
+            "delta": 0.013950454273947624,
+            "contribution": 4.888436784222693e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00029677630865793656,
+            "recent_auc": 0.8712068485523385,
+            "gap_auc": 0.8906945991091314,
+            "delta": 0.019487750556792874,
+            "contribution": 5.783502674291637e-06
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.0008139866906731601,
+            "recent_auc": 0.9025663147922588,
+            "gap_auc": 0.8969794627148464,
+            "delta": -0.00558685207741237,
+            "contribution": -4.547623233773364e-06
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.0224112725314248,
+          "contribution": -6.623831842621751e-05
+        }
+      },
+      "anchor": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1284,
+            "negatives": 45190
+          },
+          "incomplete_key": {
+            "positives": 1540,
+            "negatives": 10168
+          },
+          "new_peer_in_batch": {
+            "positives": 302,
+            "negatives": 8671
+          },
+          "no_peer": {
+            "positives": 360,
+            "negatives": 19299
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.19975102847201842,
+            "recent_auc": 0.8348433302380602,
+            "gap_auc": 0.839777378172741,
+            "delta": 0.004934047934680777,
+            "contribution": 0.0009855811494827234
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.04494508646832227,
+            "recent_auc": 0.6129375402888789,
+            "gap_auc": 0.6208314797385236,
+            "delta": 0.007893939449644723,
+            "contribution": 0.00035479379113998236
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.038327974504998266,
+            "recent_auc": 0.7609678266546094,
+            "gap_auc": 0.7642285076009803,
+            "delta": 0.0032606809463708118,
+            "contribution": 0.0001249752961814341
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.08530637527066792,
+            "recent_auc": 0.802594689990071,
+            "gap_auc": 0.8026325432257316,
+            "delta": 3.7853235660685856e-05,
+            "contribution": 3.229122326479497e-06
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.23957677869696914,
+            "recent_auc": 0.9813229136431172,
+            "gap_auc": 0.9814812638125318,
+            "delta": 0.0001583501694145642,
+            "contribution": 3.7937023494460615e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.05390610059284758,
+            "recent_auc": 0.9331440884056934,
+            "gap_auc": 0.9338495100493527,
+            "delta": 0.0007054216436592519,
+            "contribution": 3.802653008346751e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.045969689048050884,
+            "recent_auc": 0.9718784214286463,
+            "gap_auc": 0.9723626448514004,
+            "delta": 0.0004842234227541574,
+            "contribution": 2.2259600173791502e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.10231449993522478,
+            "recent_auc": 0.9790947044561221,
+            "gap_auc": 0.9797350041015516,
+            "delta": 0.0006402996454294449,
+            "contribution": 6.551193803081538e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.04698193971849655,
+            "recent_auc": 0.8299881002800538,
+            "gap_auc": 0.8344487366805936,
+            "delta": 0.004460636400539884,
+            "contribution": 0.00020956935047629623
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.010571196350025954,
+            "recent_auc": 0.5970409048514753,
+            "gap_auc": 0.5969266000072947,
+            "delta": -0.00011430484418067851,
+            "contribution": -1.2083389515930741e-06
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00901483512500738,
+            "recent_auc": 0.7533507825812005,
+            "gap_auc": 0.7549588679934103,
+            "delta": 0.00160808541220984,
+            "contribution": 1.449662485800124e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.020064272065219404,
+            "recent_auc": 0.7971883043729061,
+            "gap_auc": 0.7985592020174672,
+            "delta": 0.0013708976445610708,
+            "contribution": 2.750606331404177e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.05600496125383694,
+            "recent_auc": 0.8799170785080278,
+            "gap_auc": 0.8882496742150426,
+            "delta": 0.008332595707014827,
+            "contribution": 0.00046666669971525337
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.01260142611261372,
+            "recent_auc": 0.717045851910132,
+            "gap_auc": 0.7310172436401783,
+            "delta": 0.013971391730046332,
+            "contribution": 0.00017605946057656124
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.01074616107616774,
+            "recent_auc": 0.8277053780801906,
+            "gap_auc": 0.8365797870295621,
+            "delta": 0.008874408949371469,
+            "contribution": 9.53658280257303e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.02391767530953306,
+            "recent_auc": 0.8570333235458372,
+            "gap_auc": 0.863831027514379,
+            "delta": 0.006797703968541836,
+            "contribution": 0.00016258527636990797
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.1816760678879662,
+          "contribution": 0.0004929644240777021
+        }
+      }
+    },
+    "w2": {
+      "wide": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1599,
+            "negatives": 65295
+          },
+          "incomplete_key": {
+            "positives": 956,
+            "negatives": 7290
+          },
+          "new_peer_in_batch": {
+            "positives": 28,
+            "negatives": 671
+          },
+          "no_peer": {
+            "positives": 54,
+            "negatives": 1930
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.5266005153635367,
+            "recent_auc": 0.8373480707010148,
+            "gap_auc": 0.8342817350667278,
+            "delta": -0.0030663356342870893,
+            "contribution": -0.0016147339252931582
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.05879344141205578,
+            "recent_auc": 0.700413581533726,
+            "gap_auc": 0.694590583449361,
+            "delta": -0.005822998084365143,
+            "contribution": -0.0003423540967156351
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.005411577391973859,
+            "recent_auc": 0.7946881853319279,
+            "gap_auc": 0.7998982225291702,
+            "delta": 0.005210037197242315,
+            "contribution": 2.819451950793936e-05
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.01556534182788308,
+            "recent_auc": 0.8403895569445929,
+            "gap_auc": 0.8293175462643426,
+            "delta": -0.011072010680250285,
+            "contribution": -0.00017233963096006797
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.31484058329427206,
+            "recent_auc": 0.9661074569518897,
+            "gap_auc": 0.9678339951190301,
+            "delta": 0.0017265381671403776,
+            "contribution": 0.0005435842836223
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.035151050650359804,
+            "recent_auc": 0.9170528637268913,
+            "gap_auc": 0.9184594733428609,
+            "delta": 0.0014066096159696035,
+            "contribution": 4.9443805856230684e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.0032354396414803056,
+            "recent_auc": 0.9532141498668696,
+            "gap_auc": 0.9574481352381071,
+            "delta": 0.004233985371237583,
+            "contribution": 1.3698804111549785e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.009306108059697452,
+            "recent_auc": 0.9685607128146205,
+            "gap_auc": 0.9680490818826284,
+            "delta": -0.0005116309319921087,
+            "contribution": -4.761292739802282e-06
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.009221272314058178,
+            "recent_auc": 0.8777345672934922,
+            "gap_auc": 0.8621673066194087,
+            "delta": -0.015567260674083554,
+            "contribution": -0.00014354994985965334
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.0010295286801360612,
+            "recent_auc": 0.747021359984323,
+            "gap_auc": 0.7304771702919851,
+            "delta": -0.01654418969233784,
+            "contribution": -1.7032717777873205e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 9.476183050360727e-05,
+            "recent_auc": 0.8390994251649989,
+            "gap_auc": 0.8301043219076006,
+            "delta": -0.00899510325739834,
+            "contribution": -8.523924502400271e-07
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.0002725638343844442,
+            "recent_auc": 0.8876943005181347,
+            "gap_auc": 0.8587527757216876,
+            "delta": -0.028941524796447075,
+            "contribution": -7.888412971452085e-06
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.017783882319969344,
+            "recent_auc": 0.8940662463520263,
+            "gap_auc": 0.8932485897337724,
+            "delta": -0.0008176566182539074,
+            "contribution": -1.4541109077171588e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.001985519597405261,
+            "recent_auc": 0.7913783467967281,
+            "gap_auc": 0.7879185083574658,
+            "delta": -0.0034598384392623078,
+            "contribution": -6.869577025011343e-06
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00018275495882838546,
+            "recent_auc": 0.8639399459071591,
+            "gap_auc": 0.8679417122040073,
+            "delta": 0.004001766296848264,
+            "contribution": 7.31342634821325e-07
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.0005256588234557138,
+            "recent_auc": 0.9004029936672424,
+            "gap_auc": 0.8921991940126656,
+            "delta": -0.008203799654576857,
+            "contribution": -4.3123996742912615e-06
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.019447898651364835,
+          "contribution": -0.0001266988068049082
+        }
+      },
+      "anchor": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1182,
+            "negatives": 43690
+          },
+          "incomplete_key": {
+            "positives": 968,
+            "negatives": 7386
+          },
+          "new_peer_in_batch": {
+            "positives": 217,
+            "negatives": 7449
+          },
+          "no_peer": {
+            "positives": 270,
+            "negatives": 16661
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.26046682195542237,
+            "recent_auc": 0.8485667557034468,
+            "gap_auc": 0.8627459113373371,
+            "delta": 0.014179155633890364,
+            "contribution": 0.0036931996059707457
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.04403314138161478,
+            "recent_auc": 0.6924871126285931,
+            "gap_auc": 0.7067283968435275,
+            "delta": 0.01424128421493446,
+            "contribution": 0.0006270884812919679
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.04440872869640516,
+            "recent_auc": 0.7766522448532707,
+            "gap_auc": 0.7889712083907742,
+            "delta": 0.012318963537503416,
+            "contribution": 0.0005470695095578967
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.09932794050353153,
+            "recent_auc": 0.8179158578891442,
+            "gap_auc": 0.8428798786511271,
+            "delta": 0.02496402076198293,
+            "contribution": 0.0024796247689751662
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.21330954623760479,
+            "recent_auc": 0.9691081889873999,
+            "gap_auc": 0.9698852168452036,
+            "delta": 0.000777027857803571,
+            "contribution": 0.00016574745976205782
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.03606098211286219,
+            "recent_auc": 0.91406318185175,
+            "gap_auc": 0.914707828972839,
+            "delta": 0.0006446471210890382,
+            "contribution": 2.3246608302699913e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.03636856969384111,
+            "recent_auc": 0.9501798178023785,
+            "gap_auc": 0.9506860147626449,
+            "delta": 0.000506196960266451,
+            "contribution": 1.840965942826094e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.08134470931253682,
+            "recent_auc": 0.9645275674721141,
+            "gap_auc": 0.96906028628246,
+            "delta": 0.004532718810345931,
+            "contribution": 0.00036871269402305744
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.04781835902227297,
+            "recent_auc": 0.8412827915149994,
+            "gap_auc": 0.850057748717662,
+            "delta": 0.008774957202662664,
+            "contribution": 0.00041960405392200343
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.008083918510837907,
+            "recent_auc": 0.6552694660841722,
+            "gap_auc": 0.6675682353337551,
+            "delta": 0.012298769249582907,
+            "contribution": 9.94222483972273e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.008152871511945785,
+            "recent_auc": 0.7541370412507045,
+            "gap_auc": 0.7645216349827058,
+            "delta": 0.010384593732001264,
+            "contribution": 8.466425840076388e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.018235332562831084,
+            "recent_auc": 0.8044983220562272,
+            "gap_auc": 0.8295459165793789,
+            "delta": 0.025047594523151695,
+            "contribution": 0.0004567512160286176
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.059497497400984804,
+            "recent_auc": 0.8723727779049363,
+            "gap_auc": 0.866494239719234,
+            "delta": -0.005878538185702296,
+            "contribution": -0.00034975831042541235
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.010058331787678503,
+            "recent_auc": 0.7182768200098284,
+            "gap_auc": 0.7124379456629659,
+            "delta": -0.005838874346862433,
+            "contribution": -5.872933544730696e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.010144125844356507,
+            "recent_auc": 0.8001640786981101,
+            "gap_auc": 0.7907792743743878,
+            "delta": -0.009384804323722299,
+            "contribution": -9.520063608450008e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.022689123465273697,
+            "recent_auc": 0.8426630609962943,
+            "gap_auc": 0.8454045486576547,
+            "delta": 0.002741487661360418,
+            "contribution": 6.220195202713098e-05
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.17321190584249052,
+          "contribution": 0.0015307203096502696
+        }
+      }
+    },
+    "w3": {
+      "wide": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1540,
+            "negatives": 64779
+          },
+          "incomplete_key": {
+            "positives": 1162,
+            "negatives": 8714
+          },
+          "new_peer_in_batch": {
+            "positives": 17,
+            "negatives": 537
+          },
+          "no_peer": {
+            "positives": 55,
+            "negatives": 1740
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.4746256624728253,
+            "recent_auc": 0.8565538014062999,
+            "gap_auc": 0.8574210357172428,
+            "delta": 0.0008672343109429202,
+            "contribution": 0.00041161165935044765
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.06384612332373453,
+            "recent_auc": 0.7269261436291503,
+            "gap_auc": 0.7275797418097165,
+            "delta": 0.0006535981805662779,
+            "contribution": 4.172971004060309e-05
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.003934515518114005,
+            "recent_auc": 0.8016336549856103,
+            "gap_auc": 0.8074995767733197,
+            "delta": 0.005865921787709497,
+            "contribution": 2.3079560301786064e-05
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.012748709500034207,
+            "recent_auc": 0.8626597253321391,
+            "gap_auc": 0.8519215554560382,
+            "delta": -0.010738169876100911,
+            "contribution": -0.00013689780831242882
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.3581266362294954,
+            "recent_auc": 0.9651414172678036,
+            "gap_auc": 0.964409151315718,
+            "delta": -0.0007322659520856282,
+            "contribution": -0.00026224394224581485
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.04817480214427242,
+            "recent_auc": 0.9167295431768058,
+            "gap_auc": 0.9155669038329125,
+            "delta": -0.0011626393438931633,
+            "contribution": -5.600992035719985e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.0029687708000314767,
+            "recent_auc": 0.946651730625615,
+            "gap_auc": 0.9469337846197239,
+            "delta": 0.00028205399410891773,
+            "contribution": 8.373536617428051e-07
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.009619480804571265,
+            "recent_auc": 0.9680797079945397,
+            "gap_auc": 0.9633835835954656,
+            "delta": -0.004696124399074129,
+            "contribution": -4.517427851277235e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.0052393741961285906,
+            "recent_auc": 0.8687419579511516,
+            "gap_auc": 0.8547477713819748,
+            "delta": -0.01399418656917683,
+            "contribution": -7.332078000635437e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.0007047948678594072,
+            "recent_auc": 0.7381225613954556,
+            "gap_auc": 0.7085150332797797,
+            "delta": -0.029607528115675925,
+            "contribution": -2.0867233865931495e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 4.343296351164811e-05,
+            "recent_auc": 0.8129039325227297,
+            "gap_auc": 0.8005257969109432,
+            "delta": -0.012378135611786615,
+            "contribution": -5.376191123689601e-07
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.00014073250746791008,
+            "recent_auc": 0.8794117647058823,
+            "gap_auc": 0.8532454361054767,
+            "delta": -0.02616632860040568,
+            "contribution": -3.6824530351643815e-06
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.016950916516886617,
+            "recent_auc": 0.9539589850246082,
+            "gap_auc": 0.96113527251396,
+            "delta": 0.007176287489351909,
+            "contribution": 0.00012164465013318205
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.0022802186901333763,
+            "recent_auc": 0.897093496359046,
+            "gap_auc": 0.9105535501909153,
+            "delta": 0.0134600538318693,
+            "contribution": 3.069186631762975e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00014051841136121447,
+            "recent_auc": 0.9302183849669883,
+            "gap_auc": 0.9415608599966142,
+            "delta": 0.011342475029625867,
+            "contribution": 1.593826572067271e-06
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.0004553110535726503,
+            "recent_auc": 0.9569278996865204,
+            "gap_auc": 0.9597596656217345,
+            "delta": 0.002831765935214211,
+            "contribution": 1.2893343314335238e-06
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.013172139264474254,
+          "contribution": -7.289734548422306e-05
+        }
+      },
+      "anchor": {
+        "counts": {
+          "earlier_peer": {
+            "positives": 1104,
+            "negatives": 44181
+          },
+          "incomplete_key": {
+            "positives": 1153,
+            "negatives": 7385
+          },
+          "new_peer_in_batch": {
+            "positives": 252,
+            "negatives": 7591
+          },
+          "no_peer": {
+            "positives": 265,
+            "negatives": 16613
+          }
+        },
+        "cells": [
+          {
+            "positive": "earlier_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.23206031153933293,
+            "recent_auc": 0.870141199459798,
+            "gap_auc": 0.8776944701128986,
+            "delta": 0.007553270653100601,
+            "contribution": 0.0017528143408994262
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.038789647149633864,
+            "recent_auc": 0.6980985006819542,
+            "gap_auc": 0.7153927860037483,
+            "delta": 0.01729428532179408,
+            "contribution": 0.0006708392253374845
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.039871660326725886,
+            "recent_auc": 0.8101255491342723,
+            "gap_auc": 0.8181776092588668,
+            "delta": 0.008052060124594532,
+            "contribution": 0.00032104900621820733
+          },
+          {
+            "positive": "earlier_peer",
+            "negative": "no_peer",
+            "pair_share": 0.08725963549043567,
+            "recent_auc": 0.8592025016204352,
+            "gap_auc": 0.8831887591086778,
+            "delta": 0.023986257488242575,
+            "contribution": 0.00209303208520378
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "earlier_peer",
+            "pair_share": 0.24236008985946636,
+            "recent_auc": 0.9723820993169449,
+            "gap_auc": 0.9717674041065755,
+            "delta": -0.0006146952103694388,
+            "contribution": -0.00014897758642132077
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "incomplete_key",
+            "pair_share": 0.04051128909739841,
+            "recent_auc": 0.914241438982584,
+            "gap_auc": 0.9148676937675758,
+            "delta": 0.0006262547849917292,
+            "contribution": 2.5370388643429023e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.04164132641006788,
+            "recent_auc": 0.9581881497272241,
+            "gap_auc": 0.956839037601359,
+            "delta": -0.001349112125865032,
+            "contribution": -5.617881839692638e-05
+          },
+          {
+            "positive": "incomplete_key",
+            "negative": "no_peer",
+            "pair_share": 0.09113257221057275,
+            "recent_auc": 0.9726407845056398,
+            "gap_auc": 0.9761516558600567,
+            "delta": 0.0035108713544169034,
+            "contribution": 0.0003199547372284298
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "earlier_peer",
+            "pair_share": 0.052970288503543385,
+            "recent_auc": 0.8428258502272219,
+            "gap_auc": 0.8542314928883816,
+            "delta": 0.011405642661159739,
+            "contribution": 0.0006041601823299537
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "incomplete_key",
+            "pair_share": 0.008854158588503382,
+            "recent_auc": 0.6574851425562326,
+            "gap_auc": 0.6732071659627517,
+            "delta": 0.015722023406519004,
+            "contribution": 0.00013920528857348146
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.00910113985718743,
+            "recent_auc": 0.7744854495611971,
+            "gap_auc": 0.7852892836755305,
+            "delta": 0.01080383411433339,
+            "contribution": 9.832720526840086e-05
+          },
+          {
+            "positive": "new_peer_in_batch",
+            "negative": "no_peer",
+            "pair_share": 0.019917960274990747,
+            "recent_auc": 0.8272415750144035,
+            "gap_auc": 0.8585621892971559,
+            "delta": 0.03132061428275237,
+            "contribution": 0.0006238427510721695
+          },
+          {
+            "positive": "no_peer",
+            "negative": "earlier_peer",
+            "pair_share": 0.05570288275174205,
+            "recent_auc": 0.8829500259011707,
+            "gap_auc": 0.8790741174918101,
+            "delta": -0.003875908409360636,
+            "contribution": -0.00021589927168310654
+          },
+          {
+            "positive": "no_peer",
+            "negative": "incomplete_key",
+            "pair_share": 0.009310920737910303,
+            "recent_auc": 0.7490834302065635,
+            "gap_auc": 0.7476271381305809,
+            "delta": -0.0014562920759826777,
+            "contribution": -1.355942009072156e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "new_peer_in_batch",
+            "pair_share": 0.009570643103788369,
+            "recent_auc": 0.8330480733142276,
+            "gap_auc": 0.8261372081635899,
+            "delta": -0.006910865150637672,
+            "contribution": -6.61414238951618e-05
+          },
+          {
+            "positive": "no_peer",
+            "negative": "no_peer",
+            "pair_share": 0.020945474098700588,
+            "recent_auc": 0.8697039940305898,
+            "gap_auc": 0.876819358333835,
+            "delta": 0.0071153643032451286,
+            "contribution": 0.00014903467871643961
+          }
+        ],
+        "at_least_one_new_peer": {
+          "pair_share": 0.18192717706480707,
+          "contribution": 0.0016642641911701246
+        }
+      }
+    }
+  }
+}

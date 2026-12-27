@@ -1,0 +1,58 @@
+{
+  "recipe": "calendar_ridge",
+  "historical_confirmation_sha256": "4f25ff357fe332baad0959b6faec8d57ab2e733134645bd410813942ff181b41",
+  "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+  "archive_member_sha256": {
+    "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+    "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+    "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+    "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+    "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+  },
+  "submission_sha256": "68723711f6d55710b8e72171618c8656a2b63d4e6be62482abd16ff814475223",
+  "shape": [
+    60980,
+    29
+  ],
+  "blocks": {
+    "validation": {
+      "last_observed_sales_day": "d_1913",
+      "training_origins": [
+        1521,
+        1549,
+        1801,
+        1829,
+        1857,
+        1885
+      ],
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "store_week_total_checks": {
+        "max_absolute_store_week_total_change": 5.820766091346741e-11,
+        "fallback_weeks": 0
+      }
+    },
+    "evaluation": {
+      "last_observed_sales_day": "d_1941",
+      "training_origins": [
+        1549,
+        1577,
+        1829,
+        1857,
+        1885,
+        1913
+      ],
+      "dates": [
+        "2016-05-23",
+        "2016-06-19"
+      ],
+      "store_week_total_checks": {
+        "max_absolute_store_week_total_change": 5.093170329928398e-11,
+        "fallback_weeks": 0
+      }
+    }
+  },
+  "code_sha256": "eba2e013447289ef250d5f45c160cb432989b957b9b5010d31e867bc068f357e"
+}

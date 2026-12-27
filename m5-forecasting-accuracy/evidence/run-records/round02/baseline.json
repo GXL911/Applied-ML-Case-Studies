@@ -1,0 +1,900 @@
+{
+  "protocol_sha256": "06e669dd233f7d92101d21595d765b4535370543521441e7f5a09147b965a1fd",
+  "round01_environment": {
+    "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+    "code_sha256": {
+      "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+      "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+      "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "lightgbm": "4.6.0",
+      "numpy": "2.4.4",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1"
+    },
+    "features": [
+      "item",
+      "department",
+      "category",
+      "store",
+      "state",
+      "weekday",
+      "month",
+      "event_1",
+      "event_2",
+      "snap",
+      "horizon",
+      "price",
+      "price_over_last_28_days",
+      "last_1",
+      "last_7",
+      "last_14",
+      "last_28",
+      "sales_mean_7",
+      "sales_mean_28",
+      "sales_mean_84",
+      "sales_std_28",
+      "nonzero_fraction_28",
+      "same_weekday_mean_4",
+      "sales_52_weeks_ago"
+    ]
+  },
+  "prediction_sha256": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+  "panel_sha256": "ead08625c82ac1dd7495c7b3f11711b6d7c9c8d7ee71f2c685ddc5ec145ebcee",
+  "windows": [
+    {
+      "origin": 1857,
+      "date": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "scores": {
+        "wrmsse": 0.7208908131978773,
+        "by_level": {
+          "Total": 0.5040938222680932,
+          "State": 0.5606428520479589,
+          "Store": 0.6853113989859062,
+          "Category": 0.5990424095809923,
+          "Department": 0.6900436321002096,
+          "State × category": 0.6599938985765436,
+          "State × department": 0.7324665433724407,
+          "Store × category": 0.7699453253331202,
+          "Store × department": 0.8277901557810351,
+          "Item": 0.8864180458277734,
+          "State × item": 0.8761589244373241,
+          "Store × item": 0.858782750063129
+        }
+      },
+      "timing": {
+        "fit_seconds": 14.03008520000003,
+        "predict_seconds": 0.6173288999998476
+      },
+      "groups": {
+        "price_gap": {
+          "series": 8,
+          "actual_units": 252,
+          "forecast_units": 179.22207220422248,
+          "bias_units": -72.77792779577752,
+          "relative_bias": -0.2888013007768949,
+          "weight_share": 0.00016242859127303807,
+          "layer12_error": 0.00011209742870527857,
+          "layer12_error_share": 0.00013053060124581953
+        },
+        "0": {
+          "series": 2481,
+          "actual_units": 30435,
+          "forecast_units": 18384.25259218004,
+          "bias_units": -12050.74740781996,
+          "relative_bias": -0.3959503008976494,
+          "weight_share": 0.0,
+          "layer12_error": 0.0,
+          "layer12_error_share": 0.0
+        },
+        "1-7": {
+          "series": 9121,
+          "actual_units": 72416,
+          "forecast_units": 76755.65877235954,
+          "bias_units": 4339.658772359544,
+          "relative_bias": 0.05992679480169505,
+          "weight_share": 0.06829606091642217,
+          "layer12_error": 0.04867040052139285,
+          "layer12_error_share": 0.05667370533212864
+        },
+        "8-14": {
+          "series": 7799,
+          "actual_units": 146347,
+          "forecast_units": 145503.42083291605,
+          "bias_units": -843.5791670839535,
+          "relative_bias": -0.005764239561343643,
+          "weight_share": 0.16176976863645642,
+          "layer12_error": 0.12441600984454537,
+          "layer12_error_share": 0.14487483573162083
+        },
+        "15-21": {
+          "series": 5917,
+          "actual_units": 245952,
+          "forecast_units": 241135.86184183127,
+          "bias_units": -4816.138158168731,
+          "relative_bias": -0.0195816181944799,
+          "weight_share": 0.22726601494576348,
+          "layer12_error": 0.1853242138321674,
+          "layer12_error_share": 0.21579871488865407
+        },
+        "22-28": {
+          "series": 5164,
+          "actual_units": 680665,
+          "forecast_units": 657436.2731948559,
+          "bias_units": -23228.726805144106,
+          "relative_bias": -0.03412651863272553,
+          "weight_share": 0.5425057269100849,
+          "layer12_error": 0.5002600284363179,
+          "layer12_error_share": 0.5825222134463506
+        }
+      },
+      "trend_groups": {
+        "price_gap": {
+          "falling": {
+            "series": 1,
+            "actual_units": 0,
+            "forecast_units": 5.892884032041397,
+            "bias_units": 5.892884032041397,
+            "relative_bias": null,
+            "weight_share": 9.410710388630907e-06,
+            "layer12_error": 1.9060187946955488e-06,
+            "layer12_error_share": 2.21944233807146e-06
+          },
+          "stable": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 7,
+            "actual_units": 252,
+            "forecast_units": 173.32918817218112,
+            "bias_units": -78.67081182781888,
+            "relative_bias": -0.31218576122150354,
+            "weight_share": 0.00015301788088440717,
+            "layer12_error": 0.00011019140991058302,
+            "layer12_error_share": 0.00012831115890774806
+          }
+        },
+        "0": {
+          "falling": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "stable": {
+            "series": 2481,
+            "actual_units": 30435,
+            "forecast_units": 18384.25259218004,
+            "bias_units": -12050.74740781996,
+            "relative_bias": -0.3959503008976494,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          }
+        },
+        "1-7": {
+          "falling": {
+            "series": 1542,
+            "actual_units": 17000,
+            "forecast_units": 19163.762353584323,
+            "bias_units": 2163.762353584323,
+            "relative_bias": 0.12728013844613661,
+            "weight_share": 0.015091263611161395,
+            "layer12_error": 0.010264739774143238,
+            "layer12_error_share": 0.011952661803452246
+          },
+          "stable": {
+            "series": 6248,
+            "actual_units": 39261,
+            "forecast_units": 43089.47335563645,
+            "bias_units": 3828.4733556364517,
+            "relative_bias": 0.09751339384214486,
+            "weight_share": 0.04193683664044239,
+            "layer12_error": 0.029659382336621725,
+            "layer12_error_share": 0.03453653713286797
+          },
+          "rising": {
+            "series": 1331,
+            "actual_units": 16155,
+            "forecast_units": 14502.423063138767,
+            "bias_units": -1652.5769368612328,
+            "relative_bias": -0.10229507501462287,
+            "weight_share": 0.011267960664818381,
+            "layer12_error": 0.008746278410627886,
+            "layer12_error_share": 0.010184506395808427
+          }
+        },
+        "8-14": {
+          "falling": {
+            "series": 2288,
+            "actual_units": 42928,
+            "forecast_units": 43087.69502166126,
+            "bias_units": 159.6950216612604,
+            "relative_bias": 0.003720066661881738,
+            "weight_share": 0.046232916394487414,
+            "layer12_error": 0.03518337114399375,
+            "layer12_error_share": 0.04096888432075217
+          },
+          "stable": {
+            "series": 3911,
+            "actual_units": 64930,
+            "forecast_units": 65598.01058862898,
+            "bias_units": 668.0105886289821,
+            "relative_bias": 0.010288165541798566,
+            "weight_share": 0.08213929150782301,
+            "layer12_error": 0.061834414952972844,
+            "layer12_error_share": 0.07200239519066658
+          },
+          "rising": {
+            "series": 1600,
+            "actual_units": 38489,
+            "forecast_units": 36817.715222625804,
+            "bias_units": -1671.284777374196,
+            "relative_bias": -0.043422400617688095,
+            "weight_share": 0.033397560734146015,
+            "layer12_error": 0.02739822374757878,
+            "layer12_error_share": 0.03190355622020208
+          }
+        },
+        "15-21": {
+          "falling": {
+            "series": 1780,
+            "actual_units": 73598,
+            "forecast_units": 72198.234266701,
+            "bias_units": -1399.7657332990057,
+            "relative_bias": -0.019019072981589225,
+            "weight_share": 0.06854045855040593,
+            "layer12_error": 0.05678931326779107,
+            "layer12_error_share": 0.06612768277380572
+          },
+          "stable": {
+            "series": 2970,
+            "actual_units": 111331,
+            "forecast_units": 111174.56447909282,
+            "bias_units": -156.43552090718003,
+            "relative_bias": -0.0014051389182454521,
+            "weight_share": 0.1131502312790767,
+            "layer12_error": 0.08972606046186354,
+            "layer12_error_share": 0.10448051088039181
+          },
+          "rising": {
+            "series": 1167,
+            "actual_units": 61023,
+            "forecast_units": 57763.06309603745,
+            "bias_units": -3259.9369039625526,
+            "relative_bias": -0.05342144607709476,
+            "weight_share": 0.045575325116280874,
+            "layer12_error": 0.03880884010251279,
+            "layer12_error_share": 0.045190521234456514
+          }
+        },
+        "22-28": {
+          "falling": {
+            "series": 1779,
+            "actual_units": 221597,
+            "forecast_units": 213409.89669847093,
+            "bias_units": -8187.103301529074,
+            "relative_bias": -0.036945912180801566,
+            "weight_share": 0.19073264348928684,
+            "layer12_error": 0.1811520217117798,
+            "layer12_error_share": 0.2109404522837276
+          },
+          "stable": {
+            "series": 2683,
+            "actual_units": 364361,
+            "forecast_units": 352781.4688569767,
+            "bias_units": -11579.531143023283,
+            "relative_bias": -0.03178038029049013,
+            "weight_share": 0.29228608200975315,
+            "layer12_error": 0.2575250812335275,
+            "layer12_error_share": 0.29987221007245074
+          },
+          "rising": {
+            "series": 702,
+            "actual_units": 94707,
+            "forecast_units": 91244.9076394082,
+            "bias_units": -3462.092360591807,
+            "relative_bias": -0.036555823335041815,
+            "weight_share": 0.05948700141104489,
+            "layer12_error": 0.061582925491010646,
+            "layer12_error_share": 0.07170955109017234
+          }
+        }
+      }
+    },
+    {
+      "origin": 1885,
+      "date": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "scores": {
+        "wrmsse": 0.6771304553758003,
+        "by_level": {
+          "Total": 0.48201628404932945,
+          "State": 0.5425965382807346,
+          "Store": 0.593972719701918,
+          "Category": 0.54518056792041,
+          "Department": 0.6681720063207202,
+          "State × category": 0.6080224685480077,
+          "State × department": 0.7078193436326184,
+          "Store × category": 0.669933020955072,
+          "Store × department": 0.7454418190473994,
+          "Item": 0.8623595458547688,
+          "State × item": 0.8549167979618403,
+          "Store × item": 0.8451343522367859
+        }
+      },
+      "timing": {
+        "fit_seconds": 14.124692800000048,
+        "predict_seconds": 0.561506499999723
+      },
+      "groups": {
+        "price_gap": {
+          "series": 0,
+          "actual_units": 0,
+          "forecast_units": 0.0,
+          "bias_units": 0.0,
+          "relative_bias": null,
+          "weight_share": 0.0,
+          "layer12_error": 0.0,
+          "layer12_error_share": 0.0
+        },
+        "0": {
+          "series": 2149,
+          "actual_units": 14102,
+          "forecast_units": 12857.8602518304,
+          "bias_units": -1244.1397481696004,
+          "relative_bias": -0.08822434748047092,
+          "weight_share": 0.0,
+          "layer12_error": 0.0,
+          "layer12_error_share": 0.0
+        },
+        "1-7": {
+          "series": 9016,
+          "actual_units": 72816,
+          "forecast_units": 71736.95811620547,
+          "bias_units": -1079.0418837945326,
+          "relative_bias": -0.014818747030797219,
+          "weight_share": 0.06892682306950815,
+          "layer12_error": 0.050441949787145904,
+          "layer12_error_share": 0.059685125392954445
+        },
+        "8-14": {
+          "series": 8079,
+          "actual_units": 163143,
+          "forecast_units": 156676.04120487926,
+          "bias_units": -6466.958795120736,
+          "relative_bias": -0.03963981779862291,
+          "weight_share": 0.17074868929573658,
+          "layer12_error": 0.13343848350199639,
+          "layer12_error_share": 0.1578902610559252
+        },
+        "15-21": {
+          "series": 6049,
+          "actual_units": 248294,
+          "forecast_units": 241395.35536127715,
+          "bias_units": -6898.64463872285,
+          "relative_bias": -0.027784177784090036,
+          "weight_share": 0.2300719694361972,
+          "layer12_error": 0.1889050670879261,
+          "layer12_error_share": 0.22352075334289512
+        },
+        "22-28": {
+          "series": 5197,
+          "actual_units": 685271,
+          "forecast_units": 679977.4856957524,
+          "bias_units": -5293.514304247568,
+          "relative_bias": -0.007724702058379163,
+          "weight_share": 0.530252518198558,
+          "layer12_error": 0.47234885185971764,
+          "layer12_error_share": 0.5589038602082252
+        }
+      },
+      "trend_groups": {
+        "price_gap": {
+          "falling": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "stable": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          }
+        },
+        "0": {
+          "falling": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "stable": {
+            "series": 2149,
+            "actual_units": 14102,
+            "forecast_units": 12857.8602518304,
+            "bias_units": -1244.1397481696004,
+            "relative_bias": -0.08822434748047092,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          }
+        },
+        "1-7": {
+          "falling": {
+            "series": 1468,
+            "actual_units": 15990,
+            "forecast_units": 15437.81863375785,
+            "bias_units": -552.18136624215,
+            "relative_bias": -0.0345329184641745,
+            "weight_share": 0.014570905138044085,
+            "layer12_error": 0.010514973979863652,
+            "layer12_error_share": 0.01244177798717335
+          },
+          "stable": {
+            "series": 6189,
+            "actual_units": 39858,
+            "forecast_units": 42105.606100777935,
+            "bias_units": 2247.6061007779354,
+            "relative_bias": 0.05639033822012984,
+            "weight_share": 0.04303995245736413,
+            "layer12_error": 0.03099149708166348,
+            "layer12_error_share": 0.03667049741811988
+          },
+          "rising": {
+            "series": 1359,
+            "actual_units": 16968,
+            "forecast_units": 14193.53338166969,
+            "bias_units": -2774.4666183303107,
+            "relative_bias": -0.16351170546501126,
+            "weight_share": 0.011315965474099923,
+            "layer12_error": 0.008935478725618767,
+            "layer12_error_share": 0.010572849987661209
+          }
+        },
+        "8-14": {
+          "falling": {
+            "series": 2270,
+            "actual_units": 45149,
+            "forecast_units": 44112.58431317727,
+            "bias_units": -1036.4156868227292,
+            "relative_bias": -0.022955451656132553,
+            "weight_share": 0.046425058278758854,
+            "layer12_error": 0.03484750221046894,
+            "layer12_error_share": 0.04123309165961523
+          },
+          "stable": {
+            "series": 4062,
+            "actual_units": 69596,
+            "forecast_units": 69098.56439837225,
+            "bias_units": -497.4356016277452,
+            "relative_bias": -0.007147474016146682,
+            "weight_share": 0.08513594041015082,
+            "layer12_error": 0.06456461429948618,
+            "layer12_error_share": 0.0763956809099114
+          },
+          "rising": {
+            "series": 1747,
+            "actual_units": 48398,
+            "forecast_units": 43464.892493329746,
+            "bias_units": -4933.107506670254,
+            "relative_bias": -0.10192792071305123,
+            "weight_share": 0.03918769060682692,
+            "layer12_error": 0.034026366992041285,
+            "layer12_error_share": 0.040261488486398586
+          }
+        },
+        "15-21": {
+          "falling": {
+            "series": 1918,
+            "actual_units": 78863,
+            "forecast_units": 75886.34756139478,
+            "bias_units": -2976.652438605219,
+            "relative_bias": -0.03774460061886076,
+            "weight_share": 0.07279918099675263,
+            "layer12_error": 0.05904201519572194,
+            "layer12_error_share": 0.06986109964582271
+          },
+          "stable": {
+            "series": 2972,
+            "actual_units": 108721,
+            "forecast_units": 106654.90331441839,
+            "bias_units": -2066.0966855816077,
+            "relative_bias": -0.019003657854339107,
+            "weight_share": 0.10967174681990224,
+            "layer12_error": 0.08846733605228842,
+            "layer12_error_share": 0.10467842872336827
+          },
+          "rising": {
+            "series": 1159,
+            "actual_units": 60710,
+            "forecast_units": 58854.10448546398,
+            "bias_units": -1855.8955145360233,
+            "relative_bias": -0.030569848699324997,
+            "weight_share": 0.047601041619542324,
+            "layer12_error": 0.041395715839915734,
+            "layer12_error_share": 0.04898122497370414
+          }
+        },
+        "22-28": {
+          "falling": {
+            "series": 1657,
+            "actual_units": 192365,
+            "forecast_units": 180307.59218295745,
+            "bias_units": -12057.40781704255,
+            "relative_bias": -0.06267984205568866,
+            "weight_share": 0.15795003931994112,
+            "layer12_error": 0.1481085646309035,
+            "layer12_error_share": 0.17524854390181868
+          },
+          "stable": {
+            "series": 2621,
+            "actual_units": 361961,
+            "forecast_units": 364796.15433598735,
+            "bias_units": 2835.1543359873467,
+            "relative_bias": 0.00783276191630411,
+            "weight_share": 0.28723752951000825,
+            "layer12_error": 0.25122240596340567,
+            "layer12_error_share": 0.2972573594937948
+          },
+          "rising": {
+            "series": 919,
+            "actual_units": 130945,
+            "forecast_units": 134873.7391768077,
+            "bias_units": 3928.7391768076923,
+            "relative_bias": 0.030002972063138733,
+            "weight_share": 0.08506494936860859,
+            "layer12_error": 0.07301788126540842,
+            "layer12_error_share": 0.08639795681261173
+          }
+        }
+      }
+    },
+    {
+      "origin": 1913,
+      "date": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "scores": {
+        "wrmsse": 0.7073765508645079,
+        "by_level": {
+          "Total": 0.5528280896370573,
+          "State": 0.5789308584934353,
+          "Store": 0.648360137911883,
+          "Category": 0.613942536829494,
+          "Department": 0.6912994302767194,
+          "State × category": 0.652856889949143,
+          "State × department": 0.7183651539692719,
+          "Store × category": 0.7111970344312496,
+          "Store × department": 0.7700989719157616,
+          "Item": 0.8558928244944507,
+          "State × item": 0.8502340213270164,
+          "Store × item": 0.8445126611386126
+        }
+      },
+      "timing": {
+        "fit_seconds": 14.938515400000142,
+        "predict_seconds": 0.6015818999999283
+      },
+      "groups": {
+        "price_gap": {
+          "series": 0,
+          "actual_units": 0,
+          "forecast_units": 0.0,
+          "bias_units": 0.0,
+          "relative_bias": null,
+          "weight_share": 0.0,
+          "layer12_error": 0.0,
+          "layer12_error_share": 0.0
+        },
+        "0": {
+          "series": 1587,
+          "actual_units": 29983,
+          "forecast_units": 10367.966364494325,
+          "bias_units": -19615.033635505675,
+          "relative_bias": -0.654205170780298,
+          "weight_share": 0.0,
+          "layer12_error": 0.0,
+          "layer12_error_share": 0.0
+        },
+        "1-7": {
+          "series": 9106,
+          "actual_units": 80877,
+          "forecast_units": 76830.25157828408,
+          "bias_units": -4046.7484217159217,
+          "relative_bias": -0.05003583740390871,
+          "weight_share": 0.07036645958349841,
+          "layer12_error": 0.05245169542080147,
+          "layer12_error_share": 0.0621088325071214
+        },
+        "8-14": {
+          "series": 8251,
+          "actual_units": 162910,
+          "forecast_units": 159304.2305643866,
+          "bias_units": -3605.769435613387,
+          "relative_bias": -0.022133505835205902,
+          "weight_share": 0.16773644051597789,
+          "layer12_error": 0.13012089092259715,
+          "layer12_error_share": 0.15407808184564326
+        },
+        "15-21": {
+          "series": 6289,
+          "actual_units": 251801,
+          "forecast_units": 249222.6891641793,
+          "bias_units": -2578.31083582071,
+          "relative_bias": -0.010239478142742509,
+          "weight_share": 0.2298894766274635,
+          "layer12_error": 0.18772814492344814,
+          "layer12_error_share": 0.2222916879308168
+        },
+        "22-28": {
+          "series": 5257,
+          "actual_units": 706193,
+          "forecast_units": 691582.7514535738,
+          "bias_units": -14610.248546426184,
+          "relative_bias": -0.02068874733454762,
+          "weight_share": 0.5320076232730603,
+          "layer12_error": 0.47421192987176586,
+          "layer12_error_share": 0.5615213977164185
+        }
+      },
+      "trend_groups": {
+        "price_gap": {
+          "falling": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "stable": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          }
+        },
+        "0": {
+          "falling": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "stable": {
+            "series": 1587,
+            "actual_units": 29983,
+            "forecast_units": 10367.966364494325,
+            "bias_units": -19615.033635505675,
+            "relative_bias": -0.654205170780298,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          },
+          "rising": {
+            "series": 0,
+            "actual_units": 0,
+            "forecast_units": 0.0,
+            "bias_units": 0.0,
+            "relative_bias": null,
+            "weight_share": 0.0,
+            "layer12_error": 0.0,
+            "layer12_error_share": 0.0
+          }
+        },
+        "1-7": {
+          "falling": {
+            "series": 1470,
+            "actual_units": 13928,
+            "forecast_units": 15965.44462009728,
+            "bias_units": 2037.4446200972798,
+            "relative_bias": 0.14628407668705345,
+            "weight_share": 0.01471883934711194,
+            "layer12_error": 0.010528452452811407,
+            "layer12_error_share": 0.012466897107991773
+          },
+          "stable": {
+            "series": 6224,
+            "actual_units": 42971,
+            "forecast_units": 43297.20968961863,
+            "bias_units": 326.2096896186267,
+            "relative_bias": 0.007591391627344679,
+            "weight_share": 0.04298248159129923,
+            "layer12_error": 0.03154179163165601,
+            "layer12_error_share": 0.037349104499072694
+          },
+          "rising": {
+            "series": 1412,
+            "actual_units": 23978,
+            "forecast_units": 17567.59726856817,
+            "bias_units": -6410.40273143183,
+            "relative_bias": -0.26734518022486575,
+            "weight_share": 0.012665138645087233,
+            "layer12_error": 0.010381451336334054,
+            "layer12_error_share": 0.012292830900056942
+          }
+        },
+        "8-14": {
+          "falling": {
+            "series": 2161,
+            "actual_units": 41693,
+            "forecast_units": 42062.84443853087,
+            "bias_units": 369.8444385308685,
+            "relative_bias": 0.008870660267451758,
+            "weight_share": 0.043551080210247645,
+            "layer12_error": 0.03299469699358787,
+            "layer12_error_share": 0.03906951134291205
+          },
+          "stable": {
+            "series": 4355,
+            "actual_units": 74511,
+            "forecast_units": 75086.06845622498,
+            "bias_units": 575.0684562249808,
+            "relative_bias": 0.0077179001251490575,
+            "weight_share": 0.08772235207857745,
+            "layer12_error": 0.06684783819069531,
+            "layer12_error_share": 0.07915551923232013
+          },
+          "rising": {
+            "series": 1735,
+            "actual_units": 46706,
+            "forecast_units": 42155.317669630764,
+            "bias_units": -4550.682330369236,
+            "relative_bias": -0.09743249968674761,
+            "weight_share": 0.0364630082271528,
+            "layer12_error": 0.03027835573831399,
+            "layer12_error_share": 0.03585305127041109
+          }
+        },
+        "15-21": {
+          "falling": {
+            "series": 1821,
+            "actual_units": 74512,
+            "forecast_units": 73824.14436144961,
+            "bias_units": -687.8556385503907,
+            "relative_bias": -0.00923147464234475,
+            "weight_share": 0.0673049177560187,
+            "layer12_error": 0.053560474222974705,
+            "layer12_error_share": 0.06342175397437132
+          },
+          "stable": {
+            "series": 3222,
+            "actual_units": 118364,
+            "forecast_units": 118147.90730257146,
+            "bias_units": -216.0926974285394,
+            "relative_bias": -0.0018256623418314577,
+            "weight_share": 0.1163750711495303,
+            "layer12_error": 0.09195152638784712,
+            "layer12_error_share": 0.10888116971967435
+          },
+          "rising": {
+            "series": 1246,
+            "actual_units": 58925,
+            "forecast_units": 57250.63750015823,
+            "bias_units": -1674.3624998417727,
+            "relative_bias": -0.02841514636982223,
+            "weight_share": 0.046209487721914536,
+            "layer12_error": 0.0422161443126263,
+            "layer12_error_share": 0.04998876423677113
+          }
+        },
+        "22-28": {
+          "falling": {
+            "series": 1583,
+            "actual_units": 197462,
+            "forecast_units": 195501.82891011226,
+            "bias_units": -1960.1710898877354,
+            "relative_bias": -0.009926826882578621,
+            "weight_share": 0.15931724251080204,
+            "layer12_error": 0.14674173823455267,
+            "layer12_error_share": 0.1737590743005657
+          },
+          "stable": {
+            "series": 2927,
+            "actual_units": 413370,
+            "forecast_units": 400968.7926492853,
+            "bias_units": -12401.207350714714,
+            "relative_bias": -0.030000259696433496,
+            "weight_share": 0.30881343867138933,
+            "layer12_error": 0.26726577716268235,
+            "layer12_error_share": 0.31647338099388794
+          },
+          "rising": {
+            "series": 747,
+            "actual_units": 95361,
+            "forecast_units": 95112.12989417624,
+            "bias_units": -248.87010582376388,
+            "relative_bias": -0.0026097682052805826,
+            "weight_share": 0.06387694209086887,
+            "layer12_error": 0.06020441447453083,
+            "layer12_error_share": 0.0712889424219648
+          }
+        }
+      }
+    }
+  ]
+}

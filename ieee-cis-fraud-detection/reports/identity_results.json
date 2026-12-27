@@ -1,0 +1,730 @@
+{
+  "status": "IDENTITY_DEVELOPMENT_COMPLETE",
+  "manifest": {
+    "driver_sha256": "dc3711c4fedf4124543a4e1601bbb17ef4cef6b13517e6597767a8eac8cdce47",
+    "protocol_sha256": "7dc79561b0bbb406b4faf5fbb959a585489436ec311e6e4362a2f3ef008364c7",
+    "rolling_report_sha256": "1e2ed1cf8c91c6e07842f878a0e64d6fd29df02a6c26f356d52845914c461c96",
+    "rolling_split_sha256": "0e3b2c7baaefd034bb55ceada0bab4dd874b7c08d6b31190c16163fe97ca098f",
+    "data_files": {
+      "train_transaction.csv": {
+        "bytes": 683351067,
+        "sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642"
+      },
+      "train_identity.csv": {
+        "bytes": 26529680,
+        "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c"
+      },
+      "test_transaction.csv": {
+        "bytes": 613194934,
+        "sha256": "2a8e51f1d335a86025d2b7f45beb9b78d0ab1edd726ef531d8b71a8a0065c011"
+      },
+      "test_identity.csv": {
+        "bytes": 25797161,
+        "sha256": "3e5978cb13ca5e72f52babc4349ae0125e14b87ca8bfabe952ab67bb4ff1e10b"
+      },
+      "sample_submission.csv": {
+        "bytes": 6080314,
+        "sha256": "50d7e0d6fcfc6e498efc297001f252101512ccdcb34aefbde6db98f8242a3626"
+      }
+    },
+    "model": {
+      "objective": "binary",
+      "n_estimators": 400,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 100,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "random_state": 2026,
+      "deterministic": true,
+      "force_col_wise": true,
+      "verbosity": -1,
+      "n_jobs": 8
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "polars": "2.2.0",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0"
+    },
+    "identity_rows": {
+      "train": 144233,
+      "test": 141907
+    },
+    "payload_fields": [
+      "id_01",
+      "id_02",
+      "id_03",
+      "id_04",
+      "id_05",
+      "id_06",
+      "id_07",
+      "id_08",
+      "id_09",
+      "id_10",
+      "id_11",
+      "id_12",
+      "id_13",
+      "id_14",
+      "id_15",
+      "id_16",
+      "id_17",
+      "id_18",
+      "id_19",
+      "id_20",
+      "id_21",
+      "id_22",
+      "id_23",
+      "id_24",
+      "id_25",
+      "id_26",
+      "id_27",
+      "id_28",
+      "id_29",
+      "id_30",
+      "id_31",
+      "id_32",
+      "id_33",
+      "id_34",
+      "id_35",
+      "id_36",
+      "id_37",
+      "id_38",
+      "DeviceType",
+      "DeviceInfo"
+    ]
+  },
+  "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+  "run_directory": "artifacts/experiments/identity-20261129T195340846446Z",
+  "windows": [
+    {
+      "window": "w1",
+      "train_rows": 250367,
+      "models": {
+        "E001_transaction": {
+          "rows": 86814,
+          "positives": 3486,
+          "positive_rate": 0.0401548137397194,
+          "roc_auc": 0.8790499700414562,
+          "average_precision": 0.5605599348729581,
+          "groups": {
+            "seen": {
+              "rows": 68920,
+              "positives": 1685,
+              "positive_rate": 0.024448636099825886,
+              "roc_auc": 0.8299487006798203,
+              "average_precision": 0.33274477854265233
+            },
+            "unseen_complete": {
+              "rows": 5738,
+              "positives": 248,
+              "positive_rate": 0.043220634367375395,
+              "roc_auc": 0.8033029261413713,
+              "average_precision": 0.4039357390601047
+            },
+            "incomplete": {
+              "rows": 12156,
+              "positives": 1553,
+              "positive_rate": 0.12775584073708457,
+              "roc_auc": 0.9334270956494047,
+              "average_precision": 0.8035071198751013
+            },
+            "identity_present": {
+              "rows": 17288,
+              "positives": 2014,
+              "positive_rate": 0.11649699213327164,
+              "roc_auc": 0.9309103006725606,
+              "average_precision": 0.7953789808255876
+            },
+            "identity_missing": {
+              "rows": 69526,
+              "positives": 1472,
+              "positive_rate": 0.021171935678738887,
+              "roc_auc": 0.7942891778076488,
+              "average_precision": 0.1834960905977395
+            }
+          }
+        },
+        "E003_identity_presence": {
+          "rows": 86814,
+          "positives": 3486,
+          "positive_rate": 0.0401548137397194,
+          "roc_auc": 0.8772851858388128,
+          "average_precision": 0.5582411955906141,
+          "groups": {
+            "seen": {
+              "rows": 68920,
+              "positives": 1685,
+              "positive_rate": 0.024448636099825886,
+              "roc_auc": 0.8276091453886772,
+              "average_precision": 0.33096375552326024
+            },
+            "unseen_complete": {
+              "rows": 5738,
+              "positives": 248,
+              "positive_rate": 0.043220634367375395,
+              "roc_auc": 0.7977223984957988,
+              "average_precision": 0.40087095311011967
+            },
+            "incomplete": {
+              "rows": 12156,
+              "positives": 1553,
+              "positive_rate": 0.12775584073708457,
+              "roc_auc": 0.9322439936843738,
+              "average_precision": 0.801480762909268
+            },
+            "identity_present": {
+              "rows": 17288,
+              "positives": 2014,
+              "positive_rate": 0.11649699213327164,
+              "roc_auc": 0.9284835437000575,
+              "average_precision": 0.7922723603334568
+            },
+            "identity_missing": {
+              "rows": 69526,
+              "positives": 1472,
+              "positive_rate": 0.021171935678738887,
+              "roc_auc": 0.7927002811306495,
+              "average_precision": 0.1870776126019983
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "39111f8709292960cbcb338c9d685eb291999ed6d90134b9160ac4815aa1d253",
+            "model_sha256": "537470c63b93d3312ef776eb2d7fba443fb7d7b5eff8e65d6ab281a94aae705d"
+          }
+        },
+        "E004_identity_payload": {
+          "rows": 86814,
+          "positives": 3486,
+          "positive_rate": 0.0401548137397194,
+          "roc_auc": 0.8749284962843474,
+          "average_precision": 0.5429186714549368,
+          "groups": {
+            "seen": {
+              "rows": 68920,
+              "positives": 1685,
+              "positive_rate": 0.024448636099825886,
+              "roc_auc": 0.8263841360708565,
+              "average_precision": 0.3253470178803245
+            },
+            "unseen_complete": {
+              "rows": 5738,
+              "positives": 248,
+              "positive_rate": 0.043220634367375395,
+              "roc_auc": 0.7974550502379694,
+              "average_precision": 0.37722983235959423
+            },
+            "incomplete": {
+              "rows": 12156,
+              "positives": 1553,
+              "positive_rate": 0.12775584073708457,
+              "roc_auc": 0.9227233675436837,
+              "average_precision": 0.7811652004398691
+            },
+            "identity_present": {
+              "rows": 17288,
+              "positives": 2014,
+              "positive_rate": 0.11649699213327164,
+              "roc_auc": 0.9218361511322016,
+              "average_precision": 0.7786001242045859
+            },
+            "identity_missing": {
+              "rows": 69526,
+              "positives": 1472,
+              "positive_rate": 0.021171935678738887,
+              "roc_auc": 0.7926477283544652,
+              "average_precision": 0.16920629472094248
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "fcc886343730dbd3f3322f32c4c9d63ca1ad02d21397d03fddf1d55bafc3e387",
+            "model_sha256": "e99dbbd3199e80df2bd3c222d5a10210326ac6bda54c70325aaa5c6c536b8182"
+          }
+        }
+      },
+      "contrasts": {
+        "E003_identity_presence_minus_E001_transaction": {
+          "roc_auc": -0.0017647842026434768,
+          "average_precision": -0.00231873928234394,
+          "day_resample_ci_95": [
+            -0.004359870002381649,
+            0.0009152268828973533
+          ]
+        },
+        "E004_identity_payload_minus_E003_identity_presence": {
+          "roc_auc": -0.00235668955446533,
+          "average_precision": -0.015322524135677362,
+          "day_resample_ci_95": [
+            -0.00558924115718897,
+            0.0012754833467844226
+          ]
+        },
+        "E004_identity_payload_minus_E001_transaction": {
+          "roc_auc": -0.004121473757108807,
+          "average_precision": -0.017641263418021302,
+          "day_resample_ci_95": [
+            -0.007534119920171506,
+            -0.00041653542818416884
+          ]
+        }
+      },
+      "payload_unknown_categorical": {
+        "id_12": 0,
+        "id_13": 8326,
+        "id_14": 0,
+        "id_15": 0,
+        "id_16": 0,
+        "id_17": 3,
+        "id_18": 3,
+        "id_19": 54,
+        "id_20": 75,
+        "id_21": 51,
+        "id_22": 3,
+        "id_23": 0,
+        "id_24": 2,
+        "id_25": 57,
+        "id_26": 11,
+        "id_27": 0,
+        "id_28": 0,
+        "id_29": 0,
+        "id_30": 915,
+        "id_31": 4754,
+        "id_32": 0,
+        "id_33": 118,
+        "id_34": 0,
+        "id_35": 0,
+        "id_36": 0,
+        "id_37": 0,
+        "id_38": 0,
+        "DeviceType": 0,
+        "DeviceInfo": 459
+      }
+    },
+    {
+      "window": "w2",
+      "train_rows": 340586,
+      "models": {
+        "E001_transaction": {
+          "rows": 77823,
+          "positives": 2637,
+          "positive_rate": 0.03388458424887244,
+          "roc_auc": 0.8769404575426801,
+          "average_precision": 0.48613175104641265,
+          "groups": {
+            "seen": {
+              "rows": 65459,
+              "positives": 1528,
+              "positive_rate": 0.02334285583342245,
+              "roc_auc": 0.8428846788844091,
+              "average_precision": 0.32048540613847415
+            },
+            "unseen_complete": {
+              "rows": 4118,
+              "positives": 153,
+              "positive_rate": 0.03715395823215153,
+              "roc_auc": 0.8373167173552901,
+              "average_precision": 0.4153742492303394
+            },
+            "incomplete": {
+              "rows": 8246,
+              "positives": 956,
+              "positive_rate": 0.11593499878729081,
+              "roc_auc": 0.9161875613409782,
+              "average_precision": 0.734697529695149
+            },
+            "identity_present": {
+              "rows": 13613,
+              "positives": 1277,
+              "positive_rate": 0.09380738999485785,
+              "roc_auc": 0.9197912000910045,
+              "average_precision": 0.7155003571859215
+            },
+            "identity_missing": {
+              "rows": 64210,
+              "positives": 1360,
+              "positive_rate": 0.021180501479520324,
+              "roc_auc": 0.8226147047124339,
+              "average_precision": 0.24016354227316394
+            }
+          }
+        },
+        "E003_identity_presence": {
+          "rows": 77823,
+          "positives": 2637,
+          "positive_rate": 0.03388458424887244,
+          "roc_auc": 0.8753222560445494,
+          "average_precision": 0.48756875467550864,
+          "groups": {
+            "seen": {
+              "rows": 65459,
+              "positives": 1528,
+              "positive_rate": 0.02334285583342245,
+              "roc_auc": 0.8395741418615504,
+              "average_precision": 0.31926225442326206
+            },
+            "unseen_complete": {
+              "rows": 4118,
+              "positives": 153,
+              "positive_rate": 0.03715395823215153,
+              "roc_auc": 0.8319082824386584,
+              "average_precision": 0.41847402597939765
+            },
+            "incomplete": {
+              "rows": 8246,
+              "positives": 956,
+              "positive_rate": 0.11593499878729081,
+              "roc_auc": 0.9183115375564626,
+              "average_precision": 0.735544740018029
+            },
+            "identity_present": {
+              "rows": 13613,
+              "positives": 1277,
+              "positive_rate": 0.09380738999485785,
+              "roc_auc": 0.9194749125757822,
+              "average_precision": 0.7155779344890338
+            },
+            "identity_missing": {
+              "rows": 64210,
+              "positives": 1360,
+              "positive_rate": 0.021180501479520324,
+              "roc_auc": 0.8195452349197435,
+              "average_precision": 0.2389232826285223
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "a486026305f4516eb1f6325eeed1410b20ec364ecbd269658c776c759dc46a15",
+            "model_sha256": "f998cd4cebd954ebbed941d1f3676ae9bb1f7972681b7e823538b3a79ffb1a6f"
+          }
+        },
+        "E004_identity_payload": {
+          "rows": 77823,
+          "positives": 2637,
+          "positive_rate": 0.03388458424887244,
+          "roc_auc": 0.877513391362799,
+          "average_precision": 0.4800785810759398,
+          "groups": {
+            "seen": {
+              "rows": 65459,
+              "positives": 1528,
+              "positive_rate": 0.02334285583342245,
+              "roc_auc": 0.845991789782194,
+              "average_precision": 0.3209267054870125
+            },
+            "unseen_complete": {
+              "rows": 4118,
+              "positives": 153,
+              "positive_rate": 0.03715395823215153,
+              "roc_auc": 0.8344254053029365,
+              "average_precision": 0.4413412806500777
+            },
+            "incomplete": {
+              "rows": 8246,
+              "positives": 956,
+              "positive_rate": 0.11593499878729081,
+              "roc_auc": 0.9112484288100281,
+              "average_precision": 0.7193902163207807
+            },
+            "identity_present": {
+              "rows": 13613,
+              "positives": 1277,
+              "positive_rate": 0.09380738999485785,
+              "roc_auc": 0.9225015920704228,
+              "average_precision": 0.7071299288485698
+            },
+            "identity_missing": {
+              "rows": 64210,
+              "positives": 1360,
+              "positive_rate": 0.021180501479520324,
+              "roc_auc": 0.8222783529879734,
+              "average_precision": 0.24090833071916112
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "5ac7326c032e88385d7dadfa02c8e1b014f9ada5cdea6f144d0ef4d469c7462f",
+            "model_sha256": "24f368170f910e1ed7d66235320db665d6b133e27732e0114d162539e0500a1b"
+          }
+        }
+      },
+      "contrasts": {
+        "E003_identity_presence_minus_E001_transaction": {
+          "roc_auc": -0.0016182014981307447,
+          "average_precision": 0.0014370036290959898,
+          "day_resample_ci_95": [
+            -0.004033648970631897,
+            0.0006489517794266151
+          ]
+        },
+        "E004_identity_payload_minus_E003_identity_presence": {
+          "roc_auc": 0.0021911353182496596,
+          "average_precision": -0.007490173599568828,
+          "day_resample_ci_95": [
+            -0.00015799627589853485,
+            0.00469740689305446
+          ]
+        },
+        "E004_identity_payload_minus_E001_transaction": {
+          "roc_auc": 0.0005729338201189149,
+          "average_precision": -0.006053169970472838,
+          "day_resample_ci_95": [
+            -0.002057176868850361,
+            0.0031700987856310963
+          ]
+        }
+      },
+      "payload_unknown_categorical": {
+        "id_12": 0,
+        "id_13": 6436,
+        "id_14": 0,
+        "id_15": 0,
+        "id_16": 0,
+        "id_17": 3,
+        "id_18": 0,
+        "id_19": 37,
+        "id_20": 54,
+        "id_21": 45,
+        "id_22": 3,
+        "id_23": 0,
+        "id_24": 10,
+        "id_25": 36,
+        "id_26": 13,
+        "id_27": 0,
+        "id_28": 0,
+        "id_29": 0,
+        "id_30": 6,
+        "id_31": 5406,
+        "id_32": 0,
+        "id_33": 309,
+        "id_34": 0,
+        "id_35": 0,
+        "id_36": 0,
+        "id_37": 0,
+        "id_38": 0,
+        "DeviceType": 0,
+        "DeviceInfo": 454
+      }
+    },
+    {
+      "window": "w3",
+      "train_rows": 427647,
+      "models": {
+        "E001_transaction": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.8933245024239961,
+          "average_precision": 0.5258790651707783,
+          "groups": {
+            "seen": {
+              "rows": 65239,
+              "positives": 1493,
+              "positive_rate": 0.022885084075476327,
+              "roc_auc": 0.8600217543297937,
+              "average_precision": 0.3688554705196654
+            },
+            "unseen_complete": {
+              "rows": 3429,
+              "positives": 119,
+              "positive_rate": 0.0347039953339166,
+              "roc_auc": 0.8588539947701135,
+              "average_precision": 0.47609214356175045
+            },
+            "incomplete": {
+              "rows": 9876,
+              "positives": 1162,
+              "positive_rate": 0.11765897124341838,
+              "roc_auc": 0.9170202400473727,
+              "average_precision": 0.7154715213267018
+            },
+            "identity_present": {
+              "rows": 17182,
+              "positives": 1583,
+              "positive_rate": 0.0921313001978815,
+              "roc_auc": 0.9196784485391273,
+              "average_precision": 0.7106996468237495
+            },
+            "identity_missing": {
+              "rows": 61362,
+              "positives": 1191,
+              "positive_rate": 0.019409406473061504,
+              "roc_auc": 0.8403293058109326,
+              "average_precision": 0.25906137824179437
+            }
+          }
+        },
+        "E003_identity_presence": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.8934563095026604,
+          "average_precision": 0.5239732107605729,
+          "groups": {
+            "seen": {
+              "rows": 65239,
+              "positives": 1493,
+              "positive_rate": 0.022885084075476327,
+              "roc_auc": 0.8600901037059147,
+              "average_precision": 0.36508968091967253
+            },
+            "unseen_complete": {
+              "rows": 3429,
+              "positives": 119,
+              "positive_rate": 0.0347039953339166,
+              "roc_auc": 0.8706060067531545,
+              "average_precision": 0.47991078414116517
+            },
+            "incomplete": {
+              "rows": 9876,
+              "positives": 1162,
+              "positive_rate": 0.11765897124341838,
+              "roc_auc": 0.9153296849156026,
+              "average_precision": 0.713869175978112
+            },
+            "identity_present": {
+              "rows": 17182,
+              "positives": 1583,
+              "positive_rate": 0.0921313001978815,
+              "roc_auc": 0.9200099970773351,
+              "average_precision": 0.7101732473038226
+            },
+            "identity_missing": {
+              "rows": 61362,
+              "positives": 1191,
+              "positive_rate": 0.019409406473061504,
+              "roc_auc": 0.8397386996458358,
+              "average_precision": 0.24991866880600228
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "a04b116a93d3a85d348b39664cac7d702032f13a08f213c33dc24f7f36cb7d15",
+            "model_sha256": "67e5d090240dc56266671144683edf7bf05884bf33cc92aad27e58c9125b6263"
+          }
+        },
+        "E004_identity_payload": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.8908315340537937,
+          "average_precision": 0.5200912053991064,
+          "groups": {
+            "seen": {
+              "rows": 65239,
+              "positives": 1493,
+              "positive_rate": 0.022885084075476327,
+              "roc_auc": 0.8529114596192621,
+              "average_precision": 0.3616164706127158
+            },
+            "unseen_complete": {
+              "rows": 3429,
+              "positives": 119,
+              "positive_rate": 0.0347039953339166,
+              "roc_auc": 0.8658254842722587,
+              "average_precision": 0.4869255886897494
+            },
+            "incomplete": {
+              "rows": 9876,
+              "positives": 1162,
+              "positive_rate": 0.11765897124341838,
+              "roc_auc": 0.9213832608377047,
+              "average_precision": 0.7109042090231554
+            },
+            "identity_present": {
+              "rows": 17182,
+              "positives": 1583,
+              "positive_rate": 0.0921313001978815,
+              "roc_auc": 0.9190187734550748,
+              "average_precision": 0.7094418095066617
+            },
+            "identity_missing": {
+              "rows": 61362,
+              "positives": 1191,
+              "positive_rate": 0.019409406473061504,
+              "roc_auc": 0.8375031105374312,
+              "average_precision": 0.2583810104243471
+            }
+          },
+          "checkpoint": {
+            "manifest_sha256": "7e3449dfe81cb486915f4bd39be30dd63c573846d5c284a38bf15d46c49b1ef6",
+            "prediction_sha256": "400e6969d01ce11f959d4fd0d687273e1e72a6f305aecad2203b02d7a0660718",
+            "model_sha256": "8b49d390aaf5b1c7eedc88c80c9d47c0521f4a7b069f73142eca8b252aebd625"
+          }
+        }
+      },
+      "contrasts": {
+        "E003_identity_presence_minus_E001_transaction": {
+          "roc_auc": 0.0001318070786643366,
+          "average_precision": -0.0019058544102054098,
+          "day_resample_ci_95": [
+            -0.0019357146840491535,
+            0.002187338270068524
+          ]
+        },
+        "E004_identity_payload_minus_E003_identity_presence": {
+          "roc_auc": -0.002624775448866745,
+          "average_precision": -0.003882005361466545,
+          "day_resample_ci_95": [
+            -0.006193118753133825,
+            0.0012340935300128113
+          ]
+        },
+        "E004_identity_payload_minus_E001_transaction": {
+          "roc_auc": -0.0024929683702024086,
+          "average_precision": -0.005787859771671955,
+          "day_resample_ci_95": [
+            -0.006443177666436462,
+            0.0013763987749536076
+          ]
+        }
+      },
+      "payload_unknown_categorical": {
+        "id_12": 0,
+        "id_13": 3667,
+        "id_14": 0,
+        "id_15": 0,
+        "id_16": 0,
+        "id_17": 8,
+        "id_18": 0,
+        "id_19": 23,
+        "id_20": 25,
+        "id_21": 52,
+        "id_22": 3,
+        "id_23": 0,
+        "id_24": 11,
+        "id_25": 44,
+        "id_26": 9,
+        "id_27": 0,
+        "id_28": 0,
+        "id_29": 0,
+        "id_30": 140,
+        "id_31": 8067,
+        "id_32": 0,
+        "id_33": 84,
+        "id_34": 0,
+        "id_35": 0,
+        "id_36": 0,
+        "id_37": 0,
+        "id_38": 0,
+        "DeviceType": 0,
+        "DeviceInfo": 418
+      }
+    }
+  ],
+  "equal_window_means": {
+    "E001_transaction": {
+      "roc_auc": 0.8831049766693774,
+      "average_precision": 0.524190250363383
+    },
+    "E003_identity_presence": {
+      "roc_auc": 0.8820212504620075,
+      "average_precision": 0.5232610536755652
+    },
+    "E004_identity_payload": {
+      "roc_auc": 0.88109114056698,
+      "average_precision": 0.5143628193099943
+    }
+  }
+}

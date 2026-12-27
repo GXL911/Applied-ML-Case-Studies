@@ -1,0 +1,26 @@
+{
+  "observation": "相同的开发窗曾把长历史版排在第一，而它在较早年份的确认窗退步。",
+  "competing_explanations": "长历史的日节奏可能较稳，近期误差反馈可能更重要，全网日节奏可能有价值，或者周总量估计仍限制收益。",
+  "baseline": "已经重放的门店日历提交版。用 2014、2015、2016 已使用的七窗初筛，三个年份等权。",
+  "change": "同一批对照分别使用长历史日分布、全网日约束、近期误差校正的长历史日分布，以及仅混合每周总量。",
+  "decision": "跨年平均总 WRMSSE 改善至少 0.005、至少两个年份改善、任一年平均最多退步 0.005。只选跨年平均改善最大的候选，另一个已登记窗口改善至少 0.005 才升级。",
+  "development_origins_by_year": {
+    "2014": [1185, 1213],
+    "2015": [1521, 1549],
+    "2016": [1857, 1885, 1913]
+  },
+  "confirmation_origin": 1605,
+  "confirmation_dates": ["2015-06-22", "2015-07-19"],
+  "confirmation_reason": "First 28-day window after the previously observed 2015-05-25 to 2015-06-21 spring window, so it tests transfer into the summer calendar.",
+  "order": ["long_day", "network_day", "adapted_day", "weekly_volume"],
+  "minimum_year_macro_gain": 0.005,
+  "minimum_improved_years": 2,
+  "maximum_year_mean_loss": 0.005,
+  "minimum_confirmation_gain": 0.005,
+  "adaptation": {
+    "historical_holdbacks": [56, 28],
+    "ratio_clip": [0.8, 1.25],
+    "ratio_share": 0.5
+  },
+  "weekly_model_share": 0.5
+}

@@ -1,0 +1,19 @@
+M5 第四轮复现
+
+round04_protocol.json 记录训练改动、跨年开发窗和预留确认窗。
+2015-04-27 至 2015-05-24 曾用于第三轮确认，这一轮已作为开发窗。
+round02/ 和 round03/ 中的记录与逐行预测提供原直接模型的参照。
+
+protocol.json 记录数据归档的下载地址和 SHA-256。把归档保存为
+data/m5.zip，使用 Python 3.12 安装 requirements.txt。
+
+python -m pip install -r requirements.txt
+python run_round04.py develop --run-dir replay
+python run_round04.py confirm --run-dir replay
+
+开发预测键为 d_<起点>_seasonal 或 d_<起点>_weighted。
+预测数组两轴分别是未来 28 天、原销量面板商品－门店的行顺序。
+
+确认窗按起点前历史处理评分分母。在受影响层级剔除正权重但
+缩放分母无效的序列，并归一该层剩余权重。受影响序列仍计入
+其他层的销量汇总。这个口径在候选模型评分前确定。

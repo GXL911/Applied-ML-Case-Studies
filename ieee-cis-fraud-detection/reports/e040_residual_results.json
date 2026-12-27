@@ -1,0 +1,2558 @@
+{
+  "status": "E040_RESIDUAL_AUDIT_COMPLETE",
+  "directory": "artifacts/experiments/e040-residual-20261130T172415399427Z",
+  "manifest_sha256": "7637704b0ffb015e77bd297b4547913da9ed0283d2c65853e4c1c8fb046006f7",
+  "results": [
+    {
+      "case": {
+        "name": "w0_112",
+        "start": 6134332,
+        "end": 15811132,
+        "windows": 4,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e031": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8528385550795167,
+            "average_precision": 0.47863924233304683
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7735601066874233,
+            "average_precision": 0.12608405389631108
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.9195824535025338,
+            "average_precision": 0.5200768154278812
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7153053488625737,
+            "average_precision": 0.0941802001667
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7434406451003484,
+            "average_precision": 0.050999849592698175
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9016763098776653,
+            "average_precision": 0.7176908446358292
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7371519084800889,
+            "average_precision": 0.0923039990750344
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7163803703290023,
+            "average_precision": 0.072959567389939
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.706426870015666,
+            "average_precision": 0.10361041288057288
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.6779896346500731,
+            "average_precision": 0.112476031206467
+          }
+        },
+        "e039": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8642663919037281,
+            "average_precision": 0.48446076812262173
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7922879350972843,
+            "average_precision": 0.12715958423116314
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.9175532957531649,
+            "average_precision": 0.45370648906982797
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7389585264641483,
+            "average_precision": 0.10150098501041888
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7654893149598133,
+            "average_precision": 0.0639335602783164
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9077565984791247,
+            "average_precision": 0.7251488115291238
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7591603664101495,
+            "average_precision": 0.10214842898646335
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7347179284121562,
+            "average_precision": 0.07605110711836202
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.7340491951544919,
+            "average_precision": 0.11181901956084019
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.7018773720059399,
+            "average_precision": 0.11401470797534241
+          }
+        },
+        "e040": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8681322019843852,
+            "average_precision": 0.49458379895999177
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7983515371972251,
+            "average_precision": 0.13039254245824386
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.8955485658272091,
+            "average_precision": 0.4239251542387813
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7515315595769304,
+            "average_precision": 0.10920359907672109
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7706685908579382,
+            "average_precision": 0.0778044543015129
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9115541904478925,
+            "average_precision": 0.7337655167922855
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7826037054146526,
+            "average_precision": 0.1099958426862973
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7493721505739449,
+            "average_precision": 0.09267576472939479
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.7410904198398217,
+            "average_precision": 0.11654470354871267
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.7097700670259505,
+            "average_precision": 0.1272902381094434
+          }
+        },
+        "rank_blend": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8711967711983455,
+            "average_precision": 0.498079786490369
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.8041783606023208,
+            "average_precision": 0.13487580486969006
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.9078453182689008,
+            "average_precision": 0.45586613240265894
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7554770235003353,
+            "average_precision": 0.10958613648243286
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7758106252940309,
+            "average_precision": 0.07963285487768867
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9123273660628477,
+            "average_precision": 0.7358008888002837
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.783947810214866,
+            "average_precision": 0.11193989275031624
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7523763008610942,
+            "average_precision": 0.0932773790661428
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.7464740477217682,
+            "average_precision": 0.11700922407549708
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.713138343308723,
+            "average_precision": 0.12400723724950971
+          }
+        }
+      },
+      "residuals": {
+        "e031": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              63030585,
+              123969915,
+              44394255,
+              53470815
+            ],
+            [
+              295139824,
+              580487376,
+              207875472,
+              250376336
+            ],
+            [
+              33758754,
+              66397446,
+              23777262,
+              28638606
+            ],
+            [
+              480456866,
+              944972934,
+              338399598,
+              407586574
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5068765.0,
+              19086362.0,
+              5661466.0,
+              12044949.0
+            ],
+            [
+              47887506.0,
+              165261651.0,
+              51533414.0,
+              95937026.0
+            ],
+            [
+              5566646.0,
+              19642624.0,
+              6100279.0,
+              11472196.0
+            ],
+            [
+              16028659.0,
+              61061090.0,
+              17790180.0,
+              40075416.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.010617393076285956,
+            "w_new_with_peer": 0.09146438065661393,
+            "w_without_history": 0.010850785266210005,
+            "other_products": 0.03422888592137343
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.07214792625896627,
+            "w_new_with_peer": 0.6215240731431759,
+            "w_without_history": 0.07373388642706709,
+            "other_products": 0.23259411417079073
+          },
+          "within_w_error_share": 0.5615278816067669
+        },
+        "e039": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              63030585,
+              123969915,
+              44394255,
+              53470815
+            ],
+            [
+              295139824,
+              580487376,
+              207875472,
+              250376336
+            ],
+            [
+              33758754,
+              66397446,
+              23777262,
+              28638606
+            ],
+            [
+              480456866,
+              944972934,
+              338399598,
+              407586574
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5196664.0,
+              21041443.0,
+              6140221.0,
+              13066084.0
+            ],
+            [
+              40017563.0,
+              151531280.0,
+              46283594.0,
+              88265890.0
+            ],
+            [
+              4709231.0,
+              18366517.0,
+              5576022.0,
+              10752657.0
+            ],
+            [
+              13429785.0,
+              57077101.0,
+              16110100.0,
+              37597172.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.011526120689120492,
+            "w_new_with_peer": 0.08270870956636603,
+            "w_without_history": 0.009994192053527683,
+            "other_products": 0.03150458578725766
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.08491722021376866,
+            "w_new_with_peer": 0.6093458409188031,
+            "w_without_history": 0.073630931894473,
+            "other_products": 0.23210600697295533
+          },
+          "within_w_error_share": 0.5584531646760034
+        },
+        "e040": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              63030585,
+              123969915,
+              44394255,
+              53470815
+            ],
+            [
+              295139824,
+              580487376,
+              207875472,
+              250376336
+            ],
+            [
+              33758754,
+              66397446,
+              23777262,
+              28638606
+            ],
+            [
+              480456866,
+              944972934,
+              338399598,
+              407586574
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              6583635.0,
+              25534233.0,
+              7537589.0,
+              14330477.0
+            ],
+            [
+              35516324.0,
+              144232793.0,
+              42334689.0,
+              80609487.0
+            ],
+            [
+              4385746.0,
+              18560155.0,
+              5452873.0,
+              10330443.0
+            ],
+            [
+              13819810.0,
+              58524373.0,
+              16117517.0,
+              36049324.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.013692517152579582,
+            "w_new_with_peer": 0.07677246273766973,
+            "w_without_history": 0.009822937731863206,
+            "other_products": 0.03157988039350225
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.10383518462148143,
+            "w_new_with_peer": 0.5821926497064804,
+            "w_without_history": 0.07449079972276514,
+            "other_products": 0.23948136594927297
+          },
+          "within_w_error_share": 0.5580441867989023
+        },
+        "rank_blend": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              63030585,
+              123969915,
+              44394255,
+              53470815
+            ],
+            [
+              295139824,
+              580487376,
+              207875472,
+              250376336
+            ],
+            [
+              33758754,
+              66397446,
+              23777262,
+              28638606
+            ],
+            [
+              480456866,
+              944972934,
+              338399598,
+              407586574
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5808563.5,
+              23646906.0,
+              6959095.0,
+              13921973.5
+            ],
+            [
+              34051099.5,
+              141942501.0,
+              41825718.0,
+              82243458.5
+            ],
+            [
+              4159496.0,
+              18030235.0,
+              5330609.5,
+              10373448.5
+            ],
+            [
+              12715990.5,
+              55569274.5,
+              15524134.0,
+              35734188.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.01276691647062129,
+            "w_new_with_peer": 0.07610528181142817,
+            "w_without_history": 0.009611047126807725,
+            "other_products": 0.030319983392797244
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.09911953752557873,
+            "w_new_with_peer": 0.5908647051746162,
+            "w_without_history": 0.07461806055815484,
+            "other_products": 0.23539769674165026
+          },
+          "within_w_error_share": 0.554812655753134
+        }
+      },
+      "new_w_direction_rows": {
+        "w_new_prior_only": 35131,
+        "w_new_later_only": 34832,
+        "w_new_both": 74260
+      },
+      "head": {
+        "rows": 2670,
+        "true_positives": {
+          "e031": {
+            "w_seen": 253,
+            "w_new_with_peer": 465,
+            "w_without_history": 26,
+            "other_products": 0
+          },
+          "e039": {
+            "w_seen": 207,
+            "w_new_with_peer": 451,
+            "w_without_history": 26,
+            "other_products": 0
+          },
+          "e040": {
+            "w_seen": 193,
+            "w_new_with_peer": 486,
+            "w_without_history": 28,
+            "other_products": 0
+          },
+          "rank_blend": {
+            "w_seen": 205,
+            "w_new_with_peer": 494,
+            "w_without_history": 30,
+            "other_products": 0
+          }
+        },
+        "complement_e039_e040": {
+          "common_positive": 415,
+          "only_e039_positive": 269,
+          "only_e040_positive": 292
+        }
+      },
+      "rank_correlation_e039_e040": 0.8404686238482991
+    },
+    {
+      "case": {
+        "name": "wm1_140",
+        "start": 3715132,
+        "end": 15811132,
+        "windows": 5,
+        "train_rows": 47417,
+        "train_positives": 1312
+      },
+      "metrics": {
+        "e031": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8338060801279751,
+            "average_precision": 0.4428899712853216
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7401068044157721,
+            "average_precision": 0.10436090053525873
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.9029272682421449,
+            "average_precision": 0.6038809673751306
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7068152300140403,
+            "average_precision": 0.07868641096527043
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7122937363580811,
+            "average_precision": 0.045019339642185116
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.8857573020751061,
+            "average_precision": 0.6799351324238373
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7158454521359114,
+            "average_precision": 0.07144362336232316
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.6898666168272577,
+            "average_precision": 0.0491015235230391
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.7067285202162573,
+            "average_precision": 0.09191080818739016
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6592132163200781,
+            "average_precision": 0.10062746201991088
+          }
+        },
+        "e039": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.844530320890929,
+            "average_precision": 0.4480588333812936
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7597677306137334,
+            "average_precision": 0.10813086747175006
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.9112178985800193,
+            "average_precision": 0.5905714069864474
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7322428988772328,
+            "average_precision": 0.08567843225758925
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.739283828431197,
+            "average_precision": 0.05979703477739008
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.8898010852776824,
+            "average_precision": 0.6821606292191739
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7493424421674454,
+            "average_precision": 0.08010550820722885
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7182626098161935,
+            "average_precision": 0.05547864490291235
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.7310859307130705,
+            "average_precision": 0.09886609554330317
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6823768439474185,
+            "average_precision": 0.10706207125577841
+          }
+        },
+        "e040": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8510691761263415,
+            "average_precision": 0.463741912685642
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7630868192317097,
+            "average_precision": 0.10234462546570536
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.8725519118212569,
+            "average_precision": 0.5187617938849601
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7427695627778047,
+            "average_precision": 0.08918591188498093
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7452561668799447,
+            "average_precision": 0.06604420493390832
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9022035414893572,
+            "average_precision": 0.7071499497117413
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7627253184470012,
+            "average_precision": 0.08110890329737909
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7320210182370713,
+            "average_precision": 0.061515675341491535
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.741911489388828,
+            "average_precision": 0.10251492889494178
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6919395899593279,
+            "average_precision": 0.10914844277530188
+          }
+        },
+        "rank_blend": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8535864290230077,
+            "average_precision": 0.4666214085297855
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.769078535120119,
+            "average_precision": 0.10874103555769442
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.8875855136977813,
+            "average_precision": 0.5710195422755021
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7473388765632973,
+            "average_precision": 0.09166729440961965
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7499669093585055,
+            "average_precision": 0.06841766165174606
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9014138246327066,
+            "average_precision": 0.7064821255715816
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7675622667991496,
+            "average_precision": 0.08526297253612625
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7358818056481222,
+            "average_precision": 0.06306859981796072
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.7462981999153321,
+            "average_precision": 0.10473807325234893
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6950723028444864,
+            "average_precision": 0.11139049793701347
+          }
+        }
+      },
+      "residuals": {
+        "e031": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              45029628,
+              168542520,
+              50736420,
+              59352888
+            ],
+            [
+              317335662,
+              1187763580,
+              357552930,
+              418275452
+            ],
+            [
+              32708088,
+              122423920,
+              36853320,
+              43112048
+            ],
+            [
+              493029621,
+              1845372890,
+              555513315,
+              649855066
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              4371149.0,
+              28684371.0,
+              8866378.0,
+              15560965.0
+            ],
+            [
+              54205657.0,
+              348234192.0,
+              108343489.0,
+              180400018.0
+            ],
+            [
+              5267201.0,
+              34102936.0,
+              10602931.0,
+              17869067.0
+            ],
+            [
+              15122490.0,
+              118517494.0,
+              36502265.0,
+              74241196.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.009004973303065924,
+            "w_new_with_peer": 0.10827727332063314,
+            "w_without_history": 0.01062780422920122,
+            "other_products": 0.038283869019124527
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.05418353036019652,
+            "w_new_with_peer": 0.6515116401611472,
+            "w_without_history": 0.06394821325223572,
+            "other_products": 0.23035661622642065
+          },
+          "within_w_error_share": 0.5680864953127986
+        },
+        "e039": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              45029628,
+              168542520,
+              50736420,
+              59352888
+            ],
+            [
+              317335662,
+              1187763580,
+              357552930,
+              418275452
+            ],
+            [
+              32708088,
+              122423920,
+              36853320,
+              43112048
+            ],
+            [
+              493029621,
+              1845372890,
+              555513315,
+              649855066
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              3997825.0,
+              29119644.0,
+              10191741.0,
+              16297283.0
+            ],
+            [
+              43893112.0,
+              318032133.0,
+              111590093.0,
+              171895312.0
+            ],
+            [
+              3444612.0,
+              27208260.0,
+              9608256.5,
+              15477987.0
+            ],
+            [
+              12295885.0,
+              109464092.0,
+              38304507.0,
+              71613323.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.00933765039076752,
+            "w_new_with_peer": 0.10110675372526982,
+            "w_without_history": 0.00873180667800085,
+            "other_products": 0.03629346831503259
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.06006090991039243,
+            "w_new_with_peer": 0.6503310118388917,
+            "w_without_history": 0.05616404901611068,
+            "other_products": 0.2334440292346051
+          },
+          "within_w_error_share": 0.5613326828108562
+        },
+        "e040": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              45029628,
+              168542520,
+              50736420,
+              59352888
+            ],
+            [
+              317335662,
+              1187763580,
+              357552930,
+              418275452
+            ],
+            [
+              32708088,
+              122423920,
+              36853320,
+              43112048
+            ],
+            [
+              493029621,
+              1845372890,
+              555513315,
+              649855066
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5738940.0,
+              37807690.0,
+              13160218.0,
+              19665425.0
+            ],
+            [
+              38557834.0,
+              305528945.0,
+              110823826.0,
+              167597287.0
+            ],
+            [
+              2798840.0,
+              25584440.0,
+              9388156.0,
+              15007103.0
+            ],
+            [
+              8845157.0,
+              93168090.0,
+              33468087.0,
+              63553524.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.011964092314947194,
+            "w_new_with_peer": 0.09751892400362601,
+            "w_without_history": 0.008268017803320333,
+            "other_products": 0.031179789751765098
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.0803332178239785,
+            "w_new_with_peer": 0.6547934233302403,
+            "w_without_history": 0.05551582666550128,
+            "other_products": 0.20935753218027997
+          },
+          "within_w_error_share": 0.5778822019623606
+        },
+        "rank_blend": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              45029628,
+              168542520,
+              50736420,
+              59352888
+            ],
+            [
+              317335662,
+              1187763580,
+              357552930,
+              418275452
+            ],
+            [
+              32708088,
+              122423920,
+              36853320,
+              43112048
+            ],
+            [
+              493029621,
+              1845372890,
+              555513315,
+              649855066
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5061982.5,
+              34941151.0,
+              12328318.0,
+              18756318.0
+            ],
+            [
+              36647648.5,
+              300101680.5,
+              109430344.5,
+              168255512.5
+            ],
+            [
+              2717699.5,
+              25051049.0,
+              9214549.5,
+              14951310.0
+            ],
+            [
+              8509499.5,
+              91331372.5,
+              33259624.5,
+              64066725.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.01113624884205931,
+            "w_new_with_peer": 0.09625429489123298,
+            "w_without_history": 0.008135811860052864,
+            "other_products": 0.03088721538364699
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.07606022288609636,
+            "w_new_with_peer": 0.6574137509859564,
+            "w_without_history": 0.055567334405984464,
+            "other_products": 0.2109586917219627
+          },
+          "within_w_error_share": 0.5729512327383062
+        }
+      },
+      "new_w_direction_rows": {
+        "w_new_prior_only": 49477,
+        "w_new_later_only": 49110,
+        "w_new_both": 116709
+      },
+      "head": {
+        "rows": 3358,
+        "true_positives": {
+          "e031": {
+            "w_seen": 312,
+            "w_new_with_peer": 451,
+            "w_without_history": 42,
+            "other_products": 0
+          },
+          "e039": {
+            "w_seen": 273,
+            "w_new_with_peer": 461,
+            "w_without_history": 63,
+            "other_products": 0
+          },
+          "e040": {
+            "w_seen": 188,
+            "w_new_with_peer": 467,
+            "w_without_history": 67,
+            "other_products": 0
+          },
+          "rank_blend": {
+            "w_seen": 221,
+            "w_new_with_peer": 461,
+            "w_without_history": 70,
+            "other_products": 0
+          }
+        },
+        "complement_e039_e040": {
+          "common_positive": 453,
+          "only_e039_positive": 344,
+          "only_e040_positive": 269
+        }
+      },
+      "rank_correlation_e039_e040": 0.8396581022373322
+    },
+    {
+      "case": {
+        "name": "long84",
+        "start": 8553532,
+        "end": 15811132,
+        "windows": 3,
+        "train_rows": 250367,
+        "train_positives": 8151
+      },
+      "metrics": {
+        "e031": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8797253617620164,
+            "average_precision": 0.511845929693871
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8128348325909884,
+            "average_precision": 0.1588003976576206
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.9379061767218433,
+            "average_precision": 0.5163406388442775
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7427835876206256,
+            "average_precision": 0.10258536384970782
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7743536176447237,
+            "average_precision": 0.07107080371246945
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9184513322568338,
+            "average_precision": 0.7387534553597587
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.7815942576453618,
+            "average_precision": 0.10700831174900655
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7556635025854919,
+            "average_precision": 0.07883784977653417
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7236090430096409,
+            "average_precision": 0.11076819698311266
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.6877806677876098,
+            "average_precision": 0.10561968698045027
+          }
+        },
+        "e039": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8851113592708121,
+            "average_precision": 0.5208108863221069
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8226906340615723,
+            "average_precision": 0.1660423281953741
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.925352119247964,
+            "average_precision": 0.4970888182124338
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7625688625102179,
+            "average_precision": 0.11238942099649918
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7813592303095742,
+            "average_precision": 0.07560410414888954
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9207174968508931,
+            "average_precision": 0.7470174983452684
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8015905874993746,
+            "average_precision": 0.11937577892555162
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7678382044641756,
+            "average_precision": 0.09063347113646784
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7457613715543334,
+            "average_precision": 0.12007918986214315
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.709721852831884,
+            "average_precision": 0.11310567408235955
+          }
+        },
+        "e040": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8899595904241298,
+            "average_precision": 0.5212515129731181
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8307247814112847,
+            "average_precision": 0.1610305343107643
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.902925828587899,
+            "average_precision": 0.43702290933817695
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.782098463240377,
+            "average_precision": 0.1173972587410185
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7834390399598938,
+            "average_precision": 0.0889614272197125
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9246219329376135,
+            "average_precision": 0.7493525269497635
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8171315955740934,
+            "average_precision": 0.1238274522417282
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7782752801301445,
+            "average_precision": 0.09971590865778236
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7671231665703696,
+            "average_precision": 0.12374611885865448
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.728176919690283,
+            "average_precision": 0.1164021086396482
+          }
+        },
+        "rank_blend": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.892696147599184,
+            "average_precision": 0.5266012717655525
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8357602111486652,
+            "average_precision": 0.16669227423637276
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.9154566221764063,
+            "average_precision": 0.4712813086891195
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7842311869001568,
+            "average_precision": 0.12084797289488909
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7889090752288832,
+            "average_precision": 0.08846759993873693
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.925423368227297,
+            "average_precision": 0.7523262306355902
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8206527562247513,
+            "average_precision": 0.13039442082968214
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7824105467120078,
+            "average_precision": 0.10135793653363055
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7686385336570218,
+            "average_precision": 0.1267685023983968
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.7289739012578305,
+            "average_precision": 0.1179195685961287
+          }
+        }
+      },
+      "residuals": {
+        "e031": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              52721202,
+              76629042,
+              31403661,
+              38153211
+            ],
+            [
+              167726698,
+              243786858,
+              99907289,
+              121380239
+            ],
+            [
+              23535142,
+              34207782,
+              14018831,
+              17031881
+            ],
+            [
+              308502864,
+              448401744,
+              183761352,
+              223256952
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              3273661.0,
+              11734211.0,
+              3390545.0,
+              8199582.0
+            ],
+            [
+              21671515.0,
+              62705981.0,
+              20067945.0,
+              40548216.0
+            ],
+            [
+              3262860.0,
+              9968984.0,
+              3163298.5,
+              6435590.0
+            ],
+            [
+              6760652.0,
+              24482110.0,
+              6831975.0,
+              18206307.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.012760354637662362,
+            "w_new_with_peer": 0.0695605140646699,
+            "w_without_history": 0.010953013545778531,
+            "other_products": 0.02700075598987275
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.1060934775992746,
+            "w_new_with_peer": 0.5783473148099,
+            "w_without_history": 0.09106669291414668,
+            "other_products": 0.2244925146766788
+          },
+          "within_w_error_share": 0.5553932752795476
+        },
+        "e039": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              52721202,
+              76629042,
+              31403661,
+              38153211
+            ],
+            [
+              167726698,
+              243786858,
+              99907289,
+              121380239
+            ],
+            [
+              23535142,
+              34207782,
+              14018831,
+              17031881
+            ],
+            [
+              308502864,
+              448401744,
+              183761352,
+              223256952
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              3935526.0,
+              13495797.0,
+              4006111.0,
+              9222067.0
+            ],
+            [
+              18728288.0,
+              57882591.0,
+              17786094.0,
+              38318402.0
+            ],
+            [
+              3101566.0,
+              9905849.0,
+              3065088.0,
+              6480556.0
+            ],
+            [
+              6100772.0,
+              23478900.0,
+              6268749.0,
+              17700370.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.014708854819257789,
+            "w_new_with_peer": 0.06367002460863125,
+            "w_without_history": 0.010819800053534962,
+            "other_products": 0.025689961247763883
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.12802705929761207,
+            "w_new_with_peer": 0.5541890321316653,
+            "w_without_history": 0.09417641278426364,
+            "other_products": 0.22360749578645903
+          },
+          "within_w_error_share": 0.5508130673207884
+        },
+        "e040": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              52721202,
+              76629042,
+              31403661,
+              38153211
+            ],
+            [
+              167726698,
+              243786858,
+              99907289,
+              121380239
+            ],
+            [
+              23535142,
+              34207782,
+              14018831,
+              17031881
+            ],
+            [
+              308502864,
+              448401744,
+              183761352,
+              223256952
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              5117867.0,
+              17573258.0,
+              4754356.0,
+              10397391.0
+            ],
+            [
+              14619449.0,
+              53121531.0,
+              13340192.0,
+              32396185.0
+            ],
+            [
+              3276584.0,
+              11090846.0,
+              3035931.5,
+              6433738.0
+            ],
+            [
+              6268187.0,
+              25310215.0,
+              5806545.0,
+              16828677.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.018155067500666616,
+            "w_new_with_peer": 0.054440611064938284,
+            "w_without_history": 0.011435816775286147,
+            "other_products": 0.026008914234979138
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.16498545916579072,
+            "w_new_with_peer": 0.4947329010748802,
+            "w_without_history": 0.10392379326252353,
+            "other_products": 0.23635784649680555
+          },
+          "within_w_error_share": 0.5490233739404657
+        },
+        "rank_blend": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              52721202,
+              76629042,
+              31403661,
+              38153211
+            ],
+            [
+              167726698,
+              243786858,
+              99907289,
+              121380239
+            ],
+            [
+              23535142,
+              34207782,
+              14018831,
+              17031881
+            ],
+            [
+              308502864,
+              448401744,
+              183761352,
+              223256952
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              4457228.5,
+              16112445.0,
+              4403627.5,
+              10037805.0
+            ],
+            [
+              14284618.5,
+              52601601.0,
+              13765285.5,
+              33518333.0
+            ],
+            [
+              3015290.0,
+              10584630.5,
+              2959248.0,
+              6402385.5
+            ],
+            [
+              5633678.0,
+              23606732.0,
+              5634146.0,
+              16649751.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.01679653152918716,
+            "w_new_with_peer": 0.05477282790349983,
+            "w_without_history": 0.011015774986375283,
+            "other_products": 0.024718717981753686
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.1565324184862112,
+            "w_new_with_peer": 0.5104460527559151,
+            "w_without_history": 0.10265964119561764,
+            "other_products": 0.2303618875622561
+          },
+          "within_w_error_share": 0.5462767451203214
+        }
+      },
+      "new_w_direction_rows": {
+        "w_new_prior_only": 23948,
+        "w_new_later_only": 23724,
+        "w_new_both": 45287
+      },
+      "head": {
+        "rows": 1933,
+        "true_positives": {
+          "e031": {
+            "w_seen": 296,
+            "w_new_with_peer": 258,
+            "w_without_history": 15,
+            "other_products": 0
+          },
+          "e039": {
+            "w_seen": 263,
+            "w_new_with_peer": 309,
+            "w_without_history": 13,
+            "other_products": 0
+          },
+          "e040": {
+            "w_seen": 208,
+            "w_new_with_peer": 327,
+            "w_without_history": 15,
+            "other_products": 0
+          },
+          "rank_blend": {
+            "w_seen": 227,
+            "w_new_with_peer": 319,
+            "w_without_history": 16,
+            "other_products": 0
+          }
+        },
+        "complement_e039_e040": {
+          "common_positive": 369,
+          "only_e039_positive": 216,
+          "only_e040_positive": 181
+        }
+      },
+      "rank_correlation_e039_e040": 0.8459717752250436
+    },
+    {
+      "case": {
+        "name": "w3",
+        "start": 13391932,
+        "stop": 15811132,
+        "end": 15811132,
+        "windows": 1,
+        "train_rows": 427647,
+        "train_positives": 15002
+      },
+      "metrics": {
+        "e031": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.9052142583439675,
+            "average_precision": 0.5368773195807969
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.8666161014597982,
+            "average_precision": 0.24741227437087424
+          },
+          "w_seen": {
+            "rows": 24919,
+            "positives": 333,
+            "positive_rate": 0.013363297082547453,
+            "roc_auc": 0.9442535352402757,
+            "average_precision": 0.6949615995515848
+          },
+          "w_new_with_peer": {
+            "rows": 22642,
+            "positives": 722,
+            "positive_rate": 0.03188764243441392,
+            "roc_auc": 0.7820362259134198,
+            "average_precision": 0.12195133493968735
+          },
+          "w_without_history": {
+            "rows": 13420,
+            "positives": 112,
+            "positive_rate": 0.00834575260804769,
+            "roc_auc": 0.7703395379793037,
+            "average_precision": 0.12200630928448862
+          },
+          "other_products": {
+            "rows": 17563,
+            "positives": 1607,
+            "positive_rate": 0.0914991744007288,
+            "roc_auc": 0.9166392629513366,
+            "average_precision": 0.7102295763933189
+          },
+          "w_new_prior_only": {
+            "rows": 6786,
+            "positives": 176,
+            "positive_rate": 0.025935750073681107,
+            "roc_auc": 0.7764011140145785,
+            "average_precision": 0.11225352512909983
+          },
+          "w_new_later_only": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7697344156884367,
+            "average_precision": 0.13051722907136823
+          },
+          "w_new_both": {
+            "rows": 9145,
+            "positives": 382,
+            "positive_rate": 0.04177145981410607,
+            "roc_auc": 0.7760237146546074,
+            "average_precision": 0.13251966695309644
+          },
+          "w_new_later_within_hour": {
+            "rows": 5448,
+            "positives": 211,
+            "positive_rate": 0.038729809104258446,
+            "roc_auc": 0.7888710207265655,
+            "average_precision": 0.1415656534519862
+          }
+        },
+        "e039": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.9092974350620341,
+            "average_precision": 0.5503910994088813
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.8683177347062383,
+            "average_precision": 0.27436391273065075
+          },
+          "w_seen": {
+            "rows": 24919,
+            "positives": 333,
+            "positive_rate": 0.013363297082547453,
+            "roc_auc": 0.9383788327496128,
+            "average_precision": 0.6912080634782208
+          },
+          "w_new_with_peer": {
+            "rows": 22642,
+            "positives": 722,
+            "positive_rate": 0.03188764243441392,
+            "roc_auc": 0.7874045256485432,
+            "average_precision": 0.137545822803241
+          },
+          "w_without_history": {
+            "rows": 13420,
+            "positives": 112,
+            "positive_rate": 0.00834575260804769,
+            "roc_auc": 0.7819229303533858,
+            "average_precision": 0.12478329856379639
+          },
+          "other_products": {
+            "rows": 17563,
+            "positives": 1607,
+            "positive_rate": 0.0914991744007288,
+            "roc_auc": 0.923927877737206,
+            "average_precision": 0.719052180493606
+          },
+          "w_new_prior_only": {
+            "rows": 6786,
+            "positives": 176,
+            "positive_rate": 0.025935750073681107,
+            "roc_auc": 0.7800302571860817,
+            "average_precision": 0.12185374219677869
+          },
+          "w_new_later_only": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7689939909174561,
+            "average_precision": 0.13006263748948638
+          },
+          "w_new_both": {
+            "rows": 9145,
+            "positives": 382,
+            "positive_rate": 0.04177145981410607,
+            "roc_auc": 0.7863781140719577,
+            "average_precision": 0.15383317197952556
+          },
+          "w_new_later_within_hour": {
+            "rows": 5448,
+            "positives": 211,
+            "positive_rate": 0.038729809104258446,
+            "roc_auc": 0.8007741127431772,
+            "average_precision": 0.15170077553122108
+          }
+        },
+        "e040": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.910606746939068,
+            "average_precision": 0.5400153136874496
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.872741259114337,
+            "average_precision": 0.22753697236845696
+          },
+          "w_seen": {
+            "rows": 24919,
+            "positives": 333,
+            "positive_rate": 0.013363297082547453,
+            "roc_auc": 0.9298372642552257,
+            "average_precision": 0.6141857826532681
+          },
+          "w_new_with_peer": {
+            "rows": 22642,
+            "positives": 722,
+            "positive_rate": 0.03188764243441392,
+            "roc_auc": 0.8008125745597185,
+            "average_precision": 0.13492747178105538
+          },
+          "w_without_history": {
+            "rows": 13420,
+            "positives": 112,
+            "positive_rate": 0.00834575260804769,
+            "roc_auc": 0.7880933595259565,
+            "average_precision": 0.1251523091319808
+          },
+          "other_products": {
+            "rows": 17563,
+            "positives": 1607,
+            "positive_rate": 0.0914991744007288,
+            "roc_auc": 0.9222404822658702,
+            "average_precision": 0.7183039883281437
+          },
+          "w_new_prior_only": {
+            "rows": 6786,
+            "positives": 176,
+            "positive_rate": 0.025935750073681107,
+            "roc_auc": 0.801642655755742,
+            "average_precision": 0.1381823236196844
+          },
+          "w_new_later_only": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7875986767352018,
+            "average_precision": 0.13603968660067817
+          },
+          "w_new_both": {
+            "rows": 9145,
+            "positives": 382,
+            "positive_rate": 0.04177145981410607,
+            "roc_auc": 0.7916071440307385,
+            "average_precision": 0.13991196164164924
+          },
+          "w_new_later_within_hour": {
+            "rows": 5448,
+            "positives": 211,
+            "positive_rate": 0.038729809104258446,
+            "roc_auc": 0.8022745557267963,
+            "average_precision": 0.13700923596392106
+          }
+        },
+        "rank_blend": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.9132592264241411,
+            "average_precision": 0.5493851205043799
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.8765208421456414,
+            "average_precision": 0.25629346177394047
+          },
+          "w_seen": {
+            "rows": 24919,
+            "positives": 333,
+            "positive_rate": 0.013363297082547453,
+            "roc_auc": 0.9355667389507787,
+            "average_precision": 0.652954247656895
+          },
+          "w_new_with_peer": {
+            "rows": 22642,
+            "positives": 722,
+            "positive_rate": 0.03188764243441392,
+            "roc_auc": 0.8036081532947813,
+            "average_precision": 0.14343123507133207
+          },
+          "w_without_history": {
+            "rows": 13420,
+            "positives": 112,
+            "positive_rate": 0.00834575260804769,
+            "roc_auc": 0.7906327826441667,
+            "average_precision": 0.1293477854295621
+          },
+          "other_products": {
+            "rows": 17563,
+            "positives": 1607,
+            "positive_rate": 0.0914991744007288,
+            "roc_auc": 0.9241598278277086,
+            "average_precision": 0.7212122533107358
+          },
+          "w_new_prior_only": {
+            "rows": 6786,
+            "positives": 176,
+            "positive_rate": 0.025935750073681107,
+            "roc_auc": 0.8017260349332966,
+            "average_precision": 0.1393070092814581
+          },
+          "w_new_later_only": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.787983790751303,
+            "average_precision": 0.13763579150148333
+          },
+          "w_new_both": {
+            "rows": 9145,
+            "positives": 382,
+            "positive_rate": 0.04177145981410607,
+            "roc_auc": 0.7978993662669016,
+            "average_precision": 0.15337492431828517
+          },
+          "w_new_later_within_hour": {
+            "rows": 5448,
+            "positives": 211,
+            "positive_rate": 0.038729809104258446,
+            "roc_auc": 0.8098794849263397,
+            "average_precision": 0.15245465052226687
+          }
+        }
+      },
+      "residuals": {
+        "e031": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              8187138,
+              7299360,
+              4431564,
+              5313348
+            ],
+            [
+              17751092,
+              15826240,
+              9608376,
+              11520232
+            ],
+            [
+              2753632,
+              2455040,
+              1490496,
+              1787072
+            ],
+            [
+              39509702,
+              35225440,
+              21385956,
+              25641292
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              456404.0,
+              1005170.0,
+              312096.0,
+              784479.0
+            ],
+            [
+              1356315.0,
+              3449547.0,
+              950704.0,
+              2650044.0
+            ],
+            [
+              491787.0,
+              946257.0,
+              342308.0,
+              703192.0
+            ],
+            [
+              973298.0,
+              2672648.0,
+              690908.0,
+              2137477.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.012170883138827812,
+            "w_new_with_peer": 0.039996054922407286,
+            "w_without_history": 0.011815935582382801,
+            "other_products": 0.03080286801241453
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.12840415579586514,
+            "w_new_with_peer": 0.4219627786165223,
+            "w_without_history": 0.12465942003451953,
+            "other_products": 0.32497364555309305
+          },
+          "within_w_error_share": 0.4673372004926658
+        },
+        "e039": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              8187138,
+              7299360,
+              4431564,
+              5313348
+            ],
+            [
+              17751092,
+              15826240,
+              9608376,
+              11520232
+            ],
+            [
+              2753632,
+              2455040,
+              1490496,
+              1787072
+            ],
+            [
+              39509702,
+              35225440,
+              21385956,
+              25641292
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              504501.0,
+              1072310.0,
+              351600.0,
+              801277.0
+            ],
+            [
+              1265740.0,
+              3364587.0,
+              914757.0,
+              2481649.0
+            ],
+            [
+              444205.0,
+              949066.0,
+              325043.0,
+              683173.0
+            ],
+            [
+              818374.0,
+              2536386.0,
+              601152.0,
+              1950587.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.012987012739860195,
+            "w_new_with_peer": 0.03818871743966938,
+            "w_without_history": 0.011425533710669,
+            "other_products": 0.028101301047767317
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.14318241990998146,
+            "w_new_with_peer": 0.4210323871853872,
+            "w_without_history": 0.12596704093741176,
+            "other_products": 0.30981815196721957
+          },
+          "within_w_error_share": 0.4821450128990371
+        },
+        "e040": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              8187138,
+              7299360,
+              4431564,
+              5313348
+            ],
+            [
+              17751092,
+              15826240,
+              9608376,
+              11520232
+            ],
+            [
+              2753632,
+              2455040,
+              1490496,
+              1787072
+            ],
+            [
+              39509702,
+              35225440,
+              21385956,
+              25641292
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              574432.0,
+              1272067.0,
+              362532.0,
+              978765.0
+            ],
+            [
+              1054123.0,
+              3152388.0,
+              676681.0,
+              2412923.0
+            ],
+            [
+              486114.0,
+              988851.0,
+              315846.0,
+              725063.0
+            ],
+            [
+              800004.0,
+              2483078.0,
+              512487.0,
+              1993854.5
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.015166549167551517,
+            "w_new_with_peer": 0.03471266256674208,
+            "w_without_history": 0.011969751740815444,
+            "other_products": 0.027544289585822994
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.16966100514558663,
+            "w_new_with_peer": 0.3883141219067317,
+            "w_without_history": 0.1338999458119803,
+            "other_products": 0.30812492713570133
+          },
+          "within_w_error_share": 0.47277318786472566
+        },
+        "rank_blend": {
+          "group_order": [
+            "w_seen",
+            "w_new_with_peer",
+            "w_without_history",
+            "other_products"
+          ],
+          "n_pairs": [
+            [
+              8187138,
+              7299360,
+              4431564,
+              5313348
+            ],
+            [
+              17751092,
+              15826240,
+              9608376,
+              11520232
+            ],
+            [
+              2753632,
+              2455040,
+              1490496,
+              1787072
+            ],
+            [
+              39509702,
+              35225440,
+              21385956,
+              25641292
+            ]
+          ],
+          "pair_errors_half_tie": [
+            [
+              527524.0,
+              1194903.0,
+              349322.5,
+              920706.0
+            ],
+            [
+              1004366.5,
+              3108144.5,
+              694772.0,
+              2395977.5
+            ],
+            [
+              457015.5,
+              971099.0,
+              312061.0,
+              712148.0
+            ],
+            [
+              729117.5,
+              2401269.0,
+              508628.5,
+              1944640.0
+            ]
+          ],
+          "loss_by_positive_group": {
+            "w_seen": 0.014237179377996572,
+            "w_new_with_peer": 0.034270889523649484,
+            "w_without_history": 0.011667398082403023,
+            "other_products": 0.026565306591809786
+          },
+          "share_of_errors_by_positive_group": {
+            "w_seen": 0.16413479833155387,
+            "w_new_with_peer": 0.3950955025052663,
+            "w_without_history": 0.13450880827341638,
+            "other_products": 0.30626089088976344
+          },
+          "within_w_error_share": 0.4727595671373278
+        }
+      },
+      "new_w_direction_rows": {
+        "w_new_prior_only": 6786,
+        "w_new_later_only": 6711,
+        "w_new_both": 9145
+      },
+      "head": {
+        "rows": 610,
+        "true_positives": {
+          "e031": {
+            "w_seen": 162,
+            "w_new_with_peer": 76,
+            "w_without_history": 6,
+            "other_products": 0
+          },
+          "e039": {
+            "w_seen": 171,
+            "w_new_with_peer": 87,
+            "w_without_history": 6,
+            "other_products": 0
+          },
+          "e040": {
+            "w_seen": 122,
+            "w_new_with_peer": 108,
+            "w_without_history": 5,
+            "other_products": 0
+          },
+          "rank_blend": {
+            "w_seen": 131,
+            "w_new_with_peer": 112,
+            "w_without_history": 5,
+            "other_products": 0
+          }
+        },
+        "complement_e039_e040": {
+          "common_positive": 167,
+          "only_e039_positive": 97,
+          "only_e040_positive": 68
+        }
+      },
+      "rank_correlation_e039_e040": 0.8675985020791912,
+      "paired_w3_ci_vs_e040": {
+        "overall_auc": [
+          0.0018363363601788696,
+          0.0034744974301235483
+        ],
+        "w_auc": [
+          0.0024112002627208113,
+          0.005147135836320138
+        ],
+        "w_ap": [
+          0.01780955290667235,
+          0.04176040110877052
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+M5 周总销量直接预测
+
+weekly_target_question.json 保存本轮五句话。基线与七个已用窗口
+沿用上一轮跨年筛选。三种方案用起点前的销量及比赛日历估计
+每店周总量，各与基线周总量固定各半。每个门店周内的逐日比例、
+门店每天的商品比例沿用基线。
+
+使用 M5 工作目录和 Python 3.12。原始赛后归档使用 protocol.json
+中固定的数据版本。需要已有的 store-day-profiles、network-day、
+round04、cross-year 和 calendar-submission-a 运行目录。
+源预测及哈希见结果里的 refs 字段。
+
+python run_weekly_target.py develop
+python run_weekly_target.py confirm
+
+确认只在出现跨年初筛赢家时运行。使用同一预留日期和按起点前
+历史确定的 RMSSE 有效分母口径。

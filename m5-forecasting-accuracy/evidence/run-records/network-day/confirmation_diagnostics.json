@@ -1,0 +1,179 @@
+{
+  "scope": "Retrospective allocation of the already scored confirmation error. No model selection.",
+  "confirmation_sha256": "c013bb6ecc00c457c3b5e9c86d7b52623f76e43c5f56dc7043ca2caf1443c84b",
+  "days": [
+    {
+      "date": "2014-04-28",
+      "event": null,
+      "candidate_minus_a": 0.0068811427306588475
+    },
+    {
+      "date": "2014-04-29",
+      "event": null,
+      "candidate_minus_a": -0.0038705005552077607
+    },
+    {
+      "date": "2014-04-30",
+      "event": null,
+      "candidate_minus_a": -0.015750068739023723
+    },
+    {
+      "date": "2014-05-01",
+      "event": null,
+      "candidate_minus_a": 0.0009973874016420397
+    },
+    {
+      "date": "2014-05-02",
+      "event": null,
+      "candidate_minus_a": -0.0006546900717483064
+    },
+    {
+      "date": "2014-05-03",
+      "event": null,
+      "candidate_minus_a": 0.008380775046473114
+    },
+    {
+      "date": "2014-05-04",
+      "event": null,
+      "candidate_minus_a": 0.0011651881733144229
+    },
+    {
+      "date": "2014-05-05",
+      "event": "Cinco De Mayo",
+      "candidate_minus_a": -0.00012310927327907444
+    },
+    {
+      "date": "2014-05-06",
+      "event": null,
+      "candidate_minus_a": -0.0006429157361914697
+    },
+    {
+      "date": "2014-05-07",
+      "event": null,
+      "candidate_minus_a": -0.00425088698483745
+    },
+    {
+      "date": "2014-05-08",
+      "event": null,
+      "candidate_minus_a": 0.0025993979665317954
+    },
+    {
+      "date": "2014-05-09",
+      "event": null,
+      "candidate_minus_a": 0.021154996184262392
+    },
+    {
+      "date": "2014-05-10",
+      "event": null,
+      "candidate_minus_a": 0.0010454856325882028
+    },
+    {
+      "date": "2014-05-11",
+      "event": "Mother's day",
+      "candidate_minus_a": -0.00948290392585608
+    },
+    {
+      "date": "2014-05-12",
+      "event": null,
+      "candidate_minus_a": -0.007065471300508507
+    },
+    {
+      "date": "2014-05-13",
+      "event": null,
+      "candidate_minus_a": 0.004241807367375696
+    },
+    {
+      "date": "2014-05-14",
+      "event": null,
+      "candidate_minus_a": -0.0006639490835671016
+    },
+    {
+      "date": "2014-05-15",
+      "event": null,
+      "candidate_minus_a": 0.0009498510724517233
+    },
+    {
+      "date": "2014-05-16",
+      "event": null,
+      "candidate_minus_a": 0.0013059648450704613
+    },
+    {
+      "date": "2014-05-17",
+      "event": null,
+      "candidate_minus_a": 0.002814144448087988
+    },
+    {
+      "date": "2014-05-18",
+      "event": null,
+      "candidate_minus_a": -0.001321589795110727
+    },
+    {
+      "date": "2014-05-19",
+      "event": null,
+      "candidate_minus_a": 0.00520593706982656
+    },
+    {
+      "date": "2014-05-20",
+      "event": null,
+      "candidate_minus_a": -0.001848287973293443
+    },
+    {
+      "date": "2014-05-21",
+      "event": null,
+      "candidate_minus_a": -0.003705078881221161
+    },
+    {
+      "date": "2014-05-22",
+      "event": null,
+      "candidate_minus_a": -0.0006485486349479905
+    },
+    {
+      "date": "2014-05-23",
+      "event": null,
+      "candidate_minus_a": 0.00022989374301111282
+    },
+    {
+      "date": "2014-05-24",
+      "event": null,
+      "candidate_minus_a": 0.004471777046013245
+    },
+    {
+      "date": "2014-05-25",
+      "event": null,
+      "candidate_minus_a": 0.0026847864356434187
+    }
+  ],
+  "week_contributions": [
+    -0.0028507660138913666,
+    0.010300063863218314,
+    0.0002607575537995326,
+    0.0063904788050317424
+  ],
+  "largest_losses": [
+    {
+      "date": "2014-05-09",
+      "event": null,
+      "candidate_minus_a": 0.021154996184262392
+    },
+    {
+      "date": "2014-05-03",
+      "event": null,
+      "candidate_minus_a": 0.008380775046473114
+    },
+    {
+      "date": "2014-04-28",
+      "event": null,
+      "candidate_minus_a": 0.0068811427306588475
+    },
+    {
+      "date": "2014-05-19",
+      "event": null,
+      "candidate_minus_a": 0.00520593706982656
+    },
+    {
+      "date": "2014-05-24",
+      "event": null,
+      "candidate_minus_a": 0.004471777046013245
+    }
+  ]
+}

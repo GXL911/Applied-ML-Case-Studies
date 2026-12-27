@@ -1,0 +1,287 @@
+{
+  "scope": "Retrospective allocation of the already scored confirmation error.",
+  "confirmation_sha256": "01d4acd5d111ab187662aee249e51e1d9d2ead8d4e438d8693ddf7f7217a64d3",
+  "week_contributions": [
+    {
+      "dates": [
+        "2015-06-22",
+        "2015-06-28"
+      ],
+      "tweedie_minus_poisson_wrmsse_contribution": 0.003788601278656621
+    },
+    {
+      "dates": [
+        "2015-06-29",
+        "2015-07-05"
+      ],
+      "tweedie_minus_poisson_wrmsse_contribution": 0.020882629090574426
+    },
+    {
+      "dates": [
+        "2015-07-06",
+        "2015-07-12"
+      ],
+      "tweedie_minus_poisson_wrmsse_contribution": -0.015385763028277172
+    },
+    {
+      "dates": [
+        "2015-07-13",
+        "2015-07-19"
+      ],
+      "tweedie_minus_poisson_wrmsse_contribution": 0.012771339224512993
+    }
+  ],
+  "days": [
+    {
+      "date": "2015-06-22",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0020385028540097997,
+      "actual_units": 34846,
+      "poisson_units": 37275.710205978656,
+      "tweedie_units": 37992.9070449678
+    },
+    {
+      "date": "2015-06-23",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0010055600027019367,
+      "actual_units": 33071,
+      "poisson_units": 34194.77304754547,
+      "tweedie_units": 34083.49306835123
+    },
+    {
+      "date": "2015-06-24",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.001467074362428905,
+      "actual_units": 31622,
+      "poisson_units": 34226.17098935053,
+      "tweedie_units": 33928.552896048175
+    },
+    {
+      "date": "2015-06-25",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.001768756940217539,
+      "actual_units": 32376,
+      "poisson_units": 34155.952462885616,
+      "tweedie_units": 33970.389608413825
+    },
+    {
+      "date": "2015-06-26",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0001809780003504194,
+      "actual_units": 35945,
+      "poisson_units": 37664.051551790966,
+      "tweedie_units": 37978.49030130332
+    },
+    {
+      "date": "2015-06-27",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0033294064019638615,
+      "actual_units": 42213,
+      "poisson_units": 45425.23195837186,
+      "tweedie_units": 46532.47553062356
+    },
+    {
+      "date": "2015-06-28",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0024811053276809214,
+      "actual_units": 42946,
+      "poisson_units": 45611.06922589812,
+      "tweedie_units": 46891.224186249165
+    },
+    {
+      "date": "2015-06-29",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.00396216760128669,
+      "actual_units": 33928,
+      "poisson_units": 37802.79711738556,
+      "tweedie_units": 38594.349473328126
+    },
+    {
+      "date": "2015-06-30",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0023269820919955553,
+      "actual_units": 32179,
+      "poisson_units": 35063.38706831903,
+      "tweedie_units": 35002.38423464997
+    },
+    {
+      "date": "2015-07-01",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.004186742733075819,
+      "actual_units": 38077,
+      "poisson_units": 36603.9856929788,
+      "tweedie_units": 35600.75074866964
+    },
+    {
+      "date": "2015-07-02",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.006325729806463051,
+      "actual_units": 41844,
+      "poisson_units": 37623.11740238293,
+      "tweedie_units": 36744.52861886632
+    },
+    {
+      "date": "2015-07-03",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0024858030934674646,
+      "actual_units": 54154,
+      "poisson_units": 41184.728857984606,
+      "tweedie_units": 41015.74959664077
+    },
+    {
+      "date": "2015-07-04",
+      "event": "IndependenceDay",
+      "tweedie_minus_poisson_wrmsse_contribution": 0.007578621425412699,
+      "actual_units": 37489,
+      "poisson_units": 46154.51703442597,
+      "tweedie_units": 46630.40985577428
+    },
+    {
+      "date": "2015-07-05",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0036421527097991874,
+      "actual_units": 43532,
+      "poisson_units": 47984.903004284715,
+      "tweedie_units": 48822.63641614256
+    },
+    {
+      "date": "2015-07-06",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0014061804742609707,
+      "actual_units": 41538,
+      "poisson_units": 40679.056430107215,
+      "tweedie_units": 40309.35264174908
+    },
+    {
+      "date": "2015-07-07",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0005606616494831483,
+      "actual_units": 37355,
+      "poisson_units": 36246.57502368841,
+      "tweedie_units": 35268.402716473014
+    },
+    {
+      "date": "2015-07-08",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0023379838186124106,
+      "actual_units": 36049,
+      "poisson_units": 36593.5703624438,
+      "tweedie_units": 35779.858865945935
+    },
+    {
+      "date": "2015-07-09",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0020602207442333934,
+      "actual_units": 38210,
+      "poisson_units": 37267.0651833634,
+      "tweedie_units": 36723.55125386004
+    },
+    {
+      "date": "2015-07-10",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.00047574666759018017,
+      "actual_units": 39895,
+      "poisson_units": 38918.51904950489,
+      "tweedie_units": 38229.89609958038
+    },
+    {
+      "date": "2015-07-11",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0025070007045105078,
+      "actual_units": 47405,
+      "poisson_units": 46585.49694257576,
+      "tweedie_units": 47462.075317360475
+    },
+    {
+      "date": "2015-07-12",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.008110785603733218,
+      "actual_units": 49594,
+      "poisson_units": 46173.345264950054,
+      "tweedie_units": 47343.26021053363
+    },
+    {
+      "date": "2015-07-13",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.00668781878688543,
+      "actual_units": 39058,
+      "poisson_units": 38209.964390934874,
+      "tweedie_units": 39724.2498816784
+    },
+    {
+      "date": "2015-07-14",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.0008145652865985311,
+      "actual_units": 36831,
+      "poisson_units": 35272.467888971034,
+      "tweedie_units": 35239.589576220824
+    },
+    {
+      "date": "2015-07-15",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.006107264274589019,
+      "actual_units": 38095,
+      "poisson_units": 36120.71540583398,
+      "tweedie_units": 38220.388698110946
+    },
+    {
+      "date": "2015-07-16",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.008246968170572196,
+      "actual_units": 37478,
+      "poisson_units": 33963.33850347073,
+      "tweedie_units": 32581.63576871701
+    },
+    {
+      "date": "2015-07-17",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": 0.0013787733447600398,
+      "actual_units": 41847,
+      "poisson_units": 37085.84061334822,
+      "tweedie_units": 36635.332720724
+    },
+    {
+      "date": "2015-07-18",
+      "event": "Eid al-Fitr",
+      "tweedie_minus_poisson_wrmsse_contribution": -0.002700302194876273,
+      "actual_units": 45660,
+      "poisson_units": 44769.85937391471,
+      "tweedie_units": 45438.54796494053
+    },
+    {
+      "date": "2015-07-19",
+      "event": null,
+      "tweedie_minus_poisson_wrmsse_contribution": -0.006134617870818888,
+      "actual_units": 47784,
+      "poisson_units": 44962.07835111993,
+      "tweedie_units": 45536.14731755302
+    }
+  ],
+  "upper_layers": [
+    "Total",
+    "State",
+    "Store",
+    "Category"
+  ],
+  "upper_layer_contribution_to_score_increase": 0.01564894649228879,
+  "training_target_date_range": [
+    "2015-01-05",
+    "2015-06-21"
+  ],
+  "training_target_days_per_confirmation_event": {
+    "Eid al-Fitr": 0,
+    "IndependenceDay": 0
+  },
+  "total_error_by_weekly_mean_and_shape": {
+    "A": {
+      "mean_forecast_minus_actual_units_per_day": -257.23969986393433,
+      "week_mean_level_mse": 2899013.3336235983,
+      "within_week_centered_mse": 11787931.775480488
+    },
+    "tweedie": {
+      "mean_forecast_minus_actual_units_per_day": -97.8703352329992,
+      "week_mean_level_mse": 3046833.424570124,
+      "within_week_centered_mse": 14039515.486088771
+    }
+  }
+}

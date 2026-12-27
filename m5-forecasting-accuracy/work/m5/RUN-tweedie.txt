@@ -1,0 +1,31 @@
+M5 全局直接模型损失函数对照
+
+运行环境见 requirements.txt。需要第一轮固定的 data/m5.zip，以及既有
+M5 工作区中的 round02、round03、round04 基线记录和逐行预测。
+--outputs 指向包含 M5-Kaggle-late-results.json 和
+M5-round01-direct-submission.csv 的目录。重跑请使用新的 --out-dir。
+允许并行运行不同的 origin。
+
+python run_tweedie_trial.py window --origin 1213 --outputs outputs
+python run_tweedie_trial.py window --origin 1885 --outputs outputs
+python run_tweedie_trial.py pilot --outputs outputs
+
+初筛过线后补齐以下五个开发窗。
+
+python run_tweedie_trial.py window --origin 1185 --outputs outputs
+python run_tweedie_trial.py window --origin 1521 --outputs outputs
+python run_tweedie_trial.py window --origin 1549 --outputs outputs
+python run_tweedie_trial.py window --origin 1857 --outputs outputs
+python run_tweedie_trial.py window --origin 1913 --outputs outputs
+python run_tweedie_trial.py decide --outputs outputs
+
+跨年过线后运行独立确认。脚本先写入配对预测和哈希，再读取确认标签评分。
+
+python run_tweedie_trial.py confirm --outputs outputs
+
+查看已评分确认窗的误差在日期与层级间的分布。
+
+python diagnose_tweedie_confirmation.py --run tweedie
+
+每窗的运行记录、预测哈希和冻结记录收录在 evidence/。逐行预测保存在运行
+目录中。跨年改善是先按年份对窗口求均值，然后对三个年份等权求均值。

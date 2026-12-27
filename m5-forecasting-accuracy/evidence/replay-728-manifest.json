@@ -1,0 +1,118 @@
+{
+  "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+  "members": {
+    "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+    "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+    "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+    "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+    "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+  },
+  "incumbent_csv_sha256": "8be135316893d77832cabe057775b018f5817ed29b75dc009bdb20515320cc40",
+  "builder_sha256": "35a58982446de7f2a892bdb0ced03028220d454553363e2624a4aa63f16f95ae",
+  "variants": {
+    "history_728_full": {
+      "file_name": "M5-bottom-history-728-full-submission.csv",
+      "sha256": "0e527c6f8626f4fc2a9bf6c435e50d8736ec60eeac82730ec781b9c75d93e8ee",
+      "shape": [
+        60980,
+        29
+      ]
+    },
+    "history_728_totals": {
+      "file_name": "M5-bottom-history-728-totals-submission.csv",
+      "sha256": "1c29bed6a524492e8b19061a44175c077cd3c78f46cf9fec98c6a6004865fd56",
+      "shape": [
+        60980,
+        29
+      ]
+    }
+  },
+  "blocks": {
+    "validation": {
+      "sales_cutoff": "d_1913",
+      "forecast_dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "closure_leads": [],
+      "history_728": {
+        "rows": 22196720,
+        "snapshots": [
+          1185,
+          1213,
+          1241,
+          1269,
+          1297,
+          1325,
+          1353,
+          1381,
+          1409,
+          1437,
+          1465,
+          1493,
+          1521,
+          1549,
+          1577,
+          1605,
+          1633,
+          1661,
+          1689,
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885
+        ],
+        "input_array_bytes": 2301629120,
+        "feature_seconds": 1.3343817000059062,
+        "fit_seconds": 125.95845919999556,
+        "predict_seconds": 1.8697157999995397
+      }
+    },
+    "evaluation": {
+      "sales_cutoff": "d_1941",
+      "forecast_dates": [
+        "2016-05-23",
+        "2016-06-19"
+      ],
+      "closure_leads": [],
+      "history_728": {
+        "rows": 22196720,
+        "snapshots": [
+          1213,
+          1241,
+          1269,
+          1297,
+          1325,
+          1353,
+          1381,
+          1409,
+          1437,
+          1465,
+          1493,
+          1521,
+          1549,
+          1577,
+          1605,
+          1633,
+          1661,
+          1689,
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885,
+          1913
+        ],
+        "input_array_bytes": 2301629120,
+        "feature_seconds": 1.3313283999959822,
+        "fit_seconds": 125.44903360000171,
+        "predict_seconds": 1.9458883999977843
+      }
+    }
+  }
+}

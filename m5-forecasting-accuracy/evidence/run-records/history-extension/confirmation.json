@@ -1,0 +1,98 @@
+{
+  "origin": 1675,
+  "dates": [
+    "2015-08-31",
+    "2015-09-27"
+  ],
+  "scores": {
+    "A": {
+      "wrmsse": 0.6315644810590453,
+      "by_level": {
+        "Total": 0.38941570245294055,
+        "State": 0.4843022111500105,
+        "Store": 0.5674122962276608,
+        "Category": 0.4693767009917506,
+        "Department": 0.5524782937336897,
+        "State × category": 0.5564751328835124,
+        "State × department": 0.6326761539404883,
+        "Store × category": 0.6495230208004814,
+        "Store × department": 0.7200951282974614,
+        "Item": 0.8581082138763025,
+        "State × item": 0.8540721626095416,
+        "Store × item": 0.8448387557447056
+      }
+    },
+    "B": {
+      "wrmsse": 0.6334821105675338,
+      "by_level": {
+        "Total": 0.43850290134764197,
+        "State": 0.49581294477240506,
+        "Store": 0.5780837489130992,
+        "Category": 0.4900815686048733,
+        "Department": 0.5601479612851817,
+        "State × category": 0.5557670225017602,
+        "State × department": 0.6266889803491874,
+        "Store × category": 0.6498457119181903,
+        "Store × department": 0.7167213623736405,
+        "Item": 0.8277114925865652,
+        "State × item": 0.8325636460812561,
+        "Store × item": 0.8298579860766053
+      }
+    }
+  },
+  "gain": {
+    "B": -0.0019176295084885053
+  },
+  "excluded_undefined_scale": [
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_2_144",
+        "CA_2"
+      ],
+      "first_positive_day": 1675,
+      "prior_28_revenue_weight": 7.425523374277818e-07
+    }
+  ],
+  "promote": false,
+  "lock_sha256": "93a012acdc462204bc7d1d56ccac97ff99f5f43f670c80da288c31eabe17110b",
+  "timing": {
+    "A": {
+      "snapshots": [
+        1507,
+        1535,
+        1563,
+        1591,
+        1619,
+        1647
+      ],
+      "rows": 5122320,
+      "input_array_bytes": 594189120,
+      "feature_seconds": 0.42915009999705944,
+      "fit_seconds": 26.360347400004684,
+      "predict_seconds": 1.8093379999991157
+    },
+    "B": {
+      "snapshots": [
+        1311,
+        1339,
+        1367,
+        1395,
+        1423,
+        1451,
+        1479,
+        1507,
+        1535,
+        1563,
+        1591,
+        1619,
+        1647
+      ],
+      "rows": 11098360,
+      "input_array_bytes": 1191793120,
+      "feature_seconds": 0.9540409999972326,
+      "fit_seconds": 54.73572640000202,
+      "predict_seconds": 1.8817796000003
+    }
+  }
+}

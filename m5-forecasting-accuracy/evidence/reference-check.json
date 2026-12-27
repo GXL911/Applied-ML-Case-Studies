@@ -1,0 +1,26 @@
+{
+  "method": "Recompute original evaluation-window WRMSSE using the released per-level weights, the last-seven-day repeat and the archived winning forecast.",
+  "replay_command": "python work/m5/check_reference.py",
+  "forecast_days": [
+    "d_1942",
+    "d_1969"
+  ],
+  "input_archives": {
+    "work/m5/data/m5.zip": {
+      "sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "source": "https://raw.githubusercontent.com/Nixtla/m5-forecasts/72b8e7fd3b565b3c538adcb1d1a05117d8562d7e/datasets/m5.zip"
+    },
+    "work/m5/data/winner.zip": {
+      "sha256": "760cea75b23e7e2877308254f926427687349258326102ba7caa0030facde8ce",
+      "source": "https://raw.githubusercontent.com/Nixtla/m5-forecasts/72b8e7fd3b565b3c538adcb1d1a05117d8562d7e/forecasts/0001%20YJ_STU.zip"
+    }
+  },
+  "bottom_series": 30490,
+  "scoring_levels": 12,
+  "scoring_series_total": 42840,
+  "replayed_wrmsse": {
+    "last_week_repeated": 0.8470174,
+    "archived_winner": 0.5204382
+  },
+  "kaggle_winner_reported_wrmsse": 0.52043
+}

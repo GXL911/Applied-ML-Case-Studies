@@ -1,0 +1,24 @@
+M5 官方提交稿重放
+
+请用官方链接下载 m5-forecasting-accuracy.zip，并使用 Python 3.12
+安装 requirements.txt 中记录的依赖。
+
+https://www.kaggle.com/competitions/m5-forecasting-accuracy/data
+
+python -m pip install -r requirements.txt
+python run_submission.py --archive m5-forecasting-accuracy.zip --out-dir replay
+
+在已用的 Windows / Python 3.12.3 / LightGBM 4.6.0 环境中，
+两次重放的 submission.csv SHA-256 均为
+c6ce4ee90b73aee35c3421dca1650dc67f79616adb9793d0abe200c031b86a51
+
+生成的 manifest.json 记录两个截止日期、两段训练起点、输入
+归档及各源文件的指纹、模型环境和提交模板核对结果。
+选模依据见 evidence/round04-results.json。
+
+复现训练窗口放置的机制实验时，从第四轮复现实验包解包
+evidence/development.json 和 evidence/development_predictions.npz
+到目录 round04，并按 protocol.json 下载赛后归档到 data/m5.zip。
+然后使用刚生成提交的 replay 目录作为入口。
+
+python run_alignment_check.py --submission replay --out-dir alignment-replay

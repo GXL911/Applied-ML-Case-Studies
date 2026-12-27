@@ -1,0 +1,30 @@
+M5 门店近期同星期几销量变化的单特征对照
+
+沿用 requirements.txt、第一轮固定的 data/m5.zip，以及 snapshot-replacement
+工作目录中的决策、逐行预测和评分记录。--outputs 指向第一轮回执与 CSV 所在
+目录。重跑请使用新的 --out-dir。
+
+python run_store_weekday_change.py preflight --outputs outputs
+
+预检复核 24 个既有特征、全部训练标签和门店星期几对齐。A 为全近期全局
+Poisson，B 只加 store_weekday_change。B 按每个快照自身信息截止计算最近
+四次同星期几的门店平均日销量与此前四次的 log1p 差。
+
+任选并行顺序运行六个窗口。每窗复用 A，仅训练 B。
+
+python run_store_weekday_change.py window --origin 1213 --outputs outputs
+python run_store_weekday_change.py window --origin 1549 --outputs outputs
+python run_store_weekday_change.py window --origin 1913 --outputs outputs
+python run_store_weekday_change.py window --origin 1241 --outputs outputs
+python run_store_weekday_change.py window --origin 1269 --outputs outputs
+python run_store_weekday_change.py window --origin 1605 --outputs outputs
+python run_store_weekday_change.py decide --outputs outputs
+
+晚春和夏季两道筛选都过线后，才能运行一次历史确认。先冻结该窗的
+逐行预测和摘要，再评分。该窗是 2013-04-29 至 2013-05-26。
+
+python run_store_weekday_change.py confirm --outputs outputs
+
+使用完整 12 层 WRMSSE。正权重但历史 RMSSE 为零的序列按既定规则在相应
+层剔除并重新归一化剩余权重。评分记录含两臂逐层分数、预测摘要和用时。
+原私榜只引用第一轮已经取得的回执。

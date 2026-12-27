@@ -1,0 +1,11 @@
+{
+  "observation": "200 轮的店内商品份额在四个已评分窗口均有收益，但其门店周内日销量在 d1605 明显退步。",
+  "competing_explanations": "店内份额的改善能跨窗口保留，也可能只对参与诊断的这四窗有效。",
+  "baseline": "100 轮全近期全局 Poisson，私榜 0.63721。",
+  "change": "每家门店每日总量严格使用 100 轮预测，单品分配占比使用 200 轮。同一训练只读两个轮数的预测。",
+  "decision": "四个已评分窗口只作候选来源。冻结这一种搭配后，在此前未评分的 d821 相对 100 轮改善至少 0.005 才生成候选 CSV。",
+  "confirmation_origin": 821,
+  "confirmation_dates": ["2013-04-29", "2013-05-26"],
+  "minimum_confirmation_gain": 0.005,
+  "selected_case_from_retrospective_audit": "001"
+}

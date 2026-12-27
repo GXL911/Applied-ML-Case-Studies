@@ -1,0 +1,453 @@
+{
+  "question": {
+    "observation": "第四轮的同期窗口配方在四个开发窗赢了三窗，在预留的 2014 年窗口提升 0.04835 WRMSSE。",
+    "competing_explanations": "收益可能来自与预测季节的对齐，也可能来自训练样本覆盖了较早年份。",
+    "baseline": "复用第四轮已确认的同期直接模型，在四个已用历史开发窗与它逐窗比较。",
+    "change": "只把两个旧起点由 o−392、o−364 改成 o−420、o−336，同样保留四个近期起点与 378 天的平均旧样本年龄。",
+    "decision": "若同期方案至少赢三窗且平均优势达到 0.005 WRMSSE，就支持它优于这组年龄匹配的错位对照；反向过线就推翻这个优先排序；其余结果保留机制上的不确定性。",
+    "development_origins": [
+      1549,
+      1857,
+      1885,
+      1913
+    ],
+    "control_old_offsets": [
+      392,
+      364
+    ],
+    "placebo_old_offsets": [
+      420,
+      336
+    ],
+    "minimum_average_advantage": 0.005,
+    "minimum_window_wins": 3,
+    "scope": "This tests the two old-window placements at matched mean age. The spacing between old windows also changes. Both arms use six equal-length snapshots. This is a mechanism check on used development periods and does not promote a new submission recipe."
+  },
+  "question_sha256": "1141b1bef135019acc8da0df19f25439d73a7e3f62234cd7f42ed0f9e4427b0b",
+  "code_sha256": "d7f087342984c3b62090cf26116710ab67bf5b07ab563bf1472a788b0fdf5d9f",
+  "reference_development_sha256": "fddd4347ff9f8d66de7ce6ce7f0ed93f72ca1880cc0020c211b789c7cd6319e2",
+  "submission_sha256": "c6ce4ee90b73aee35c3421dca1650dc67f79616adb9793d0abe200c031b86a51",
+  "windows": [
+    {
+      "origin": 1549,
+      "dates": [
+        "2015-04-27",
+        "2015-05-24"
+      ],
+      "scores": {
+        "aligned": {
+          "wrmsse": 0.6001273656518622,
+          "by_level": {
+            "Total": 0.41472552499949883,
+            "State": 0.4165936895149376,
+            "Store": 0.5038688520631274,
+            "Category": 0.4932625970657246,
+            "Department": 0.5669878841933478,
+            "State × category": 0.5116432274294325,
+            "State × department": 0.5812926469223011,
+            "Store × category": 0.5917731830459391,
+            "Store × department": 0.651146765135499,
+            "Item": 0.8393245552141152,
+            "State × item": 0.8237965412046806,
+            "Store × item": 0.8071129210337423
+          },
+          "unit_bias": 0.005623100150825122,
+          "weeks": [
+            {
+              "wrmsse": 0.6450144127993819,
+              "unit_bias": 0.010350344717273474
+            },
+            {
+              "wrmsse": 0.6167309521209735,
+              "unit_bias": 0.01537188395135436
+            },
+            {
+              "wrmsse": 0.5303255401168695,
+              "unit_bias": -0.02919578506905518
+            },
+            {
+              "wrmsse": 0.5287187130039926,
+              "unit_bias": 0.02810761788965843
+            }
+          ]
+        },
+        "shifted": {
+          "wrmsse": 0.6034280011309536,
+          "by_level": {
+            "Total": 0.42275500368260294,
+            "State": 0.42515304942984183,
+            "Store": 0.507433659966023,
+            "Category": 0.49919002810706375,
+            "Department": 0.5741760566646281,
+            "State × category": 0.5164779864275528,
+            "State × department": 0.5860557995146609,
+            "Store × category": 0.5946307383735433,
+            "Store × department": 0.6530590806962642,
+            "Item": 0.8372881246890672,
+            "State × item": 0.8207833257270072,
+            "Store × item": 0.804133160293189
+          },
+          "unit_bias": 0.011775699491990421,
+          "weeks": [
+            {
+              "wrmsse": 0.6153185983218455,
+              "unit_bias": 0.011598677088733966
+            },
+            {
+              "wrmsse": 0.6478143468020472,
+              "unit_bias": 0.030709916940331095
+            },
+            {
+              "wrmsse": 0.5239943679362938,
+              "unit_bias": -0.027812405937241547
+            },
+            {
+              "wrmsse": 0.5442834608694882,
+              "unit_bias": 0.03469349046129944
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "aligned_advantage": 0.0033006354790914294,
+      "shifted_origins": [
+        1129,
+        1213,
+        1437,
+        1465,
+        1493,
+        1521
+      ],
+      "aligned_origins": [
+        1157,
+        1185,
+        1437,
+        1465,
+        1493,
+        1521
+      ],
+      "timing": {
+        "fit_seconds": 12.845796699999482,
+        "predict_seconds": 0.4223621000001003
+      }
+    },
+    {
+      "origin": 1857,
+      "dates": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "scores": {
+        "aligned": {
+          "wrmsse": 0.7290080710783564,
+          "by_level": {
+            "Total": 0.5070589890863989,
+            "State": 0.5693775371133776,
+            "Store": 0.6812236172357153,
+            "Category": 0.6160490333124788,
+            "Department": 0.706584033636571,
+            "State × category": 0.675117587418372,
+            "State × department": 0.7473596788353218,
+            "Store × category": 0.7738469753898072,
+            "Store × department": 0.831554255997139,
+            "Item": 0.8973984211912593,
+            "State × item": 0.8817724267328024,
+            "Store × item": 0.8607542969910323
+          },
+          "unit_bias": -0.02710449701076756,
+          "weeks": [
+            {
+              "wrmsse": 0.7276084242975315,
+              "unit_bias": -0.03286977003740821
+            },
+            {
+              "wrmsse": 0.6137708343792881,
+              "unit_bias": -0.01868591454020241
+            },
+            {
+              "wrmsse": 0.6112401318316086,
+              "unit_bias": -0.020426178957476004
+            },
+            {
+              "wrmsse": 0.8317844706195853,
+              "unit_bias": -0.03645864337536109
+            }
+          ]
+        },
+        "shifted": {
+          "wrmsse": 0.7412166375209344,
+          "by_level": {
+            "Total": 0.5494741675411078,
+            "State": 0.5960298992930837,
+            "Store": 0.7019181721344588,
+            "Category": 0.630904414230167,
+            "Department": 0.7173268462800769,
+            "State × category": 0.6843500067067064,
+            "State × department": 0.7535284045554407,
+            "Store × category": 0.7825462290635411,
+            "Store × department": 0.8380482596179969,
+            "Item": 0.8972678746037801,
+            "State × item": 0.8818338212886846,
+            "Store × item": 0.8613715549361683
+          },
+          "unit_bias": -0.041362672646474974,
+          "weeks": [
+            {
+              "wrmsse": 0.7507554218199827,
+              "unit_bias": -0.04465162865209482
+            },
+            {
+              "wrmsse": 0.6215127921894215,
+              "unit_bias": -0.02987560946979706
+            },
+            {
+              "wrmsse": 0.6341322586623712,
+              "unit_bias": -0.04028186768548492
+            },
+            {
+              "wrmsse": 0.8302600526052745,
+              "unit_bias": -0.0509139997920004
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "aligned_advantage": 0.01220856644257795,
+      "shifted_origins": [
+        1437,
+        1521,
+        1745,
+        1773,
+        1801,
+        1829
+      ],
+      "aligned_origins": [
+        1465,
+        1493,
+        1745,
+        1773,
+        1801,
+        1829
+      ],
+      "timing": {
+        "fit_seconds": 11.263805700000376,
+        "predict_seconds": 0.4322610999997778
+      }
+    },
+    {
+      "origin": 1885,
+      "dates": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "scores": {
+        "aligned": {
+          "wrmsse": 0.6545314140745537,
+          "by_level": {
+            "Total": 0.4190045633747632,
+            "State": 0.5184432832376422,
+            "Store": 0.5831166418059128,
+            "Category": 0.4917634271377413,
+            "Department": 0.6187254377519674,
+            "State × category": 0.5869673629012373,
+            "State × department": 0.684056214912753,
+            "Store × category": 0.6592323396594819,
+            "Store × department": 0.7302047333419667,
+            "Item": 0.8611943687410845,
+            "State × item": 0.8567523136838923,
+            "Store × item": 0.8449162823462025
+          },
+          "unit_bias": -0.0001300824442674875,
+          "weeks": [
+            {
+              "wrmsse": 0.7619278504803993,
+              "unit_bias": 0.019842442515125347
+            },
+            {
+              "wrmsse": 0.6335556795327049,
+              "unit_bias": -0.019705972511422476
+            },
+            {
+              "wrmsse": 0.5952760193254876,
+              "unit_bias": -0.004758472810579284
+            },
+            {
+              "wrmsse": 0.5048156003508244,
+              "unit_bias": 0.005584241980264304
+            }
+          ]
+        },
+        "shifted": {
+          "wrmsse": 0.6443798347379602,
+          "by_level": {
+            "Total": 0.4101704806168129,
+            "State": 0.49840201595936473,
+            "Store": 0.5650120961084982,
+            "Category": 0.488186763935075,
+            "Department": 0.6155983071360748,
+            "State × category": 0.57136211743273,
+            "State × department": 0.6724200889656297,
+            "Store × category": 0.6484081007244983,
+            "Store × department": 0.7235832688901013,
+            "Item": 0.8493183520797726,
+            "State × item": 0.8484993080118541,
+            "Store × item": 0.8415971169951119
+          },
+          "unit_bias": 0.0025730293984056463,
+          "weeks": [
+            {
+              "wrmsse": 0.7548452451342701,
+              "unit_bias": 0.02602221678122918
+            },
+            {
+              "wrmsse": 0.6186917954395693,
+              "unit_bias": -0.018733468675755982
+            },
+            {
+              "wrmsse": 0.5770631328310921,
+              "unit_bias": -0.003400037869624728
+            },
+            {
+              "wrmsse": 0.5035164904309193,
+              "unit_bias": 0.008014492462838474
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "aligned_advantage": -0.010151579336593497,
+      "shifted_origins": [
+        1465,
+        1549,
+        1773,
+        1801,
+        1829,
+        1857
+      ],
+      "aligned_origins": [
+        1493,
+        1521,
+        1773,
+        1801,
+        1829,
+        1857
+      ],
+      "timing": {
+        "fit_seconds": 13.963861000000179,
+        "predict_seconds": 0.5821331999995891
+      }
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "scores": {
+        "aligned": {
+          "wrmsse": 0.676358084662822,
+          "by_level": {
+            "Total": 0.49086238856436365,
+            "State": 0.5311356854083568,
+            "Store": 0.6145748401354382,
+            "Category": 0.5607048857934371,
+            "Department": 0.6531784018207181,
+            "State × category": 0.6113543233015881,
+            "State × department": 0.6894625725505567,
+            "Store × category": 0.6828890845075606,
+            "Store × department": 0.75325295075938,
+            "Item": 0.8440098694338893,
+            "State × item": 0.8425111243266467,
+            "Store × item": 0.8423608893519279
+          },
+          "unit_bias": -0.026670880213184422,
+          "weeks": [
+            {
+              "wrmsse": 0.5317779773610659,
+              "unit_bias": 0.018859173507600246
+            },
+            {
+              "wrmsse": 0.6505899084674315,
+              "unit_bias": -0.004151260024518377
+            },
+            {
+              "wrmsse": 0.7720111980447465,
+              "unit_bias": -0.07089608172007977
+            },
+            {
+              "wrmsse": 0.6228776229313576,
+              "unit_bias": -0.04563021518794075
+            }
+          ]
+        },
+        "shifted": {
+          "wrmsse": 0.6738208457509646,
+          "by_level": {
+            "Total": 0.4880768373653661,
+            "State": 0.5256638497993456,
+            "Store": 0.6143342793794232,
+            "Category": 0.5579094058611032,
+            "Department": 0.649581325832961,
+            "State × category": 0.6036917540836708,
+            "State × department": 0.6833078248265022,
+            "Store × category": 0.6786222497782979,
+            "Store × department": 0.7513282111738334,
+            "Item": 0.8472213873761847,
+            "State × item": 0.8438721054340115,
+            "Store × item": 0.8422409181008753
+          },
+          "unit_bias": -0.025532474909425673,
+          "weeks": [
+            {
+              "wrmsse": 0.5425808636816732,
+              "unit_bias": 0.01687938854949511
+            },
+            {
+              "wrmsse": 0.678003011446639,
+              "unit_bias": -0.0055165256171120225
+            },
+            {
+              "wrmsse": 0.7551767242114454,
+              "unit_bias": -0.06936244236613343
+            },
+            {
+              "wrmsse": 0.5964125066092384,
+              "unit_bias": -0.03937187290755573
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": 4.998996686435622e-13,
+      "aligned_advantage": -0.00253723891185742,
+      "shifted_origins": [
+        1493,
+        1577,
+        1801,
+        1829,
+        1857,
+        1885
+      ],
+      "aligned_origins": [
+        1521,
+        1549,
+        1801,
+        1829,
+        1857,
+        1885
+      ],
+      "timing": {
+        "fit_seconds": 15.494669699999577,
+        "predict_seconds": 0.603557099999307
+      }
+    }
+  ],
+  "predictions_sha256": "aa0857e52924b23ac4507197ca8bd4755a651932107758359f4e6f94f822e160",
+  "mean_aligned_advantage": 0.0007050959183046157,
+  "aligned_wins": 2,
+  "shifted_wins": 2,
+  "decision": "inconclusive"
+}

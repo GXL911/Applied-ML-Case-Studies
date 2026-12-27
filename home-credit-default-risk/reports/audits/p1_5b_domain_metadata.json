@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "folds": 3,
+  "trees": 100,
+  "threads": 4,
+  "train_rows": 307511,
+  "test_rows": 48744,
+  "domain_ap_baseline": 0.13682334283027606,
+  "elapsed_seconds": 28.680975799999942,
+  "scope": "domain labels only; no risk TARGET, no ID features",
+  "lightgbm_version": "4.7.0"
+}

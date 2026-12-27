@@ -1,0 +1,18 @@
+{
+  "observation": "在当前混合基线上，25% 近期部门份额规则五窗赢四窗，平均只改善 0.00105。",
+  "competing_explanations": "同星期几和部门份额变化或能帮助预测部门结构，也可能丢失基线已有的商品级信号。",
+  "baseline": "私榜 0.62908 的混合方案。另以 75% 基线部门份额加 25% 近期同星期几的实际部门份额为简单对照。",
+  "change": "只替换门店每日七个部门份额。用全部门店共用的多输出 Ridge 预测七个中心化对数份额，再经 softmax 转成概率。输入是星期几、此前四次同星期几的份额，以及前后各两次同星期几的对数份额变化。",
+  "decision": "d1213、d1577 均改善且平均至少 0.005，主筛平均优于简单规则，并且两个压力窗退步不超过 0.010。过线后 d1675 对基线至少改善 0.005，且对简单规则也改善才晋级。",
+  "primary_origins": [1213, 1577],
+  "stress_origins": [1913, 1605],
+  "confirmation_origin": 1675,
+  "confirmation_dates": ["2015-08-31", "2015-09-27"],
+  "historical_windows": 13,
+  "ridge_penalty": 10.0,
+  "composition_pseudocount": 0.5,
+  "simple_share": 0.25,
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "minimum_confirmation_gain": 0.005
+}

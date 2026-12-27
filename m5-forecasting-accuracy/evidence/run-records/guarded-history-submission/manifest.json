@@ -1,0 +1,81 @@
+{
+  "file_name": "M5-guarded-history-submission.csv",
+  "shape": [
+    60980,
+    29
+  ],
+  "template_order_match": true,
+  "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+  "archive_member_sha256": {
+    "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+    "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+    "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+    "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+    "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+  },
+  "incumbent_submission_sha256": "5b209cc78a591c377bed395464f00a05633ed51c7d436dede3904be00a2bd77a",
+  "submission_sha256": "56db38cd3c762525a958da8ee3ba649ff3e029fcd1fa91df6a4804696997cca8",
+  "selection_sha256": "1e0538255ce5e4774457775e2bad727140db25bd7e5c436a861cf5a4c4a9a375",
+  "confirmation_sha256": "4534aea4f74665eaef3dce8aec6128c8fbefdd82fe3d89c8802c2297c1793b57",
+  "builder_sha256": "31836bcbe9dfd43561a48021ddf5d54aeb5c2b584948a9ea1759a2175dc78916",
+  "blocks": {
+    "validation": {
+      "sales_cutoff": "d_1913",
+      "forecast_dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "timing": {
+        "snapshots": [
+          1549,
+          1577,
+          1605,
+          1633,
+          1661,
+          1689,
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885
+        ],
+        "rows": 11098360,
+        "input_array_bytes": 1191793120,
+        "feature_seconds": 0.9488129000019399,
+        "fit_seconds": 64.23349150000286,
+        "predict_seconds": 2.0183315999966
+      }
+    },
+    "evaluation": {
+      "sales_cutoff": "d_1941",
+      "forecast_dates": [
+        "2016-05-23",
+        "2016-06-19"
+      ],
+      "timing": {
+        "snapshots": [
+          1577,
+          1605,
+          1633,
+          1661,
+          1689,
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885,
+          1913
+        ],
+        "rows": 11098360,
+        "input_array_bytes": 1191793120,
+        "feature_seconds": 1.0720853000020725,
+        "fit_seconds": 68.84772659999726,
+        "predict_seconds": 1.8054630999977235
+      }
+    }
+  }
+}

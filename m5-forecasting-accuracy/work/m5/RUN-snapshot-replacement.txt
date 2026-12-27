@@ -1,0 +1,26 @@
+M5 同期训练快照替换 0、1、2 块
+
+沿用 requirements.txt、原工作区的 data/m5.zip、round02 至 round04
+记录和 seasonal-tweedie 的逐行预测及评分记录。--outputs 指向第一轮
+回执与提交 CSV 所在目录。重跑请指定新的 --out-dir。
+
+六个开发窗允许并行。每窗复用经过摘要校验的 0 块与 2 块预测，补跑 1 块。
+
+python run_snapshot_replacement.py window --origin 877 --outputs outputs
+python run_snapshot_replacement.py window --origin 1241 --outputs outputs
+python run_snapshot_replacement.py window --origin 1605 --outputs outputs
+python run_snapshot_replacement.py window --origin 1213 --outputs outputs
+python run_snapshot_replacement.py window --origin 1549 --outputs outputs
+python run_snapshot_replacement.py window --origin 1913 --outputs outputs
+python run_snapshot_replacement.py decide --outputs outputs
+
+确认窗使用相同的三个方案。冻结开发决策、逐行预测与摘要后才评分。
+
+python run_snapshot_replacement.py confirm --group summer --outputs outputs
+python run_snapshot_replacement.py confirm --group late_spring --outputs outputs
+
+夏季独立确认窗是 2014-07-21 至 2014-08-17，接在已使用的独立日窗口之后。
+晚春独立确认窗是 2013-05-27 至 2013-06-23，接在 2013 年夏季开发窗之前。
+以预测起点前 28 天销售额计算评分权重。正权重且历史 RMSSE 分母为零的
+序列按原规则在相应层剔除，剩余权重在该层重新归一化。所有模型共享同一组序列。
+原公开榜日期窗口 d1913 使用归档权重核验。d1941 只引用先前已取得的 Kaggle 分数。

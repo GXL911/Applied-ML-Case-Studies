@@ -1,0 +1,485 @@
+{
+  "protocol": {
+    "experiment": "M5 Accuracy fixed-origin global versus per-store LightGBM",
+    "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+    "source": "https://github.com/Nixtla/m5-forecasts/raw/72b8e7fd3b565b3c538adcb1d1a05117d8562d7e/datasets/m5.zip",
+    "development_origins": [
+      1857,
+      1885,
+      1913
+    ],
+    "final_origin": 1941,
+    "horizon": 28,
+    "training_origins": 6,
+    "training_origin_spacing": 28,
+    "baseline": "Repeat the last 7 observed days four times; context only.",
+    "selection": {
+      "minimum_mean_wrmsse_gain": 0.005,
+      "minimum_winning_windows": 2,
+      "maximum_median_fit_time_ratio": 3.0,
+      "default": "global"
+    },
+    "decision_notes": [
+      "Gain is global WRMSSE minus per-store WRMSSE; average the three windows equally.",
+      "Layer scores diagnose where the gain comes from.",
+      "Fit time includes LightGBM dataset construction and the serial fit of every model in each arm.",
+      "Use shared training rows, features, Poisson objective, and boosting rounds per model. The store arm has ten models and therefore more total tree capacity.",
+      "Run both frozen arms on the original final window together after selection. Keep the development selection fixed."
+    ],
+    "boost_rounds": 100,
+    "lightgbm": {
+      "objective": "poisson",
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "min_data_in_leaf": 256,
+      "max_bin": 63,
+      "num_threads": 8,
+      "deterministic": true,
+      "force_col_wise": true,
+      "seed": 1029,
+      "verbosity": -1
+    }
+  },
+  "development": {
+    "environment": {
+      "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "code_sha256": {
+        "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+        "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+        "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+      },
+      "versions": {
+        "python": "3.12.3",
+        "lightgbm": "4.6.0",
+        "numpy": "2.4.4",
+        "pandas": "3.1.1",
+        "scipy": "1.17.1"
+      },
+      "features": [
+        "item",
+        "department",
+        "category",
+        "store",
+        "state",
+        "weekday",
+        "month",
+        "event_1",
+        "event_2",
+        "snap",
+        "horizon",
+        "price",
+        "price_over_last_28_days",
+        "last_1",
+        "last_7",
+        "last_14",
+        "last_28",
+        "sales_mean_7",
+        "sales_mean_28",
+        "sales_mean_84",
+        "sales_std_28",
+        "nonzero_fraction_28",
+        "same_weekday_mean_4",
+        "sales_52_weeks_ago"
+      ]
+    },
+    "windows": [
+      {
+        "origin": 1857,
+        "forecast_dates": [
+          "2016-02-29",
+          "2016-03-27"
+        ],
+        "training_origins": [
+          1689,
+          1717,
+          1745,
+          1773,
+          1801,
+          1829
+        ],
+        "scores": {
+          "season_naive": {
+            "wrmsse": 0.8889390204726174,
+            "by_level": {
+              "Total": 0.6581507193057184,
+              "State": 0.7091436388496367,
+              "Store": 0.8158463137250801,
+              "Category": 0.7453068176672188,
+              "Department": 0.8471526074702663,
+              "State × category": 0.7990745498742866,
+              "State × department": 0.8815693239161162,
+              "Store × category": 0.9106820266424005,
+              "Store × department": 0.9762014303795276,
+              "Item": 1.0913672550187228,
+              "State × item": 1.1116353879882426,
+              "Store × item": 1.121138174834192
+            }
+          },
+          "global": {
+            "wrmsse": 0.7208908131978773,
+            "by_level": {
+              "Total": 0.5040938222680932,
+              "State": 0.5606428520479589,
+              "Store": 0.6853113989859062,
+              "Category": 0.5990424095809923,
+              "Department": 0.6900436321002096,
+              "State × category": 0.6599938985765436,
+              "State × department": 0.7324665433724407,
+              "Store × category": 0.7699453253331202,
+              "Store × department": 0.8277901557810351,
+              "Item": 0.8864180458277734,
+              "State × item": 0.8761589244373241,
+              "Store × item": 0.858782750063129
+            }
+          },
+          "per_store": {
+            "wrmsse": 0.738673628703462,
+            "by_level": {
+              "Total": 0.5482916018164685,
+              "State": 0.582934948892439,
+              "Store": 0.6903149481627274,
+              "Category": 0.6479127365796451,
+              "Department": 0.727079175829242,
+              "State × category": 0.682005730864307,
+              "State × department": 0.7448283291301494,
+              "Store × category": 0.7778817094581263,
+              "Store × department": 0.8294058528258519,
+              "Item": 0.8955950437119138,
+              "State × item": 0.8792368301587715,
+              "Store × item": 0.8585966370119006
+            }
+          }
+        },
+        "global_minus_per_store": -0.017782815505584693,
+        "timing": {
+          "shared_features_seconds": 0.3343641999999818,
+          "arms": {
+            "global": {
+              "fit_seconds": 10.798479000000043,
+              "predict_seconds": 0.4117200999999113
+            },
+            "per_store": {
+              "fit_seconds": 14.254689600000347,
+              "predict_seconds": 0.4822746000004372
+            }
+          }
+        },
+        "max_archived_weight_error": null
+      },
+      {
+        "origin": 1885,
+        "forecast_dates": [
+          "2016-03-28",
+          "2016-04-24"
+        ],
+        "training_origins": [
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857
+        ],
+        "scores": {
+          "season_naive": {
+            "wrmsse": 0.9227813345358952,
+            "by_level": {
+              "Total": 0.6676789975744162,
+              "State": 0.7244836110747794,
+              "Store": 0.8251818234640925,
+              "Category": 0.7542532023196886,
+              "Department": 0.9738237646868735,
+              "State × category": 0.8347238634591435,
+              "State × department": 0.9843901162162422,
+              "Store × category": 0.9205131062253533,
+              "Store × department": 1.028955513493422,
+              "Item": 1.1142700069516898,
+              "State × item": 1.1192140108658197,
+              "Store × item": 1.1258879980992222
+            }
+          },
+          "per_store": {
+            "wrmsse": 0.7071006096178857,
+            "by_level": {
+              "Total": 0.5811374932019453,
+              "State": 0.581928127734924,
+              "Store": 0.6148708958065287,
+              "Category": 0.6229644521581998,
+              "Department": 0.7199856806788612,
+              "State × category": 0.6370550366439603,
+              "State × department": 0.7218947594989292,
+              "Store × category": 0.6825638228078841,
+              "Store × department": 0.7526221341762148,
+              "Item": 0.8653794979255266,
+              "State × item": 0.857913191842846,
+              "Store × item": 0.8468922229388096
+            }
+          },
+          "global": {
+            "wrmsse": 0.6771304553758003,
+            "by_level": {
+              "Total": 0.48201628404932945,
+              "State": 0.5425965382807346,
+              "Store": 0.593972719701918,
+              "Category": 0.54518056792041,
+              "Department": 0.6681720063207202,
+              "State × category": 0.6080224685480077,
+              "State × department": 0.7078193436326184,
+              "Store × category": 0.669933020955072,
+              "Store × department": 0.7454418190473994,
+              "Item": 0.8623595458547688,
+              "State × item": 0.8549167979618403,
+              "Store × item": 0.8451343522367859
+            }
+          }
+        },
+        "global_minus_per_store": -0.02997015424208538,
+        "timing": {
+          "shared_features_seconds": 0.4623423999998977,
+          "arms": {
+            "per_store": {
+              "fit_seconds": 16.973448800000142,
+              "predict_seconds": 0.6668951999997716
+            },
+            "global": {
+              "fit_seconds": 13.40080829999988,
+              "predict_seconds": 0.39603870000019015
+            }
+          }
+        },
+        "max_archived_weight_error": null
+      },
+      {
+        "origin": 1913,
+        "forecast_dates": [
+          "2016-04-25",
+          "2016-05-22"
+        ],
+        "training_origins": [
+          1745,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885
+        ],
+        "scores": {
+          "season_naive": {
+            "wrmsse": 0.8697007023310611,
+            "by_level": {
+              "Total": 0.7514300667639018,
+              "State": 0.7543958606400014,
+              "Store": 0.7993035007783573,
+              "Category": 0.7620470814674549,
+              "Department": 0.8170857536941553,
+              "State × category": 0.7829825631021649,
+              "State × department": 0.8304363094241787,
+              "Store × category": 0.8392626434885162,
+              "Store × department": 0.8918554353905753,
+              "Item": 1.032248250360285,
+              "State × item": 1.0749590964039442,
+              "Store × item": 1.1004018664591968
+            }
+          },
+          "global": {
+            "wrmsse": 0.7073765508645079,
+            "by_level": {
+              "Total": 0.5528280896370573,
+              "State": 0.5789308584934353,
+              "Store": 0.648360137911883,
+              "Category": 0.613942536829494,
+              "Department": 0.6912994302767194,
+              "State × category": 0.652856889949143,
+              "State × department": 0.7183651539692719,
+              "Store × category": 0.7111970344312496,
+              "Store × department": 0.7700989719157616,
+              "Item": 0.8558928244944507,
+              "State × item": 0.8502340213270164,
+              "Store × item": 0.8445126611386126
+            }
+          },
+          "per_store": {
+            "wrmsse": 0.7403900125196592,
+            "by_level": {
+              "Total": 0.6489969912403052,
+              "State": 0.6421271695642536,
+              "Store": 0.6742295246852062,
+              "Category": 0.6815525656095465,
+              "Department": 0.743659645803542,
+              "State × category": 0.6898260674831915,
+              "State × department": 0.7425567381363259,
+              "Store × category": 0.7226543336083673,
+              "Store × department": 0.7704998357366952,
+              "Item": 0.8642071449428974,
+              "State × item": 0.8560075098181495,
+              "Store × item": 0.8483626236074302
+            }
+          }
+        },
+        "global_minus_per_store": -0.03301346165515129,
+        "timing": {
+          "shared_features_seconds": 0.3231319999999869,
+          "arms": {
+            "global": {
+              "fit_seconds": 11.587009899999885,
+              "predict_seconds": 0.4144987999998193
+            },
+            "per_store": {
+              "fit_seconds": 14.403090199999724,
+              "predict_seconds": 0.48477699999966717
+            }
+          }
+        },
+        "max_archived_weight_error": 4.998996686435622e-13
+      }
+    ]
+  },
+  "selection": {
+    "environment": {
+      "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "code_sha256": {
+        "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+        "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+        "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+      },
+      "versions": {
+        "python": "3.12.3",
+        "lightgbm": "4.6.0",
+        "numpy": "2.4.4",
+        "pandas": "3.1.1",
+        "scipy": "1.17.1"
+      },
+      "features": [
+        "item",
+        "department",
+        "category",
+        "store",
+        "state",
+        "weekday",
+        "month",
+        "event_1",
+        "event_2",
+        "snap",
+        "horizon",
+        "price",
+        "price_over_last_28_days",
+        "last_1",
+        "last_7",
+        "last_14",
+        "last_28",
+        "sales_mean_7",
+        "sales_mean_28",
+        "sales_mean_84",
+        "sales_std_28",
+        "nonzero_fraction_28",
+        "same_weekday_mean_4",
+        "sales_52_weeks_ago"
+      ]
+    },
+    "development_sha256": "85eb00da75c9edd3639b9b04b7ad95ff4cd3610c2036c0ed8744c25cf9d4674e",
+    "selected": "global",
+    "mean_global_minus_per_store": -0.026922143800940452,
+    "winning_windows": 0,
+    "median_fit_seconds": {
+      "global": 11.587009899999885,
+      "per_store": 14.403090199999724
+    },
+    "median_fit_time_ratio": 1.2430377055257256,
+    "selection_rule": {
+      "minimum_mean_wrmsse_gain": 0.005,
+      "minimum_winning_windows": 2,
+      "maximum_median_fit_time_ratio": 3.0,
+      "default": "global"
+    }
+  },
+  "final": {
+    "selection_sha256": "dab616489dc1eda23238a35f5c90b0e9bb3cfc165f2758814ae4fb750fb85b3a",
+    "prediction_sha256": "5785ceb3c64fba87925111af256a02996720f96b4189f089801dd95e8054d5be",
+    "selected": "global",
+    "other": "per_store",
+    "selected_gain_over_other": 0.003278940514635509,
+    "result": {
+      "origin": 1941,
+      "forecast_dates": [
+        "2016-05-23",
+        "2016-06-19"
+      ],
+      "training_origins": [
+        1773,
+        1801,
+        1829,
+        1857,
+        1885,
+        1913
+      ],
+      "scores": {
+        "global": {
+          "wrmsse": 0.6372173287233077,
+          "by_level": {
+            "Total": 0.3416174809783558,
+            "State": 0.4335010712944848,
+            "Store": 0.5310674438505164,
+            "Category": 0.42435915134264324,
+            "Department": 0.5483835215369536,
+            "State × category": 0.5286076115771144,
+            "State × department": 0.6363291481633556,
+            "Store × category": 0.6122152033721476,
+            "Store × department": 0.7111457848825118,
+            "Item": 1.011735341585978,
+            "State × item": 0.9601987040563424,
+            "Store × item": 0.9074474820392885
+          }
+        },
+        "per_store": {
+          "wrmsse": 0.6404962692379432,
+          "by_level": {
+            "Total": 0.3427059078883236,
+            "State": 0.43592890259951805,
+            "Store": 0.5138951627890223,
+            "Category": 0.4323746704165468,
+            "Department": 0.570630194874903,
+            "State × category": 0.5451573299141328,
+            "State × department": 0.6472712365673873,
+            "Store × category": 0.6082921325036782,
+            "Store × department": 0.7054612527371726,
+            "Item": 1.0164650843266267,
+            "State × item": 0.9616217846700226,
+            "Store × item": 0.9061515715679846
+          }
+        },
+        "season_naive": {
+          "wrmsse": 0.8470173528438609,
+          "by_level": {
+            "Total": 0.5600472118085192,
+            "State": 0.6730503567743525,
+            "Store": 0.7176056191822058,
+            "Category": 0.6229745118060983,
+            "Department": 0.7081550967751294,
+            "State × category": 0.7599912080278042,
+            "State × department": 0.8291873712722828,
+            "Store × category": 0.8008352764915936,
+            "Store × department": 0.8881256787841798,
+            "Item": 1.2233133912209229,
+            "State × item": 1.2045034299433426,
+            "Store × item": 1.176419082039901
+          }
+        }
+      },
+      "global_minus_per_store": -0.003278940514635509,
+      "timing": {
+        "shared_features_seconds": 0.3694476000000577,
+        "arms": {
+          "per_store": {
+            "fit_seconds": 14.969309799999564,
+            "predict_seconds": 0.5251905000002353
+          },
+          "global": {
+            "fit_seconds": 12.16009380000014,
+            "predict_seconds": 0.39072089999990567
+          }
+        }
+      },
+      "max_archived_weight_error": 4.999603534720353e-13
+    }
+  }
+}

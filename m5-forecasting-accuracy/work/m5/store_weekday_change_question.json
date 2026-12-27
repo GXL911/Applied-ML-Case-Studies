@@ -1,0 +1,17 @@
+{
+  "observation": "全近期基线在八个已评分窗的门店周内节奏有较大误差，固定套用近期或去年日形状通常退步。",
+  "competing_explanations": "门店层的近期星期几变化可能提供跨商品的需求信号，也可能已被原始日历和单品历史特征吸收或被噪声主导。",
+  "baseline": "私榜 0.63721 的全近期全局 Poisson，六个快照、5,122,320 行和 100 轮。",
+  "change": "仅新增 store_weekday_change，目标日同星期几在起点前最近四次门店日销量均值的 log1p，减去此前四次均值的 log1p。",
+  "decision": "晚春平均至少改善 0.005、赢至少两窗且单窗最多退步 0.005。夏季平均最多退步 0.005 且单窗最多退步 0.010。达标后确认窗须至少赢 0.005。",
+  "spring_origins": [1213, 1549, 1913],
+  "summer_stress_origins": [1241, 1269, 1605],
+  "confirmation_origin": 821,
+  "confirmation_dates": ["2013-04-29", "2013-05-26"],
+  "minimum_spring_mean_gain": 0.005,
+  "minimum_spring_wins": 2,
+  "maximum_spring_window_loss": 0.005,
+  "maximum_summer_mean_loss": 0.005,
+  "maximum_summer_window_loss": 0.010,
+  "minimum_confirmation_gain": 0.005
+}

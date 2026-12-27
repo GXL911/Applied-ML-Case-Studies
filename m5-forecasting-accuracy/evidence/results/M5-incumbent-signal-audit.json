@@ -1,0 +1,471 @@
+{
+  "scope": "Only already scored historical windows. Weekly error direction is a diagnostic. Price and SNAP associations are descriptive and centered within store-department and window. The 25% store-department probe is an exploratory no-fit contrast using the last 28 days of actual sales indexed by weekday. No new holdout scores or candidate selection.",
+  "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+  "code_sha256": "cf997539f8848633f4fd3f064b6f233562d63499edf397ec12a4b83daaa4fc66",
+  "receipt_sha256": "32ce30e234a537ca5d2d9725d6538ba9d5b5a6d195f217c27b957a1c642fc341",
+  "windows": [
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "wrmsse": 0.5856896107048596,
+      "store_week_wape": 0.05658556256655053,
+      "store_week_net_bias_actual_minus_forecast": 0.02611810024795565,
+      "network_weeks_underforecast": 3,
+      "recent_store_bias_predictability": {
+        "anchors": [
+          1157,
+          1185
+        ],
+        "correlation": 0.607952081693624,
+        "pooled_past_actual_divided_by_forecast_minus_one": 0.019862580446402767,
+        "direction_matches": 30,
+        "observations": 40,
+        "actual_above_forecast": 28,
+        "actual_below_forecast": 12
+      },
+      "store_department_scores": [
+        {
+          "department": "FOODS_1",
+          "weighted_rmsse": 0.04701556296320278,
+          "score_weight_share": 0.0643257190048938
+        },
+        {
+          "department": "FOODS_2",
+          "weighted_rmsse": 0.0771454836814648,
+          "score_weight_share": 0.12083808817849533
+        },
+        {
+          "department": "FOODS_3",
+          "weighted_rmsse": 0.2657565216489837,
+          "score_weight_share": 0.4115042912413744
+        },
+        {
+          "department": "HOBBIES_1",
+          "weighted_rmsse": 0.07154122144660817,
+          "score_weight_share": 0.10627096142168016
+        },
+        {
+          "department": "HOBBIES_2",
+          "weighted_rmsse": 0.004759680557557299,
+          "score_weight_share": 0.005613622753401005
+        },
+        {
+          "department": "HOUSEHOLD_1",
+          "weighted_rmsse": 0.1237074291549173,
+          "score_weight_share": 0.21291044694755917
+        },
+        {
+          "department": "HOUSEHOLD_2",
+          "weighted_rmsse": 0.05724693806010185,
+          "score_weight_share": 0.07853687045259622
+        }
+      ],
+      "data_signal_checks": {
+        "within_store_department_correlation_with_weekly_error": {
+          "known_discount_exposure": 0.08063618535338107,
+          "known_availability": null,
+          "snap_days": 0.0017182917084165063
+        },
+        "number_of_store_department_weeks": 280,
+        "mean_discount_exposure": 0.005533223558584486,
+        "positive_discount_cells": 164,
+        "mean_availability": 1.0
+      },
+      "fixed_store_day_25_percent_recent_department_share_probe": {
+        "scores": {
+          "wrmsse": 0.5849138915761989,
+          "by_level": {
+            "Total": 0.3502869999936238,
+            "State": 0.40537485067380574,
+            "Store": 0.5638813712835838,
+            "Category": 0.4189701385956889,
+            "Department": 0.45015451596048883,
+            "State × category": 0.47020869582848607,
+            "State × department": 0.5002766876682107,
+            "Store × category": 0.612671408591651,
+            "Store × department": 0.6445150132319691,
+            "Item": 0.8921992631401822,
+            "State × item": 0.8689061218053752,
+            "Store × item": 0.8415216321413209
+          }
+        },
+        "gain": 0.0007757191286607013
+      }
+    },
+    {
+      "origin": 1577,
+      "dates": [
+        "2015-05-25",
+        "2015-06-21"
+      ],
+      "wrmsse": 0.7906303857622441,
+      "store_week_wape": 0.0738547042642036,
+      "store_week_net_bias_actual_minus_forecast": 0.054643012621259236,
+      "network_weeks_underforecast": 3,
+      "recent_store_bias_predictability": {
+        "anchors": [
+          1521,
+          1549
+        ],
+        "correlation": -0.26301916215016957,
+        "pooled_past_actual_divided_by_forecast_minus_one": 0.019052546168416784,
+        "direction_matches": 25,
+        "observations": 40,
+        "actual_above_forecast": 31,
+        "actual_below_forecast": 9
+      },
+      "store_department_scores": [
+        {
+          "department": "FOODS_1",
+          "weighted_rmsse": 0.06424221632040913,
+          "score_weight_share": 0.06872548974490471
+        },
+        {
+          "department": "FOODS_2",
+          "weighted_rmsse": 0.10842294571024406,
+          "score_weight_share": 0.1320067999684571
+        },
+        {
+          "department": "FOODS_3",
+          "weighted_rmsse": 0.34650809118782877,
+          "score_weight_share": 0.3480731437662629
+        },
+        {
+          "department": "HOBBIES_1",
+          "weighted_rmsse": 0.09261113925554602,
+          "score_weight_share": 0.13533754260362785
+        },
+        {
+          "department": "HOBBIES_2",
+          "weighted_rmsse": 0.007090662737396873,
+          "score_weight_share": 0.0073546962605636
+        },
+        {
+          "department": "HOUSEHOLD_1",
+          "weighted_rmsse": 0.16930589919188285,
+          "score_weight_share": 0.22951540400343365
+        },
+        {
+          "department": "HOUSEHOLD_2",
+          "weighted_rmsse": 0.053761857671250524,
+          "score_weight_share": 0.07898692365274994
+        }
+      ],
+      "data_signal_checks": {
+        "within_store_department_correlation_with_weekly_error": {
+          "known_discount_exposure": 0.060452448062703154,
+          "known_availability": null,
+          "snap_days": 0.1798055492011775
+        },
+        "number_of_store_department_weeks": 280,
+        "mean_discount_exposure": 0.007001474359467127,
+        "positive_discount_cells": 227,
+        "mean_availability": 1.0
+      },
+      "fixed_store_day_25_percent_recent_department_share_probe": {
+        "scores": {
+          "wrmsse": 0.7874683542650929,
+          "by_level": {
+            "Total": 0.6281277904255671,
+            "State": 0.7270397095710653,
+            "Store": 0.7984824034531197,
+            "Category": 0.6658898429254059,
+            "Department": 0.688993627077803,
+            "State × category": 0.7584345344685326,
+            "State × department": 0.7708873999461937,
+            "Store × category": 0.823666890120946,
+            "Store × department": 0.8359957291408259,
+            "Item": 0.9679971436107332,
+            "State × item": 0.9170013677801183,
+            "Store × item": 0.8671038126608024
+          }
+        },
+        "gain": 0.0031620314971512187
+      }
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "wrmsse": 0.6955417470465203,
+      "store_week_wape": 0.05009598041580191,
+      "store_week_net_bias_actual_minus_forecast": 0.03609141919643877,
+      "network_weeks_underforecast": 3,
+      "recent_store_bias_predictability": null,
+      "store_department_scores": [
+        {
+          "department": "FOODS_1",
+          "weighted_rmsse": 0.07828026728169876,
+          "score_weight_share": 0.0626254653908635
+        },
+        {
+          "department": "FOODS_2",
+          "weighted_rmsse": 0.14637697991865753,
+          "score_weight_share": 0.15464221095782207
+        },
+        {
+          "department": "FOODS_3",
+          "weighted_rmsse": 0.21911159845851894,
+          "score_weight_share": 0.35131817106811614
+        },
+        {
+          "department": "HOBBIES_1",
+          "weighted_rmsse": 0.07929046298709921,
+          "score_weight_share": 0.12208752618487471
+        },
+        {
+          "department": "HOBBIES_2",
+          "weighted_rmsse": 0.0070827014232401845,
+          "score_weight_share": 0.005991486454872948
+        },
+        {
+          "department": "HOUSEHOLD_1",
+          "weighted_rmsse": 0.16253687565275002,
+          "score_weight_share": 0.2295942426778564
+        },
+        {
+          "department": "HOUSEHOLD_2",
+          "weighted_rmsse": 0.058437659066538944,
+          "score_weight_share": 0.07374089726559424
+        }
+      ],
+      "data_signal_checks": {
+        "within_store_department_correlation_with_weekly_error": {
+          "known_discount_exposure": -0.012580452679197099,
+          "known_availability": null,
+          "snap_days": 0.09526822783507163
+        },
+        "number_of_store_department_weeks": 280,
+        "mean_discount_exposure": 0.001817367814040869,
+        "positive_discount_cells": 144,
+        "mean_availability": 1.0
+      },
+      "fixed_store_day_25_percent_recent_department_share_probe": {
+        "scores": {
+          "wrmsse": 0.6952633402843267,
+          "by_level": {
+            "Total": 0.5528280896370538,
+            "State": 0.5789308584934358,
+            "Store": 0.648360137911884,
+            "Category": 0.5891844942393536,
+            "Department": 0.6641133863030473,
+            "State × category": 0.6306997453215674,
+            "State × department": 0.6907121193467399,
+            "Store × category": 0.6945599040472186,
+            "Store × department": 0.7511348644418797,
+            "Item": 0.8518094048885025,
+            "State × item": 0.8477823432598981,
+            "Store × item": 0.8430447355213398
+          }
+        },
+        "gain": 0.00027840676219359484
+      }
+    },
+    {
+      "origin": 1605,
+      "dates": [
+        "2015-06-22",
+        "2015-07-19"
+      ],
+      "wrmsse": 0.7628026322406175,
+      "store_week_wape": 0.056318138812485895,
+      "store_week_net_bias_actual_minus_forecast": 0.006482966205130106,
+      "network_weeks_underforecast": 2,
+      "recent_store_bias_predictability": {
+        "anchors": [
+          1549,
+          1577
+        ],
+        "correlation": 0.5979532750327109,
+        "pooled_past_actual_divided_by_forecast_minus_one": 0.027560252309140942,
+        "direction_matches": 23,
+        "observations": 40,
+        "actual_above_forecast": 21,
+        "actual_below_forecast": 19
+      },
+      "store_department_scores": [
+        {
+          "department": "FOODS_1",
+          "weighted_rmsse": 0.058074280440843715,
+          "score_weight_share": 0.07185015990133349
+        },
+        {
+          "department": "FOODS_2",
+          "weighted_rmsse": 0.12444544146695571,
+          "score_weight_share": 0.13584446699898114
+        },
+        {
+          "department": "FOODS_3",
+          "weighted_rmsse": 0.24924684044137513,
+          "score_weight_share": 0.33848858419142097
+        },
+        {
+          "department": "HOBBIES_1",
+          "weighted_rmsse": 0.10346561519816165,
+          "score_weight_share": 0.13388050686171155
+        },
+        {
+          "department": "HOBBIES_2",
+          "weighted_rmsse": 0.006039326827578357,
+          "score_weight_share": 0.0064426576117209595
+        },
+        {
+          "department": "HOUSEHOLD_1",
+          "weighted_rmsse": 0.20757657443660824,
+          "score_weight_share": 0.23598960229654029
+        },
+        {
+          "department": "HOUSEHOLD_2",
+          "weighted_rmsse": 0.05894661152329927,
+          "score_weight_share": 0.07750402213829129
+        }
+      ],
+      "data_signal_checks": {
+        "within_store_department_correlation_with_weekly_error": {
+          "known_discount_exposure": 0.18726574466022924,
+          "known_availability": null,
+          "snap_days": 0.11780552841824168
+        },
+        "number_of_store_department_weeks": 280,
+        "mean_discount_exposure": 0.004080529185037754,
+        "positive_discount_cells": 206,
+        "mean_availability": 1.0
+      },
+      "fixed_store_day_25_percent_recent_department_share_probe": {
+        "scores": {
+          "wrmsse": 0.7615826248722519,
+          "by_level": {
+            "Total": 0.6715689769558558,
+            "State": 0.6838255263582604,
+            "Store": 0.7300683133814088,
+            "Category": 0.6971125612619795,
+            "Department": 0.7346233594449122,
+            "State × category": 0.7109211260638896,
+            "State × department": 0.7452999378557542,
+            "Store × category": 0.7678685175887512,
+            "Store × department": 0.8038932611982256,
+            "Item": 0.8899973969493337,
+            "State × item": 0.8637663566913054,
+            "Store × item": 0.8400461647173465
+          }
+        },
+        "gain": 0.0012200073683655832
+      }
+    },
+    {
+      "origin": 821,
+      "dates": [
+        "2013-04-29",
+        "2013-05-26"
+      ],
+      "wrmsse": 0.643690496744412,
+      "store_week_wape": 0.05784361364236214,
+      "store_week_net_bias_actual_minus_forecast": 0.013888544232345612,
+      "network_weeks_underforecast": 2,
+      "recent_store_bias_predictability": null,
+      "store_department_scores": [
+        {
+          "department": "FOODS_1",
+          "weighted_rmsse": 0.062098614053109014,
+          "score_weight_share": 0.06471655882428821
+        },
+        {
+          "department": "FOODS_2",
+          "weighted_rmsse": 0.1052160943335682,
+          "score_weight_share": 0.1263573990237828
+        },
+        {
+          "department": "FOODS_3",
+          "weighted_rmsse": 0.21755985803831615,
+          "score_weight_share": 0.3742836116508719
+        },
+        {
+          "department": "HOBBIES_1",
+          "weighted_rmsse": 0.10598585349527163,
+          "score_weight_share": 0.1217937364497087
+        },
+        {
+          "department": "HOBBIES_2",
+          "weighted_rmsse": 0.0048208192951741235,
+          "score_weight_share": 0.0055232030538431105
+        },
+        {
+          "department": "HOUSEHOLD_1",
+          "weighted_rmsse": 0.16467467492589985,
+          "score_weight_share": 0.22111424831358137
+        },
+        {
+          "department": "HOUSEHOLD_2",
+          "weighted_rmsse": 0.05760218080430862,
+          "score_weight_share": 0.08621124268392386
+        }
+      ],
+      "data_signal_checks": {
+        "within_store_department_correlation_with_weekly_error": {
+          "known_discount_exposure": 0.10273974352042797,
+          "known_availability": null,
+          "snap_days": -0.13512339939703896
+        },
+        "number_of_store_department_weeks": 280,
+        "mean_discount_exposure": 0.006350852450350844,
+        "positive_discount_cells": 221,
+        "mean_availability": 1.0
+      },
+      "fixed_store_day_25_percent_recent_department_share_probe": {
+        "scores": {
+          "wrmsse": 0.6438925415374649,
+          "by_level": {
+            "Total": 0.40264872423414133,
+            "State": 0.48291003493090257,
+            "Store": 0.5930766883707227,
+            "Category": 0.5046850852746585,
+            "Department": 0.5465437108889096,
+            "State × category": 0.5756266913903652,
+            "State × department": 0.6300877568579064,
+            "Store × category": 0.672380007428239,
+            "Store × department": 0.7145680415332835,
+            "Item": 0.9221037719862752,
+            "State × item": 0.8640483400119524,
+            "Store × item": 0.8180316455422229
+          }
+        },
+        "gain": -0.00020204479305285794
+      }
+    }
+  ],
+  "department_summary": {
+    "FOODS_1": {
+      "mean_weighted_rmsse_contribution": 0.06194218821185268,
+      "mean_weight_share": 0.06644867857325674
+    },
+    "FOODS_2": {
+      "mean_weighted_rmsse_contribution": 0.11232138902217806,
+      "mean_weight_share": 0.13393779302550768
+    },
+    "FOODS_3": {
+      "mean_weighted_rmsse_contribution": 0.25963658195500455,
+      "mean_weight_share": 0.36473356038360927
+    },
+    "HOBBIES_1": {
+      "mean_weighted_rmsse_contribution": 0.09057885847653734,
+      "mean_weight_share": 0.1238740547043206
+    },
+    "HOBBIES_2": {
+      "mean_weighted_rmsse_contribution": 0.005958638168189367,
+      "mean_weight_share": 0.006185133226880325
+    },
+    "HOUSEHOLD_1": {
+      "mean_weighted_rmsse_contribution": 0.16556029067241165,
+      "mean_weight_share": 0.22582478884779417
+    },
+    "HOUSEHOLD_2": {
+      "mean_weighted_rmsse_contribution": 0.05719904942509984,
+      "mean_weight_share": 0.0789959912386311
+    }
+  }
+}

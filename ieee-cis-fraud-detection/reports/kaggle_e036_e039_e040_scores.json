@@ -1,0 +1,75 @@
+{
+  "competition": "ieee-fraud-detection",
+  "score_type": "Kaggle late-submission ROC-AUC",
+  "run_directory": "artifacts/experiments/kaggle-adaptive-20261130T171608124084Z",
+  "build_report_sha256": "8c94ba3546646b41424d734bbb064cf9e3fc36f3bc39d54354c0ba0d952bd7b8",
+  "manifest_sha256": "2ca06cadd86ac34c0a75bbe4b9b813cc2655253b6bac9144ae79c243fa470481",
+  "control_submission_ref": 59163972,
+  "control_score_receipt_sha256": "858701a7974dd16a26a1c8daa1922ee7a3be66cbc8867b8830580a91ef5e3625",
+  "train_rows": 590540,
+  "test_rows": 506691,
+  "submissions": {
+    "e036": {
+      "ref": 59168105,
+      "fileName": "e036.csv",
+      "date": "2026-11-30T17:17:25.193000",
+      "description": "IEEE-CIS E036 E031 controlled comparison 20261130T171608124084Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.938943",
+      "privateScore": "0.912241",
+      "csv_sha256": "e89e499954395c2fb8f477dfa6c1010d91d7cdc4af36a1dfc7e3c824cd777d7f",
+      "model_sha256": "c56ec7a02cbfa84295d4302ecebcf29901e23c25dee056afae84f3af4797e8e5",
+      "model_features": 395
+    },
+    "e039": {
+      "ref": 59168097,
+      "fileName": "e039.csv",
+      "date": "2026-11-30T17:17:06.040000",
+      "description": "IEEE-CIS E039 E031 controlled comparison 20261130T171608124084Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.941146",
+      "privateScore": "0.910940",
+      "csv_sha256": "c86edebdd3c3d873d0350488d68b3d05d44eeb214f17fba50892c7c94cef3bec",
+      "model_sha256": "a35bb886f93da34ef930a75824a588dbba0f87809a90834de46ae83bbfe60579",
+      "model_features": 396
+    },
+    "e040": {
+      "ref": 59168114,
+      "fileName": "e040.csv",
+      "date": "2026-11-30T17:17:50.667000",
+      "description": "IEEE-CIS E040 E031 controlled comparison 20261130T171608124084Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.938807",
+      "privateScore": "0.912659",
+      "csv_sha256": "a7f857ac4a0b467337845340b6953517a4d6841c58657c174c7f4abd807589b4",
+      "model_sha256": "5dedb2ed8d6f5e1a9453dcec50491fd8acc07c41092c15eb63700c1c1805ec2a",
+      "model_features": 395
+    }
+  },
+  "deltas": {
+    "e036_minus_e031": {
+      "publicScore": "0.000376",
+      "privateScore": "0.002877"
+    },
+    "e039_minus_e031": {
+      "publicScore": "0.002579",
+      "privateScore": "0.001576"
+    },
+    "e040_minus_e031": {
+      "publicScore": "0.000240",
+      "privateScore": "0.003295"
+    },
+    "e040_minus_e036": {
+      "publicScore": "-0.000136",
+      "privateScore": "0.000418"
+    },
+    "e040_minus_e039": {
+      "publicScore": "-0.002339",
+      "privateScore": "0.001719"
+    }
+  },
+  "interaction_e040_minus_e036_minus_e039_plus_e031": {
+    "publicScore": "-0.002715",
+    "privateScore": "-0.001158"
+  }
+}

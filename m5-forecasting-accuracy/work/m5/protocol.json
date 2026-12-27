@@ -1,0 +1,37 @@
+{
+  "experiment": "M5 Accuracy fixed-origin global versus per-store LightGBM",
+  "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+  "source": "https://github.com/Nixtla/m5-forecasts/raw/72b8e7fd3b565b3c538adcb1d1a05117d8562d7e/datasets/m5.zip",
+  "development_origins": [1857, 1885, 1913],
+  "final_origin": 1941,
+  "horizon": 28,
+  "training_origins": 6,
+  "training_origin_spacing": 28,
+  "baseline": "Repeat the last 7 observed days four times; context only.",
+  "selection": {
+    "minimum_mean_wrmsse_gain": 0.005,
+    "minimum_winning_windows": 2,
+    "maximum_median_fit_time_ratio": 3.0,
+    "default": "global"
+  },
+  "decision_notes": [
+    "Gain is global WRMSSE minus per-store WRMSSE; average the three windows equally.",
+    "Layer scores diagnose where the gain comes from.",
+    "Fit time includes LightGBM dataset construction and the serial fit of every model in each arm.",
+    "Use shared training rows, features, Poisson objective, and boosting rounds per model. The store arm has ten models and therefore more total tree capacity.",
+    "Run both frozen arms on the original final window together after selection. Keep the development selection fixed."
+  ],
+  "boost_rounds": 100,
+  "lightgbm": {
+    "objective": "poisson",
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "min_data_in_leaf": 256,
+    "max_bin": 63,
+    "num_threads": 8,
+    "deterministic": true,
+    "force_col_wise": true,
+    "seed": 1029,
+    "verbosity": -1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "observation": "已经重放的直接基线在过往测试中主要改善了上层，最近加入递归的商品分配虽改善最细层，总分仍未过线。",
+  "competing_explanations": "主要评分缺口可能来自门店每天的总量、店内部门占比，或者同一个门店部门里的商品占比。",
+  "baseline": "使用第四轮已冻结且已生成提交文件的直接模型，只读四个已看过的历史开发窗。",
+  "change": "用已有开发窗的真实值事后替换一个结构因素，随后用所有替换顺序复核三者的交互。",
+  "decision": "若同一因素在单独替换和对替换顺序取平均两种读法下都领先至少三个窗口，就认定它是这四个窗口的主要评分缺口。",
+  "development_origins": [1549, 1857, 1885, 1913],
+  "factors": ["store_total", "department_share_within_store", "item_share_within_store_department"],
+  "minimum_joint_leading_windows": 3,
+  "scope": "This is a hindsight-only decomposition of the scoring gap. Actual sales do not enter model training, a submitted forecast, a new confirmation window, or an estimate of obtainable improvement."
+}

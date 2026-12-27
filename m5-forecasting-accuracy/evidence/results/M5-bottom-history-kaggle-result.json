@@ -1,0 +1,46 @@
+{
+  "competition": "m5-forecasting-accuracy",
+  "submission_type": "late comparison",
+  "receipt_source": "Kaggle API",
+  "development_promoted": false,
+  "historical_confirmation_scored": false,
+  "previous_baseline": {
+    "ref": "59168030",
+    "fileName": "M5-department-volume-shares-submission.csv",
+    "publicScore": "0.67794",
+    "privateScore": "0.59519",
+    "sha256": "8be135316893d77832cabe057775b018f5817ed29b75dc009bdb20515320cc40"
+  },
+  "submissions": [
+    {
+      "arm": "volume_25",
+      "ref": "59170204",
+      "fileName": "M5-store-closure-guard-submission.csv",
+      "date": "2026-11-30 18:21:28.330000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.67455",
+      "privateScore": "0.59773",
+      "sha256": "e567a67846f03b00b3eedc2286062e05fb56d67f1af2d93abb08870158c04690"
+    },
+    {
+      "arm": "history_728_full",
+      "ref": "59170330",
+      "fileName": "M5-bottom-history-728-full-submission.csv",
+      "date": "2026-11-30 18:24:49.577000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.70492",
+      "privateScore": "0.58589",
+      "sha256": "0e527c6f8626f4fc2a9bf6c435e50d8736ec60eeac82730ec781b9c75d93e8ee"
+    },
+    {
+      "arm": "history_728_totals",
+      "ref": "59170337",
+      "fileName": "M5-bottom-history-728-totals-submission.csv",
+      "date": "2026-11-30 18:25:01.300000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.70660",
+      "privateScore": "0.58746",
+      "sha256": "1c29bed6a524492e8b19061a44175c077cd3c78f46cf9fec98c6a6004865fd56"
+    }
+  ]
+}

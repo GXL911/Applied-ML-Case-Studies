@@ -1,0 +1,19 @@
+# Reviewed evidence is checked by byte hash.
+/home-credit-default-risk/reports/audits/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/home-credit-default-risk/reports/audits/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/home-credit-default-risk/configs/p5_holdout.yaml text eol=crlf
+/home-credit-default-risk/docs/*.md text eol=lf
+/home-credit-default-risk/scripts/*.py text eol=lf
+/home-credit-default-risk/src/hcdr/*.py text eol=lf
+
+# These recorded source fingerprints were produced with CRLF.
+/home-credit-default-risk/src/hcdr/adversarial_validation.py text eol=crlf
+/home-credit-default-risk/src/hcdr/relational_audit.py text eol=crlf
+/home-credit-default-risk/src/hcdr/relational_features.py text eol=crlf
+/home-credit-default-risk/src/hcdr/run_p4_1.py text eol=crlf
+/home-credit-default-risk/src/hcdr/temporal_features.py text eol=crlf
+
+# Preserve the exact IEEE-CIS source and evidence bytes used by historical run manifests.
+/ieee-cis-fraud-detection/*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/ieee-cis-fraud-detection/reports/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/ieee-cis-fraud-detection/reports/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

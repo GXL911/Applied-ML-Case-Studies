@@ -1,0 +1,77 @@
+{
+  "origin": 1731,
+  "dates": [
+    "2015-10-26",
+    "2015-11-22"
+  ],
+  "scores": {
+    "A": {
+      "wrmsse": 0.6862876785455828,
+      "by_level": {
+        "Total": 0.5170808934129648,
+        "State": 0.5804618040311452,
+        "Store": 0.6258316557408531,
+        "Category": 0.5634060501087509,
+        "Department": 0.6347008761590106,
+        "State × category": 0.6318549769189972,
+        "State × department": 0.68550160388053,
+        "Store × category": 0.6968541233833371,
+        "Store × department": 0.7378965508343124,
+        "Item": 0.8703289688051004,
+        "State × item": 0.8544549994212913,
+        "Store × item": 0.8370796398506998
+      }
+    },
+    "B": {
+      "wrmsse": 0.6623277079307915,
+      "by_level": {
+        "Total": 0.48055195715497356,
+        "State": 0.5521565284311583,
+        "Store": 0.6044274950521291,
+        "Category": 0.5293548845201009,
+        "Department": 0.598418499474694,
+        "State × category": 0.6066672258310697,
+        "State × department": 0.6597634457651661,
+        "Store × category": 0.677476069597901,
+        "Store × department": 0.718657181417823,
+        "Item": 0.848794928869662,
+        "State × item": 0.8420411358065851,
+        "Store × item": 0.8296231432482342
+      }
+    }
+  },
+  "gain": {
+    "B": 0.02395997061479127
+  },
+  "excluded_undefined_scale": [
+    {
+      "level": "State × item",
+      "key": [
+        "TX",
+        "FOODS_2_379"
+      ],
+      "first_positive_day": 1731,
+      "prior_28_revenue_weight": 2.0137474208886633e-06
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_2_379",
+        "CA_2"
+      ],
+      "first_positive_day": 1731,
+      "prior_28_revenue_weight": 2.0137474208886633e-06
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_2_379",
+        "TX_3"
+      ],
+      "first_positive_day": 1731,
+      "prior_28_revenue_weight": 2.0137474208886633e-06
+    }
+  ],
+  "promote": true,
+  "lock_sha256": "297b5aaf7424ad1a8bd1e4eae1255c9af0c2bb7c9f48398d8a8a4a8eebcba9d1"
+}

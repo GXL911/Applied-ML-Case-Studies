@@ -1,0 +1,23 @@
+M5 全近期 Poisson 轮数对照
+
+沿用 requirements.txt、固定的 data/m5.zip、round02 与 snapshot-replacement
+工作目录中的预先保存的基线预测与评分。--outputs 指向第一轮回执和 CSV 的
+目录。重新运行请指定新的 --out-dir。
+
+两组各自可并行。每个窗只训练一次到 400 轮并取前 100、200、400 棵树的
+预测。前 100 棵树的预测与冻结的第一轮 Poisson 逐值对齐后才评分。
+
+python run_boosting_rounds.py window --origin 1213 --outputs outputs
+python run_boosting_rounds.py window --origin 1577 --outputs outputs
+python run_boosting_rounds.py window --origin 1913 --outputs outputs
+python run_boosting_rounds.py window --origin 1605 --outputs outputs
+python run_boosting_rounds.py decide --outputs outputs
+
+若晋级，确认窗 d821 只对 100 轮与冻结的候选轮数打分。确认窗的逐行预测
+与摘要在标签评分前冻结。另跑一次独立的 100 轮训练以在该窗验证前缀一致。
+
+python run_boosting_rounds.py confirm --outputs outputs
+
+每个训练快照和预测起点严格按各自的截止日期取销量。各轮共享完整的 12 层
+评分口径。正权重但历史 RMSSE 为零的序列按既定规则在相应层剔除并重新
+归一化剩余权重。原私榜仅引用已取得的 0.63721 回执。

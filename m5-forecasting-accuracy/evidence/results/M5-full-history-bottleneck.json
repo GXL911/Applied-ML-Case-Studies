@@ -1,0 +1,481 @@
+{
+  "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+  "code_sha256": "0267860bdda1aebe8436c6ddfa1b26c014dcb6dd467c66bb10af69a9c6a27f7e",
+  "receipt_sha256": "2fd3308b5226e72cd872ab1e7ce0b300d26f775c785699f417a49845a213b14b",
+  "private_gap": {
+    "dates": [
+      "2016-05-23",
+      "2016-06-19"
+    ],
+    "scores": {
+      "incumbent": {
+        "wrmsse": 0.6026930333962431,
+        "by_level": {
+          "Total": 0.26995495130219593,
+          "State": 0.4065143005631159,
+          "Store": 0.4989443897757207,
+          "Category": 0.3513901511598875,
+          "Department": 0.47757035442155066,
+          "State × category": 0.4934429153758224,
+          "State × department": 0.5979269191949397,
+          "Store × category": 0.5755493385611427,
+          "Store × department": 0.6745978822154846,
+          "Item": 1.0123803962324815,
+          "State × item": 0.963414332899744,
+          "Store × item": 0.9106304690528324
+        }
+      },
+      "winner": {
+        "wrmsse": 0.5204381930360301,
+        "by_level": {
+          "Total": 0.19893514991634073,
+          "State": 0.3097394759891544,
+          "Store": 0.39969376990436895,
+          "Category": 0.27663970097247115,
+          "Department": 0.3650714051651293,
+          "State × category": 0.38964383652622614,
+          "State × department": 0.47413425957281224,
+          "Store × category": 0.47993949698126814,
+          "Store × department": 0.572788660887298,
+          "Item": 0.9655813285367436,
+          "State × item": 0.9289307924682595,
+          "Store × item": 0.8841604395122893
+        }
+      }
+    },
+    "gap_by_level": {
+      "Total": 0.0710198013858552,
+      "State": 0.09677482457396147,
+      "Store": 0.09925061987135175,
+      "Category": 0.07475045018741633,
+      "Department": 0.11249894925642134,
+      "State × category": 0.10379907884959627,
+      "State × department": 0.12379265962212743,
+      "Store × category": 0.09560984157987451,
+      "Store × department": 0.1018092213281866,
+      "Item": 0.04679906769573794,
+      "State × item": 0.034483540431484494,
+      "Store × item": 0.026470029540543116
+    },
+    "gap_bands": {
+      "levels_1_to_3_total_state_store": 0.0222537704859307,
+      "levels_4_to_9_category_department": 0.05102168340196853,
+      "levels_10_to_12_item": 0.008979386472313796
+    },
+    "gap_contribution_by_lead_week": [
+      0.018017812078450518,
+      0.04290963471783646,
+      0.009253617327386684,
+      0.01207377623653938
+    ],
+    "daily_gap": [
+      {
+        "date": "2016-05-23",
+        "lead": 1,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.0062485634844677874,
+        "actual_network_sales": 40385,
+        "incumbent_network_error": 704.0946432696946,
+        "winner_network_error": -1704.1507830050032
+      },
+      {
+        "date": "2016-05-24",
+        "lead": 2,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.006178896915422701,
+        "actual_network_sales": 37756,
+        "incumbent_network_error": 617.1596541847975,
+        "winner_network_error": -2094.868190961999
+      },
+      {
+        "date": "2016-05-25",
+        "lead": 3,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": 0.005074064899776298,
+        "actual_network_sales": 36355,
+        "incumbent_network_error": 1916.8637914284045,
+        "winner_network_error": -649.5163574199978
+      },
+      {
+        "date": "2016-05-26",
+        "lead": 4,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.002521354124108966,
+        "actual_network_sales": 37236,
+        "incumbent_network_error": 1061.1708377485047,
+        "winner_network_error": -1587.3206789870019
+      },
+      {
+        "date": "2016-05-27",
+        "lead": 5,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": 0.010072863728907599,
+        "actual_network_sales": 40024,
+        "incumbent_network_error": 2162.730570098196,
+        "winner_network_error": 94.04387295000197
+      },
+      {
+        "date": "2016-05-28",
+        "lead": 6,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": 0.0034784896529718376,
+        "actual_network_sales": 48996,
+        "incumbent_network_error": 1165.9182118954996,
+        "winner_network_error": -841.2672780659923
+      },
+      {
+        "date": "2016-05-29",
+        "lead": 7,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": 0.01434120832079424,
+        "actual_network_sales": 45704,
+        "incumbent_network_error": 4691.8524010611,
+        "winner_network_error": 3207.127427626001
+      },
+      {
+        "date": "2016-05-30",
+        "lead": 8,
+        "events": [
+          "MemorialDay"
+        ],
+        "snap_states": [],
+        "gap_contribution": 0.010129253492162628,
+        "actual_network_sales": 42343,
+        "incumbent_network_error": -544.9087711128013,
+        "winner_network_error": -313.0795358680043
+      },
+      {
+        "date": "2016-05-31",
+        "lead": 9,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": 0.00658218977225467,
+        "actual_network_sales": 37169,
+        "incumbent_network_error": 1791.708810868804,
+        "winner_network_error": -353.05909406799765
+      },
+      {
+        "date": "2016-06-01",
+        "lead": 10,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "TX"
+        ],
+        "gap_contribution": 0.008413705234233208,
+        "actual_network_sales": 42315,
+        "incumbent_network_error": -1736.6868001662006,
+        "winner_network_error": -1219.8634645109996
+      },
+      {
+        "date": "2016-06-02",
+        "lead": 11,
+        "events": [
+          "NBAFinalsStart"
+        ],
+        "snap_states": [
+          "CA",
+          "WI"
+        ],
+        "gap_contribution": 0.0006276612051014374,
+        "actual_network_sales": 39583,
+        "incumbent_network_error": 1799.4664657237008,
+        "winner_network_error": 1852.0962136559974
+      },
+      {
+        "date": "2016-06-03",
+        "lead": 12,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": 0.0057321546370245925,
+        "actual_network_sales": 47782,
+        "incumbent_network_error": -2160.6959352857957,
+        "winner_network_error": 1519.1699322339991
+      },
+      {
+        "date": "2016-06-04",
+        "lead": 13,
+        "events": [],
+        "snap_states": [
+          "CA"
+        ],
+        "gap_contribution": 0.004779041877944468,
+        "actual_network_sales": 52327,
+        "incumbent_network_error": -512.0921459191959,
+        "winner_network_error": 407.318965405997
+      },
+      {
+        "date": "2016-06-05",
+        "lead": 14,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": 0.006645628499115461,
+        "actual_network_sales": 54037,
+        "incumbent_network_error": -173.42285177459416,
+        "winner_network_error": 741.845905260001
+      },
+      {
+        "date": "2016-06-06",
+        "lead": 15,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": 0.0006160123264089927,
+        "actual_network_sales": 44733,
+        "incumbent_network_error": 601.1396243615018,
+        "winner_network_error": 208.09870045499702
+      },
+      {
+        "date": "2016-06-07",
+        "lead": 16,
+        "events": [
+          "Ramadan starts"
+        ],
+        "snap_states": [
+          "CA",
+          "TX"
+        ],
+        "gap_contribution": 0.0031258833619087507,
+        "actual_network_sales": 40638,
+        "incumbent_network_error": 919.3556945294986,
+        "winner_network_error": -88.18764557499526
+      },
+      {
+        "date": "2016-06-08",
+        "lead": 17,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "WI"
+        ],
+        "gap_contribution": 0.0068613177707216606,
+        "actual_network_sales": 39942,
+        "incumbent_network_error": 2038.8105515177012,
+        "winner_network_error": 426.5757727529999
+      },
+      {
+        "date": "2016-06-09",
+        "lead": 18,
+        "events": [],
+        "snap_states": [
+          "CA",
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": 0.00373994738175714,
+        "actual_network_sales": 42485,
+        "incumbent_network_error": -26.43151181939902,
+        "winner_network_error": -235.41424228499818
+      },
+      {
+        "date": "2016-06-10",
+        "lead": 19,
+        "events": [],
+        "snap_states": [
+          "CA"
+        ],
+        "gap_contribution": -0.0010663750049665823,
+        "actual_network_sales": 44424,
+        "incumbent_network_error": -278.0450137443986,
+        "winner_network_error": -286.67398854199564
+      },
+      {
+        "date": "2016-06-11",
+        "lead": 20,
+        "events": [],
+        "snap_states": [
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": -0.003265121518748193,
+        "actual_network_sales": 53499,
+        "incumbent_network_error": -567.1342947016965,
+        "winner_network_error": 1408.041871880996
+      },
+      {
+        "date": "2016-06-12",
+        "lead": 21,
+        "events": [],
+        "snap_states": [
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": -0.0007580469896950846,
+        "actual_network_sales": 54385,
+        "incumbent_network_error": -848.8768632150022,
+        "winner_network_error": 1703.110195387002
+      },
+      {
+        "date": "2016-06-13",
+        "lead": 22,
+        "events": [],
+        "snap_states": [
+          "TX"
+        ],
+        "gap_contribution": -0.0012519801030665065,
+        "actual_network_sales": 42554,
+        "incumbent_network_error": 788.6493380891043,
+        "winner_network_error": 1058.152917485997
+      },
+      {
+        "date": "2016-06-14",
+        "lead": 23,
+        "events": [],
+        "snap_states": [
+          "WI"
+        ],
+        "gap_contribution": 0.0007269006899273314,
+        "actual_network_sales": 41170,
+        "incumbent_network_error": -244.00351917609805,
+        "winner_network_error": -257.9484891989996
+      },
+      {
+        "date": "2016-06-15",
+        "lead": 24,
+        "events": [],
+        "snap_states": [
+          "TX",
+          "WI"
+        ],
+        "gap_contribution": 0.004084538202506698,
+        "actual_network_sales": 42349,
+        "incumbent_network_error": -1134.2503781371997,
+        "winner_network_error": -176.94466911400377
+      },
+      {
+        "date": "2016-06-16",
+        "lead": 25,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.0007506303455794561,
+        "actual_network_sales": 39701,
+        "incumbent_network_error": -74.11355174930213,
+        "winner_network_error": -514.7375884009962
+      },
+      {
+        "date": "2016-06-17",
+        "lead": 26,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.0033288144116439666,
+        "actual_network_sales": 43837,
+        "incumbent_network_error": -152.21074188149942,
+        "winner_network_error": -623.7498715030015
+      },
+      {
+        "date": "2016-06-18",
+        "lead": 27,
+        "events": [],
+        "snap_states": [],
+        "gap_contribution": -0.0034647910839352564,
+        "actual_network_sales": 50348,
+        "incumbent_network_error": 1171.7401429230958,
+        "winner_network_error": 1365.449556104999
+      },
+      {
+        "date": "2016-06-19",
+        "lead": 28,
+        "events": [
+          "NBAFinalsEnd",
+          "Father's day"
+        ],
+        "snap_states": [],
+        "gap_contribution": 0.016058553288330536,
+        "actual_network_sales": 47065,
+        "incumbent_network_error": 3690.061133128198,
+        "winner_network_error": -815.2407429670056
+      }
+    ],
+    "official_weight_max_error": 4.999603534720353e-13
+  },
+  "scope": "Retrospective private comparison of frozen submissions. True volume/share corrections are on previously scored historical windows only and are not models.",
+  "historical": {
+    "windows": [
+      {
+        "origin": 1213,
+        "dates": [
+          "2014-05-26",
+          "2014-06-22"
+        ],
+        "diagnostic_gain": {
+          "store_day": 0.14180511288052722,
+          "department_share": 0.0789573635527695,
+          "item_share": 0.17655780492347922,
+          "store_week": 0.02485620364955643,
+          "within_week_extra": 0.11694890923097079
+        },
+        "baseline_score": 0.5173420936768173
+      },
+      {
+        "origin": 1577,
+        "dates": [
+          "2015-05-25",
+          "2015-06-21"
+        ],
+        "diagnostic_gain": {
+          "store_day": 0.28677866702656213,
+          "department_share": 0.0596388770786056,
+          "item_share": 0.164974647808811,
+          "store_week": 0.07514766554577479,
+          "within_week_extra": 0.21163100148078734
+        },
+        "baseline_score": 0.7572470082607535
+      },
+      {
+        "origin": 1605,
+        "dates": [
+          "2015-06-22",
+          "2015-07-19"
+        ],
+        "diagnostic_gain": {
+          "store_day": 0.3577776903545068,
+          "department_share": 0.06136901236997283,
+          "item_share": 0.1495949092708112,
+          "store_week": 0.06148460199221695,
+          "within_week_extra": 0.29629308836228985
+        },
+        "baseline_score": 0.7470363620998585
+      },
+      {
+        "origin": 1675,
+        "dates": [
+          "2015-08-31",
+          "2015-09-27"
+        ],
+        "diagnostic_gain": {
+          "store_day": 0.23505484612916355,
+          "department_share": 0.07034026018731909,
+          "item_share": 0.1548539329157777,
+          "store_week": 0.07065562529015967,
+          "within_week_extra": 0.16439922083900388
+        },
+        "baseline_score": 0.6334821105675338
+      }
+    ],
+    "mean_diagnostic_gain": {
+      "store_day": 0.2553540790976899,
+      "department_share": 0.06757637829716676,
+      "item_share": 0.16149532372971978,
+      "store_week": 0.05803602411942696,
+      "within_week_extra": 0.19731805497826296
+    }
+  }
+}

@@ -1,0 +1,987 @@
+{
+  "stamps": {
+    "baseline": {
+      "initial_curve_stamps": {
+        "upstream": {
+          "round_one_environment": {
+            "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+            "code_sha256": {
+              "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+              "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+              "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+            },
+            "versions": {
+              "python": "3.12.3",
+              "lightgbm": "4.6.0",
+              "numpy": "2.4.4",
+              "pandas": "3.1.1",
+              "scipy": "1.17.1"
+            },
+            "features": [
+              "item",
+              "department",
+              "category",
+              "store",
+              "state",
+              "weekday",
+              "month",
+              "event_1",
+              "event_2",
+              "snap",
+              "horizon",
+              "price",
+              "price_over_last_28_days",
+              "last_1",
+              "last_7",
+              "last_14",
+              "last_28",
+              "sales_mean_7",
+              "sales_mean_28",
+              "sales_mean_84",
+              "sales_std_28",
+              "nonzero_fraction_28",
+              "same_weekday_mean_4",
+              "sales_52_weeks_ago"
+            ]
+          },
+          "kaggle_baseline_receipt": {
+            "candidate": "direct",
+            "submission_ref": "59120733",
+            "file_name": "M5-round01-direct-submission.csv",
+            "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+            "status": "SubmissionStatus.COMPLETE",
+            "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+            "kaggle_public_wrmsse": "0.70733",
+            "kaggle_private_wrmsse": "0.63721",
+            "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+            "historical_local_public_wrmsse": 0.7073765508645079,
+            "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+            "public_wrmsse_difference_vs_round01": "0.00000",
+            "private_wrmsse_difference_vs_round01": "0.00000"
+          },
+          "source_selection_sha256": "7bf23dbfc996aa53316ff0018282d34a3698647b72291fce6cc00fcf265e3621",
+          "code_sha256": {
+            "run_store_weekday_change.py": "1af46fbc0adaca55c6f99d2bca98f6263d8afd5e3d3193d8549cceff82b75f52",
+            "store_weekday_change_question.json": "929065e5d81c58034052d6774d64f2682e821f6a06e0870b414233200f8c0b40",
+            "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+            "run_bottleneck_audit.py": "a0d0938fd2694908af1540a44fe6c366230eb4ddbf09becbfeea00bd743f4e85",
+            "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+          }
+        },
+        "code_sha256": "6ce4ad70600d912d2cd89d1b97b2059966215c1372457b9b9be53ad8f3ae9a59",
+        "question_sha256": "8ba20420508297208f1592a87b9957b415ee870d50baa0a3d50d876c4dc79089",
+        "round02_confirmation_sha256": "1ef64878cf54bb167533cdcc3f181f8c6719b21846e7079cace8a721b73fef7c"
+      },
+      "audit_sha256": "f02bcd46ad02bb8a82cc7fddcc19268f65b11b5a8aba3a71b9f74270aebea2a7",
+      "mix_code_sha256": "318aca74471fe3d08ea292235b72c237676c02731fb69c1124cd054ef6d7cddb",
+      "mix_question_sha256": "23b20ea4840d4407c167076f47798685e6c810a043a6891e3ce56b212fbf10bb",
+      "mix_implementation_sha256": "e359d11b4edeb8bd34a6e7e7437fa44731a497db474c23ffd366b523868778e3"
+    },
+    "receipt_sha256": "32ce30e234a537ca5d2d9725d6538ba9d5b5a6d195f217c27b957a1c642fc341",
+    "code_sha256": "6ecc97cb4588cb3e47fefee5b45b630ab913c8c9770d89ac475129871481afa0",
+    "question_sha256": "1f56d3e7c86da396b59ab5c9b365ef275b65f3bd79bc315d2ed9663929af142c",
+    "source_code": {
+      "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+      "run_network_gap_details.py": "22dec7b0410bd8314574e4bcfaa39b4bccf02949ac5e894ca6e9b819d4890814",
+      "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+    }
+  },
+  "question": {
+    "observation": "当前混合基线私榜 0.62908，门店每日总量仍有误差空间。",
+    "competing_explanations": "同名节日的门店效应可能跨年复用，也可能随同日事件、支付周期和需求状态变化。",
+    "baseline": "100 轮门店日总量和 200 轮店内商品份额。",
+    "change": "对未来已知的同名节日，按最近两次历史活动计算门店活动日销量对当地过去四次普通同星期几的中位数之比，再取两次比值的中位数。以当前基线对预测窗普通同星期几的中位数作为尺度，与原活动日预测等权混合。多事件同日按获支持的比值平均。按门店周归一化，店内商品份额沿用基线。",
+    "decision": "d1213 与 d1577 都改善，平均至少 0.005，且 d1605 最多退步 0.010，才去 d1675 确认；确认须至少改善 0.005。",
+    "primary_origins": [
+      1213,
+      1577
+    ],
+    "stress_origin": 1605,
+    "confirmation_origin": 1675,
+    "confirmation_dates": [
+      "2015-08-31",
+      "2015-09-27"
+    ],
+    "confirmation_events": [
+      "EidAlAdha",
+      "LaborDay"
+    ],
+    "minimum_primary_mean_gain": 0.005,
+    "maximum_stress_loss": 0.01,
+    "minimum_confirmation_gain": 0.005,
+    "historical_occurrences": 2,
+    "ordinary_weekdays_before_each_occurrence": 4,
+    "event_adjustment_share": 0.5
+  },
+  "windows": [
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "gain": 0.0009032278546273753,
+      "scores": {
+        "A": {
+          "wrmsse": 0.5856896107048596,
+          "by_level": {
+            "Total": 0.3502869999936221,
+            "State": 0.40537485067380635,
+            "Store": 0.5638813712835841,
+            "Category": 0.41690150357378497,
+            "Department": 0.4548015004682536,
+            "State × category": 0.47003145248660666,
+            "State × department": 0.504015963684212,
+            "Store × category": 0.6127613301406877,
+            "Store × department": 0.6471728375128358,
+            "Item": 0.8925524304994181,
+            "State × item": 0.8689607109563731,
+            "Store × item": 0.8415343771851302
+          }
+        },
+        "B": {
+          "wrmsse": 0.5847863828502322,
+          "by_level": {
+            "Total": 0.3451068467875364,
+            "State": 0.40458339036230206,
+            "Store": 0.5641271704079637,
+            "Category": 0.4158615638688305,
+            "Department": 0.4539661918346597,
+            "State × category": 0.4693160522291818,
+            "State × department": 0.5036769574312502,
+            "Store × category": 0.6128996442718184,
+            "Store × department": 0.6469525961548248,
+            "Item": 0.8913178047117061,
+            "State × item": 0.8683069752106541,
+            "Store × item": 0.8413214009320585
+          }
+        }
+      },
+      "details": {
+        "event_dates": [
+          {
+            "date": "2014-05-26",
+            "events": [
+              "MemorialDay"
+            ],
+            "history": {
+              "MemorialDay": [
+                "2012-05-28",
+                "2013-05-27"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2014-06-05",
+            "events": [
+              "NBAFinalsStart"
+            ],
+            "history": {
+              "NBAFinalsStart": [
+                "2012-06-12",
+                "2013-06-06"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2014-06-15",
+            "events": [
+              "Father's day",
+              "NBAFinalsEnd"
+            ],
+            "history": {
+              "Father's day": [
+                "2012-06-17",
+                "2013-06-16"
+              ],
+              "NBAFinalsEnd": [
+                "2012-06-21",
+                "2013-06-20"
+              ]
+            },
+            "applied_stores": 10
+          }
+        ],
+        "changed_weeks": 3,
+        "max_absolute_store_week_total_change": 7.639755494892597e-11,
+        "fallback_weeks": 0,
+        "daily_contribution_to_gain": [
+          {
+            "date": "2014-05-26",
+            "gain": -0.0013396652550044935,
+            "event": true
+          },
+          {
+            "date": "2014-05-27",
+            "gain": 0.0019104402522855946,
+            "event": false
+          },
+          {
+            "date": "2014-05-28",
+            "gain": 0.002837596539269807,
+            "event": false
+          },
+          {
+            "date": "2014-05-29",
+            "gain": 0.00391735366649297,
+            "event": false
+          },
+          {
+            "date": "2014-05-30",
+            "gain": 6.188406472665622e-05,
+            "event": false
+          },
+          {
+            "date": "2014-05-31",
+            "gain": -0.0010771545378332088,
+            "event": false
+          },
+          {
+            "date": "2014-06-01",
+            "gain": -0.0031709715142166153,
+            "event": false
+          },
+          {
+            "date": "2014-06-02",
+            "gain": -0.0006787714556285851,
+            "event": false
+          },
+          {
+            "date": "2014-06-03",
+            "gain": -0.001442586626855008,
+            "event": false
+          },
+          {
+            "date": "2014-06-04",
+            "gain": -0.0002110691066777269,
+            "event": false
+          },
+          {
+            "date": "2014-06-05",
+            "gain": 0.0012435171001621559,
+            "event": true
+          },
+          {
+            "date": "2014-06-06",
+            "gain": -0.00043183051084202083,
+            "event": false
+          },
+          {
+            "date": "2014-06-07",
+            "gain": -0.0003212787435376771,
+            "event": false
+          },
+          {
+            "date": "2014-06-08",
+            "gain": -0.0004346467451005302,
+            "event": false
+          },
+          {
+            "date": "2014-06-09",
+            "gain": 2.5618392783647442e-05,
+            "event": false
+          },
+          {
+            "date": "2014-06-10",
+            "gain": 0.0002107881670711121,
+            "event": false
+          },
+          {
+            "date": "2014-06-11",
+            "gain": 0.00025379793788360416,
+            "event": false
+          },
+          {
+            "date": "2014-06-12",
+            "gain": 0.0006915373925500505,
+            "event": false
+          },
+          {
+            "date": "2014-06-13",
+            "gain": 0.0007238226397977242,
+            "event": false
+          },
+          {
+            "date": "2014-06-14",
+            "gain": 0.00026484973020177854,
+            "event": false
+          },
+          {
+            "date": "2014-06-15",
+            "gain": -0.0012412731998735112,
+            "event": true
+          },
+          {
+            "date": "2014-06-16",
+            "gain": -6.0662851904678267e-05,
+            "event": false
+          },
+          {
+            "date": "2014-06-17",
+            "gain": -4.1099089879020195e-05,
+            "event": false
+          },
+          {
+            "date": "2014-06-18",
+            "gain": -0.00012680252557562867,
+            "event": false
+          },
+          {
+            "date": "2014-06-19",
+            "gain": -9.23606002209594e-05,
+            "event": false
+          },
+          {
+            "date": "2014-06-20",
+            "gain": -0.00025260033267175686,
+            "event": false
+          },
+          {
+            "date": "2014-06-21",
+            "gain": -8.160196669155725e-05,
+            "event": false
+          },
+          {
+            "date": "2014-06-22",
+            "gain": -0.00023360296608468736,
+            "event": false
+          }
+        ]
+      },
+      "excluded_undefined_scale": [
+        {
+          "level": "Item",
+          "key": [
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "State × item",
+          "key": [
+            "WI",
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.029680646193671e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.059361292387342e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_200",
+            "WI_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_168",
+            "CA_1"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.7878428379937493e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_214",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 8.755787807769313e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_218",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 7.00463024621545e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_633",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.0086667554550248e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 6.794491338828986e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "WI_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.397245669414493e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_040",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.082037308334798e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_164",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 2.0103288806638343e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_266",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.502315123107725e-07
+        }
+      ],
+      "prediction_sha256": "9be234122eec93857685746508586685503b2e9842faf4f440534350c62b3aa8"
+    },
+    {
+      "origin": 1577,
+      "dates": [
+        "2015-05-25",
+        "2015-06-21"
+      ],
+      "gain": 0.0020892789845431414,
+      "scores": {
+        "A": {
+          "wrmsse": 0.7906303857622441,
+          "by_level": {
+            "Total": 0.6281277904255667,
+            "State": 0.7270397095710657,
+            "Store": 0.7984824034531199,
+            "Category": 0.671845633290956,
+            "Department": 0.6989828924242013,
+            "State × category": 0.7627798879711437,
+            "State × department": 0.7782467484615039,
+            "Store × category": 0.8277628372219211,
+            "Store × department": 0.8419428120745583,
+            "Item": 0.9682192541062429,
+            "State × item": 0.9171486261783617,
+            "Store × item": 0.8669860339682861
+          }
+        },
+        "B": {
+          "wrmsse": 0.788541106777701,
+          "by_level": {
+            "Total": 0.6292631010654282,
+            "State": 0.7233313489176955,
+            "Store": 0.7914528705243814,
+            "Category": 0.6728765593550317,
+            "Department": 0.7002774573018443,
+            "State × category": 0.7585081419324955,
+            "State × department": 0.7755389144217666,
+            "Store × category": 0.8227272898956504,
+            "Store × department": 0.8387493746165784,
+            "Item": 0.9671162018434112,
+            "State × item": 0.9162018434851336,
+            "Store × item": 0.8664501779729944
+          }
+        }
+      },
+      "details": {
+        "event_dates": [
+          {
+            "date": "2015-05-25",
+            "events": [
+              "MemorialDay"
+            ],
+            "history": {
+              "MemorialDay": [
+                "2013-05-27",
+                "2014-05-26"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2015-06-04",
+            "events": [
+              "NBAFinalsStart"
+            ],
+            "history": {
+              "NBAFinalsStart": [
+                "2013-06-06",
+                "2014-06-05"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2015-06-16",
+            "events": [
+              "NBAFinalsEnd"
+            ],
+            "history": {
+              "NBAFinalsEnd": [
+                "2013-06-20",
+                "2014-06-15"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2015-06-18",
+            "events": [
+              "Ramadan starts"
+            ],
+            "history": {
+              "Ramadan starts": [
+                "2013-07-09",
+                "2014-06-29"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2015-06-21",
+            "events": [
+              "Father's day"
+            ],
+            "history": {
+              "Father's day": [
+                "2013-06-16",
+                "2014-06-15"
+              ]
+            },
+            "applied_stores": 10
+          }
+        ],
+        "changed_weeks": 3,
+        "max_absolute_store_week_total_change": 5.093170329928398e-11,
+        "fallback_weeks": 0,
+        "daily_contribution_to_gain": [
+          {
+            "date": "2015-05-25",
+            "gain": 0.013931602442051338,
+            "event": true
+          },
+          {
+            "date": "2015-05-26",
+            "gain": -7.341401386650598e-05,
+            "event": false
+          },
+          {
+            "date": "2015-05-27",
+            "gain": 0.0007402182418020549,
+            "event": false
+          },
+          {
+            "date": "2015-05-28",
+            "gain": 0.0007604743990941212,
+            "event": false
+          },
+          {
+            "date": "2015-05-29",
+            "gain": 0.0009886481356281094,
+            "event": false
+          },
+          {
+            "date": "2015-05-30",
+            "gain": -1.9305186643944067e-05,
+            "event": false
+          },
+          {
+            "date": "2015-05-31",
+            "gain": -0.002542260100259222,
+            "event": false
+          },
+          {
+            "date": "2015-06-01",
+            "gain": -0.001326590669072078,
+            "event": false
+          },
+          {
+            "date": "2015-06-02",
+            "gain": -0.000928865298305024,
+            "event": false
+          },
+          {
+            "date": "2015-06-03",
+            "gain": -0.0016062681818033823,
+            "event": false
+          },
+          {
+            "date": "2015-06-04",
+            "gain": 0.00031823326445490525,
+            "event": true
+          },
+          {
+            "date": "2015-06-05",
+            "gain": -0.0006007005281785244,
+            "event": false
+          },
+          {
+            "date": "2015-06-06",
+            "gain": -0.0006765838523223183,
+            "event": false
+          },
+          {
+            "date": "2015-06-07",
+            "gain": -0.001747664589567037,
+            "event": false
+          },
+          {
+            "date": "2015-06-08",
+            "gain": -7.101498213699098e-05,
+            "event": false
+          },
+          {
+            "date": "2015-06-09",
+            "gain": -5.594992702810664e-05,
+            "event": false
+          },
+          {
+            "date": "2015-06-10",
+            "gain": -8.734693848576683e-05,
+            "event": false
+          },
+          {
+            "date": "2015-06-11",
+            "gain": -1.4769913434582727e-05,
+            "event": false
+          },
+          {
+            "date": "2015-06-12",
+            "gain": -7.161585769140111e-05,
+            "event": false
+          },
+          {
+            "date": "2015-06-13",
+            "gain": -0.00015160284703451266,
+            "event": false
+          },
+          {
+            "date": "2015-06-14",
+            "gain": -0.0005327780177183938,
+            "event": false
+          },
+          {
+            "date": "2015-06-15",
+            "gain": -0.004481696918109845,
+            "event": false
+          },
+          {
+            "date": "2015-06-16",
+            "gain": -0.0017383567862142048,
+            "event": true
+          },
+          {
+            "date": "2015-06-17",
+            "gain": 0.0005569184527048632,
+            "event": false
+          },
+          {
+            "date": "2015-06-18",
+            "gain": 0.0031095470498095096,
+            "event": true
+          },
+          {
+            "date": "2015-06-19",
+            "gain": -0.0012769603250295282,
+            "event": false
+          },
+          {
+            "date": "2015-06-20",
+            "gain": -0.0003613831260155416,
+            "event": false
+          },
+          {
+            "date": "2015-06-21",
+            "gain": 4.8765057914977594e-05,
+            "event": true
+          }
+        ]
+      },
+      "excluded_undefined_scale": [
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_204",
+            "CA_2"
+          ],
+          "first_positive_day": 1577,
+          "prior_28_revenue_weight": 2.494293710741922e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_512",
+            "WI_3"
+          ],
+          "first_positive_day": 1576,
+          "prior_28_revenue_weight": 1.1660823097718484e-06
+        }
+      ],
+      "prediction_sha256": "f269baaeb0137d6afaea02146aec37f76c7670612e9e399b0e25585f4d097fa2"
+    },
+    {
+      "origin": 1605,
+      "dates": [
+        "2015-06-22",
+        "2015-07-19"
+      ],
+      "gain": -0.020945092525636255,
+      "scores": {
+        "A": {
+          "wrmsse": 0.7628026322406175,
+          "by_level": {
+            "Total": 0.6715689769558579,
+            "State": 0.6838255263582614,
+            "Store": 0.7300683133814091,
+            "Category": 0.6978034078742369,
+            "Department": 0.7406147018640078,
+            "State × category": 0.7098593818715304,
+            "State × department": 0.7492570161846638,
+            "Store × category": 0.7682614975804497,
+            "Store × department": 0.807794690334822,
+            "Item": 0.8903278567738455,
+            "State × item": 0.8639939730699508,
+            "Store × item": 0.840256244638376
+          }
+        },
+        "B": {
+          "wrmsse": 0.7837477247662538,
+          "by_level": {
+            "Total": 0.7056314318499127,
+            "State": 0.7119138226672965,
+            "Store": 0.7565934748696066,
+            "Category": 0.7314515349462178,
+            "Department": 0.7714942529155908,
+            "State × category": 0.7363401617291453,
+            "State × department": 0.7732601485962717,
+            "Store × category": 0.7904629671872568,
+            "Store × department": 0.8264714476303127,
+            "Item": 0.8943177500590646,
+            "State × item": 0.865845294273316,
+            "Store × item": 0.8411904104710536
+          }
+        }
+      },
+      "details": {
+        "event_dates": [
+          {
+            "date": "2015-07-04",
+            "events": [
+              "IndependenceDay"
+            ],
+            "history": {
+              "IndependenceDay": [
+                "2013-07-04",
+                "2014-07-04"
+              ]
+            },
+            "applied_stores": 10
+          },
+          {
+            "date": "2015-07-18",
+            "events": [
+              "Eid al-Fitr"
+            ],
+            "history": {
+              "Eid al-Fitr": [
+                "2013-08-08",
+                "2014-07-29"
+              ]
+            },
+            "applied_stores": 10
+          }
+        ],
+        "changed_weeks": 2,
+        "max_absolute_store_week_total_change": 3.637978807091713e-11,
+        "fallback_weeks": 0,
+        "daily_contribution_to_gain": [
+          {
+            "date": "2015-06-22",
+            "gain": 0.0002446925643272719,
+            "event": false
+          },
+          {
+            "date": "2015-06-23",
+            "gain": 0.00020832579299480056,
+            "event": false
+          },
+          {
+            "date": "2015-06-24",
+            "gain": 0.00023599387036229817,
+            "event": false
+          },
+          {
+            "date": "2015-06-25",
+            "gain": 0.00021248714834209634,
+            "event": false
+          },
+          {
+            "date": "2015-06-26",
+            "gain": 0.00025036270056828097,
+            "event": false
+          },
+          {
+            "date": "2015-06-27",
+            "gain": 0.00045747405313656744,
+            "event": false
+          },
+          {
+            "date": "2015-06-28",
+            "gain": 0.000416074284415327,
+            "event": false
+          },
+          {
+            "date": "2015-06-29",
+            "gain": 0.002815705954774761,
+            "event": false
+          },
+          {
+            "date": "2015-06-30",
+            "gain": 0.0025290662777475333,
+            "event": false
+          },
+          {
+            "date": "2015-07-01",
+            "gain": -0.00044729034380994875,
+            "event": false
+          },
+          {
+            "date": "2015-07-02",
+            "gain": -0.0016975864271090366,
+            "event": false
+          },
+          {
+            "date": "2015-07-03",
+            "gain": -0.001793978461022916,
+            "event": false
+          },
+          {
+            "date": "2015-07-04",
+            "gain": -0.03397296759688835,
+            "event": true
+          },
+          {
+            "date": "2015-07-05",
+            "gain": 0.004082858435108031,
+            "event": false
+          },
+          {
+            "date": "2015-07-06",
+            "gain": 0.00019817178645379838,
+            "event": false
+          },
+          {
+            "date": "2015-07-07",
+            "gain": 0.0002065601312110886,
+            "event": false
+          },
+          {
+            "date": "2015-07-08",
+            "gain": 0.00015274893735168701,
+            "event": false
+          },
+          {
+            "date": "2015-07-09",
+            "gain": 0.0002127534525881141,
+            "event": false
+          },
+          {
+            "date": "2015-07-10",
+            "gain": 0.00018371769964939562,
+            "event": false
+          },
+          {
+            "date": "2015-07-11",
+            "gain": 0.00029328797867345796,
+            "event": false
+          },
+          {
+            "date": "2015-07-12",
+            "gain": 0.0006308514357041689,
+            "event": false
+          },
+          {
+            "date": "2015-07-13",
+            "gain": 0.00033987476384274296,
+            "event": false
+          },
+          {
+            "date": "2015-07-14",
+            "gain": 0.0003624521101108034,
+            "event": false
+          },
+          {
+            "date": "2015-07-15",
+            "gain": 0.0004348938880512094,
+            "event": false
+          },
+          {
+            "date": "2015-07-16",
+            "gain": 0.000875228618273962,
+            "event": false
+          },
+          {
+            "date": "2015-07-17",
+            "gain": 0.001417758604546824,
+            "event": false
+          },
+          {
+            "date": "2015-07-18",
+            "gain": -0.0009730717169500053,
+            "event": true
+          },
+          {
+            "date": "2015-07-19",
+            "gain": 0.0011784615319099141,
+            "event": false
+          }
+        ]
+      },
+      "excluded_undefined_scale": [],
+      "prediction_sha256": "d4ebcf116cde69684ac855693197022879cac20b508ee7399f48fc08efee5b58"
+    }
+  ],
+  "primary_mean_gain": 0.0014962534195852584,
+  "stress_gain": -0.020945092525636255,
+  "advance": false,
+  "forecast_invariance_when_actuals_after_origin_removed": true
+}

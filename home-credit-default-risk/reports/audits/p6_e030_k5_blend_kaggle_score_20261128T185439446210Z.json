@@ -1,0 +1,54 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "local_candidate": "20261128T185439446210Z",
+  "prepared_sha256": "6e655285ff75102efe6f0aa4bde063f14b03e37374a06e052c5c34ca52e785a3",
+  "retrieved_at_utc": "2026-11-28T19:00:50.603976+00:00",
+  "submission": {
+    "submission_id": 59066127,
+    "description": "HCDR P6 E030 K5 order equal blend 20261128T185439446210Z",
+    "filename": "E030_K5_ORDER_equal_blend.csv",
+    "submitted_at_utc": "2026-11-28T19:00:28.043000",
+    "public_auc": "0.79771",
+    "private_auc": "0.79095",
+    "rows": 48744,
+    "csv_sha256": "9b146298a079a4b460b4e7149aec908e94fa53dfe36ed4764445ec390c1be93b",
+    "csv_bytes": 1327882
+  },
+  "blend": {
+    "E030_approval_availability": 0.5,
+    "K_INST_5_ORDER": 0.5
+  },
+  "source_score_receipt_sha256": {
+    "p6_kaggle_scores_20261128T093200839202Z.json": "58b20524fc81c244793b0dc2489b709af44803fbd8296f90f0a136d0e28f245e",
+    "p6_e021_kaggle_score_20261128T120854912502Z.json": "1406a95497b6daa32555c4a27c979836d089e88eb22ecfa775a283b792f19920",
+    "p6_e030_kaggle_score_20261128T184828635851Z.json": "c4f5fbe246a522bfaff16d83884714fc24922bac2e4d2b985700f685e8a52a75"
+  },
+  "delta_vs_prior": {
+    "E015_recent": {
+      "public_auc": "0.00485",
+      "private_auc": "0.00474"
+    },
+    "W_INST_30": {
+      "public_auc": "0.00507",
+      "private_auc": "0.00285"
+    },
+    "K_INST_5": {
+      "public_auc": "0.00449",
+      "private_auc": "0.00316"
+    },
+    "K_INST_5_ORDER": {
+      "public_auc": "0.00546",
+      "private_auc": "0.00211"
+    },
+    "E021_active": {
+      "public_auc": "0.00090",
+      "private_auc": "0.00190"
+    },
+    "E030_approval_availability": {
+      "public_auc": "-0.00135",
+      "private_auc": "0.00154"
+    }
+  }
+}

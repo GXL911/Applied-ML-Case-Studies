@@ -1,0 +1,418 @@
+{
+  "sources": {
+    "round01_environment": {
+      "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "code_sha256": {
+        "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+        "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+        "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+      },
+      "versions": {
+        "python": "3.12.3",
+        "lightgbm": "4.6.0",
+        "numpy": "2.4.4",
+        "pandas": "3.1.1",
+        "scipy": "1.17.1"
+      },
+      "features": [
+        "item",
+        "department",
+        "category",
+        "store",
+        "state",
+        "weekday",
+        "month",
+        "event_1",
+        "event_2",
+        "snap",
+        "horizon",
+        "price",
+        "price_over_last_28_days",
+        "last_1",
+        "last_7",
+        "last_14",
+        "last_28",
+        "sales_mean_7",
+        "sales_mean_28",
+        "sales_mean_84",
+        "sales_std_28",
+        "nonzero_fraction_28",
+        "same_weekday_mean_4",
+        "sales_52_weeks_ago"
+      ]
+    },
+    "question_sha256": "22f34bd17e393e42958047e3c93ff44e0300b7fbec760cf6d79d61c41b513dee",
+    "code_sha256": "87bd8a268946473cfd5dfc801175fb0b55d1e2537c6febf5fe0819e40da79f32",
+    "submission_sha256": "c6ce4ee90b73aee35c3421dca1650dc67f79616adb9793d0abe200c031b86a51",
+    "round04_development_sha256": "fddd4347ff9f8d66de7ce6ce7f0ed93f72ca1880cc0020c211b789c7cd6319e2",
+    "scoring_code_sha256": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c",
+    "prediction_sources": {
+      "r4_development_predictions": "80ca323ce0f3c22d3a2a10ed11631ae6b6a4a2b8cc6ba11ed6a0d0c195480012",
+      "r3_development_predictions": "fb80ae0e0745cf4c84f9a1d74f73f3a8818813d3963d3be81d2782d8e1407c5c",
+      "r3_confirmation_predictions": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4"
+    }
+  },
+  "windows": [
+    {
+      "origin": 1549,
+      "dates": [
+        "2015-04-27",
+        "2015-05-24"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.6001273656518622,
+          "by_level": {
+            "Total": 0.41472552499949883,
+            "State": 0.4165936895149376,
+            "Store": 0.5038688520631274,
+            "Category": 0.4932625970657246,
+            "Department": 0.5669878841933478,
+            "State × category": 0.5116432274294325,
+            "State × department": 0.5812926469223011,
+            "Store × category": 0.5917731830459391,
+            "Store × department": 0.651146765135499,
+            "Item": 0.8393245552141152,
+            "State × item": 0.8237965412046806,
+            "Store × item": 0.8071129210337423
+          },
+          "unit_bias": 0.005623100150825122,
+          "weeks": [
+            {
+              "wrmsse": 0.6450144127993819,
+              "unit_bias": 0.010350344717273474
+            },
+            {
+              "wrmsse": 0.6167309521209735,
+              "unit_bias": 0.01537188395135436
+            },
+            {
+              "wrmsse": 0.5303255401168695,
+              "unit_bias": -0.02919578506905518
+            },
+            {
+              "wrmsse": 0.5287187130039926,
+              "unit_bias": 0.02810761788965843
+            }
+          ]
+        },
+        "fixed_total": {
+          "wrmsse": 0.6030037650622765,
+          "by_level": {
+            "Total": 0.4147255249994991,
+            "State": 0.41659368951493714,
+            "Store": 0.5038688520631277,
+            "Category": 0.4912822667266748,
+            "Department": 0.5762376180203643,
+            "State × category": 0.5131223449883748,
+            "State × department": 0.5933961987189981,
+            "Store × category": 0.5946767704662389,
+            "Store × department": 0.6626978690147252,
+            "Item": 0.8454689585776942,
+            "State × item": 0.8227834689009058,
+            "Store × item": 0.8011916187557779
+          },
+          "unit_bias": 0.005623100150825344,
+          "weeks": [
+            {
+              "wrmsse": 0.6462143332630295,
+              "unit_bias": 0.010350344717273474
+            },
+            {
+              "wrmsse": 0.6089785455461058,
+              "unit_bias": 0.015371883951354803
+            },
+            {
+              "wrmsse": 0.5302015602605247,
+              "unit_bias": -0.029195785069054958
+            },
+            {
+              "wrmsse": 0.5442298366785694,
+              "unit_bias": 0.028107617889658654
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "gain": -0.0028763994104142876,
+      "structural_checks": {
+        "max_absolute_store_day_total_change": 3.3651303965598345e-11,
+        "store_days_with_zero_recursive_total": 0
+      },
+      "recursive_source": "Reconstructed from the round-three frozen equal blend and its direct component."
+    },
+    {
+      "origin": 1857,
+      "dates": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.7290080710783564,
+          "by_level": {
+            "Total": 0.5070589890863989,
+            "State": 0.5693775371133776,
+            "Store": 0.6812236172357153,
+            "Category": 0.6160490333124788,
+            "Department": 0.706584033636571,
+            "State × category": 0.675117587418372,
+            "State × department": 0.7473596788353218,
+            "Store × category": 0.7738469753898072,
+            "Store × department": 0.831554255997139,
+            "Item": 0.8973984211912593,
+            "State × item": 0.8817724267328024,
+            "Store × item": 0.8607542969910323
+          },
+          "unit_bias": -0.02710449701076756,
+          "weeks": [
+            {
+              "wrmsse": 0.7276084242975315,
+              "unit_bias": -0.03286977003740821
+            },
+            {
+              "wrmsse": 0.6137708343792881,
+              "unit_bias": -0.01868591454020241
+            },
+            {
+              "wrmsse": 0.6112401318316086,
+              "unit_bias": -0.020426178957476004
+            },
+            {
+              "wrmsse": 0.8317844706195853,
+              "unit_bias": -0.03645864337536109
+            }
+          ]
+        },
+        "fixed_total": {
+          "wrmsse": 0.7187194240500167,
+          "by_level": {
+            "Total": 0.5070589890863989,
+            "State": 0.5693775371133779,
+            "Store": 0.6812236172357161,
+            "Category": 0.5965746821383907,
+            "Department": 0.6895688355252805,
+            "State × category": 0.6584690127978087,
+            "State × department": 0.732876621510514,
+            "Store × category": 0.7599660333131985,
+            "Store × department": 0.8204744172426954,
+            "Item": 0.886189224902144,
+            "State × item": 0.8714560458876034,
+            "Store × item": 0.8513980718470715
+          },
+          "unit_bias": -0.02710449701076756,
+          "weeks": [
+            {
+              "wrmsse": 0.7250648961188476,
+              "unit_bias": -0.03286977003740821
+            },
+            {
+              "wrmsse": 0.5999908484229548,
+              "unit_bias": -0.01868591454020241
+            },
+            {
+              "wrmsse": 0.597185260852393,
+              "unit_bias": -0.020426178957476004
+            },
+            {
+              "wrmsse": 0.8207346934847392,
+              "unit_bias": -0.03645864337536142
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "gain": 0.010288647028339759,
+      "structural_checks": {
+        "max_absolute_store_day_total_change": 2.3646862246096134e-11,
+        "store_days_with_zero_recursive_total": 0
+      },
+      "recursive_source": "Saved round-three recursive prediction."
+    },
+    {
+      "origin": 1885,
+      "dates": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.6545314140745537,
+          "by_level": {
+            "Total": 0.4190045633747632,
+            "State": 0.5184432832376422,
+            "Store": 0.5831166418059128,
+            "Category": 0.4917634271377413,
+            "Department": 0.6187254377519674,
+            "State × category": 0.5869673629012373,
+            "State × department": 0.684056214912753,
+            "Store × category": 0.6592323396594819,
+            "Store × department": 0.7302047333419667,
+            "Item": 0.8611943687410845,
+            "State × item": 0.8567523136838923,
+            "Store × item": 0.8449162823462025
+          },
+          "unit_bias": -0.0001300824442674875,
+          "weeks": [
+            {
+              "wrmsse": 0.7619278504803993,
+              "unit_bias": 0.019842442515125347
+            },
+            {
+              "wrmsse": 0.6335556795327049,
+              "unit_bias": -0.019705972511422476
+            },
+            {
+              "wrmsse": 0.5952760193254876,
+              "unit_bias": -0.004758472810579284
+            },
+            {
+              "wrmsse": 0.5048156003508244,
+              "unit_bias": 0.005584241980264304
+            }
+          ]
+        },
+        "fixed_total": {
+          "wrmsse": 0.6487667421409399,
+          "by_level": {
+            "Total": 0.41900456337476194,
+            "State": 0.5184432832376427,
+            "Store": 0.5831166418059133,
+            "Category": 0.48406784016690985,
+            "Department": 0.6165893080042286,
+            "State × category": 0.5784214648174694,
+            "State × department": 0.6798918807541079,
+            "Store × category": 0.6501516251346898,
+            "Store × department": 0.7248086299540598,
+            "Item": 0.8484115409226411,
+            "State × item": 0.8463287934045747,
+            "Store × item": 0.8359653341142792
+          },
+          "unit_bias": -0.00013008244426726545,
+          "weeks": [
+            {
+              "wrmsse": 0.7561993461742027,
+              "unit_bias": 0.019842442515125347
+            },
+            {
+              "wrmsse": 0.6311796436605097,
+              "unit_bias": -0.019705972511422032
+            },
+            {
+              "wrmsse": 0.5847875878597342,
+              "unit_bias": -0.004758472810579062
+            },
+            {
+              "wrmsse": 0.5004098586217772,
+              "unit_bias": 0.005584241980264526
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": null,
+      "gain": 0.005764671933613852,
+      "structural_checks": {
+        "max_absolute_store_day_total_change": 3.001332515850663e-11,
+        "store_days_with_zero_recursive_total": 0
+      },
+      "recursive_source": "Saved round-three recursive prediction."
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.676358084662822,
+          "by_level": {
+            "Total": 0.49086238856436365,
+            "State": 0.5311356854083568,
+            "Store": 0.6145748401354382,
+            "Category": 0.5607048857934371,
+            "Department": 0.6531784018207181,
+            "State × category": 0.6113543233015881,
+            "State × department": 0.6894625725505567,
+            "Store × category": 0.6828890845075606,
+            "Store × department": 0.75325295075938,
+            "Item": 0.8440098694338893,
+            "State × item": 0.8425111243266467,
+            "Store × item": 0.8423608893519279
+          },
+          "unit_bias": -0.026670880213184422,
+          "weeks": [
+            {
+              "wrmsse": 0.5317779773610659,
+              "unit_bias": 0.018859173507600246
+            },
+            {
+              "wrmsse": 0.6505899084674315,
+              "unit_bias": -0.004151260024518377
+            },
+            {
+              "wrmsse": 0.7720111980447465,
+              "unit_bias": -0.07089608172007977
+            },
+            {
+              "wrmsse": 0.6228776229313576,
+              "unit_bias": -0.04563021518794075
+            }
+          ]
+        },
+        "fixed_total": {
+          "wrmsse": 0.6721734742771499,
+          "by_level": {
+            "Total": 0.49086238856436576,
+            "State": 0.5311356854083571,
+            "Store": 0.6145748401354381,
+            "Category": 0.5544202600965631,
+            "Department": 0.6456248630203878,
+            "State × category": 0.6045236586655927,
+            "State × department": 0.682681053363187,
+            "Store × category": 0.676992949344399,
+            "Store × department": 0.7477074117071945,
+            "Item": 0.8426751855047159,
+            "State × item": 0.8390530770027703,
+            "Store × item": 0.8358303185128273
+          },
+          "unit_bias": -0.026670880213184422,
+          "weeks": [
+            {
+              "wrmsse": 0.525014383713498,
+              "unit_bias": 0.01885917350760047
+            },
+            {
+              "wrmsse": 0.6493511423723591,
+              "unit_bias": -0.004151260024518155
+            },
+            {
+              "wrmsse": 0.765680686288937,
+              "unit_bias": -0.07089608172007977
+            },
+            {
+              "wrmsse": 0.6184670173348368,
+              "unit_bias": -0.045630215187940415
+            }
+          ]
+        }
+      },
+      "excluded_undefined_scale": [],
+      "max_official_weight_error": 4.998996686435622e-13,
+      "gain": 0.004184610385672083,
+      "structural_checks": {
+        "max_absolute_store_day_total_change": 3.183231456205249e-11,
+        "store_days_with_zero_recursive_total": 0
+      },
+      "recursive_source": "Saved round-three recursive prediction."
+    }
+  ],
+  "development_predictions_sha256": "b86edb8f801222a2b05d6a7cbd6293c697c4bcdecbec5576f7b99260555a8178",
+  "mean_gain": 0.0043403824843028516,
+  "winning_windows": 3,
+  "stress_gain": -0.0028763994104142876,
+  "eligible": false
+}

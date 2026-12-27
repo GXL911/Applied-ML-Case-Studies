@@ -1,0 +1,63 @@
+{
+  "status": "LOCKED_HOLDOUT_EVALUATED",
+  "prepared_sha256": "ae089a36ec7293495497a1c575e183fc850a1dbcd8e9558024eac8d76f134ba7",
+  "protocol_sha256": "09b85480f9bb2897feaa311f853f4465b58ee9b7350393177d53409cbf85b8de",
+  "run_id": "20261128T063559827247Z",
+  "holdout_rows": 61503,
+  "holdout_positive": 4965,
+  "baseline": {
+    "experiment": "E015_recent",
+    "metrics": {
+      "roc_auc": 0.7878523893438226,
+      "average_precision": 0.2836655882813218,
+      "log_loss": 0.23676855694729393,
+      "brier": 0.06584031491654524
+    }
+  },
+  "challenger": {
+    "experiment": "E015_E018_equal_weight",
+    "metrics": {
+      "roc_auc": 0.7887570808101438,
+      "average_precision": 0.285975273243597,
+      "log_loss": 0.23633057485613995,
+      "brier": 0.06567379597039968
+    }
+  },
+  "delta_vs_baseline": {
+    "roc_auc": 0.0009046914663212169,
+    "average_precision": 0.0023096849622751825,
+    "log_loss": -0.0004379820911539767,
+    "brier": -0.00016651894614555518
+  },
+  "auc_bootstrap_95": {
+    "baseline": [
+      0.7813953343039395,
+      0.7941952384723416
+    ],
+    "blend": [
+      0.7821695852893918,
+      0.7951466006856798
+    ],
+    "delta": [
+      -0.00011729921541786537,
+      0.001968240789990566
+    ]
+  },
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 2026,
+  "delong": {
+    "delta_auc": 0.0009046914663212169,
+    "standard_error": 0.000523350166337286,
+    "ci_95": [
+      -0.0001210560110029102,
+      0.001930438943645344
+    ],
+    "z_score": 1.7286542061365584,
+    "p_value_two_sided": 0.08387100187151655,
+    "method": "paired DeLong; asymptotic; conditional on fixed holdout scores"
+  },
+  "selected": "E015_recent",
+  "decision_rule": "paired_auc_bootstrap_95_lower_gt_zero",
+  "predictions_sha256": "768e02229a9ff33ff3acac9c6af7aa8b04e8406f2e38a80dfbde0392fc0037b4",
+  "scope": "locked holdout from labelled distribution; fixed paired comparison"
+}

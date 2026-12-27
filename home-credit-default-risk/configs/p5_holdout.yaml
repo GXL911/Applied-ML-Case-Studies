@@ -1,0 +1,9 @@
+version: HCDR-P5-v1
+p4_final_report: reports/audits/p4_final_adjudication_20261127T103407977427Z.json
+p4_final_sha256: eb3287a3dbc1a7aaa6696430e51cc827207adc24ffac38984c8077a829dd98ca
+baseline: E015_recent
+component: E018_catboost_gpu
+component_weight: 0.5
+bootstrap_replicates: 1000
+bootstrap_seed: 2026
+promotion_rule: paired_auc_bootstrap_95_lower_gt_zero

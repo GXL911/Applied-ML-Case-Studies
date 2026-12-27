@@ -1,0 +1,89 @@
+{
+  "origin": 1185,
+  "training_origins": [
+    1017,
+    1045,
+    1073,
+    1101,
+    1129,
+    1157
+  ],
+  "stamps": {
+    "round_one": {
+      "upstream": {
+        "round_one_environment": {
+          "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+          "code_sha256": {
+            "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+            "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+            "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+          },
+          "versions": {
+            "python": "3.12.3",
+            "lightgbm": "4.6.0",
+            "numpy": "2.4.4",
+            "pandas": "3.1.1",
+            "scipy": "1.17.1"
+          },
+          "features": [
+            "item",
+            "department",
+            "category",
+            "store",
+            "state",
+            "weekday",
+            "month",
+            "event_1",
+            "event_2",
+            "snap",
+            "horizon",
+            "price",
+            "price_over_last_28_days",
+            "last_1",
+            "last_7",
+            "last_14",
+            "last_28",
+            "sales_mean_7",
+            "sales_mean_28",
+            "sales_mean_84",
+            "sales_std_28",
+            "nonzero_fraction_28",
+            "same_weekday_mean_4",
+            "sales_52_weeks_ago"
+          ]
+        },
+        "kaggle_baseline_receipt": {
+          "candidate": "direct",
+          "submission_ref": "59120733",
+          "file_name": "M5-round01-direct-submission.csv",
+          "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+          "status": "SubmissionStatus.COMPLETE",
+          "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+          "kaggle_public_wrmsse": "0.70733",
+          "kaggle_private_wrmsse": "0.63721",
+          "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+          "historical_local_public_wrmsse": 0.7073765508645079,
+          "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+          "public_wrmsse_difference_vs_round01": "0.00000",
+          "private_wrmsse_difference_vs_round01": "0.00000"
+        },
+        "source_selection_sha256": "7bf23dbfc996aa53316ff0018282d34a3698647b72291fce6cc00fcf265e3621",
+        "code_sha256": {
+          "run_store_weekday_change.py": "1af46fbc0adaca55c6f99d2bca98f6263d8afd5e3d3193d8549cceff82b75f52",
+          "store_weekday_change_question.json": "929065e5d81c58034052d6774d64f2682e821f6a06e0870b414233200f8c0b40",
+          "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+          "run_bottleneck_audit.py": "a0d0938fd2694908af1540a44fe6c366230eb4ddbf09becbfeea00bd743f4e85",
+          "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+        }
+      },
+      "code_sha256": "6ce4ad70600d912d2cd89d1b97b2059966215c1372457b9b9be53ad8f3ae9a59",
+      "question_sha256": "8ba20420508297208f1592a87b9957b415ee870d50baa0a3d50d876c4dc79089",
+      "round02_confirmation_sha256": "1ef64878cf54bb167533cdcc3f181f8c6719b21846e7079cace8a721b73fef7c"
+    },
+    "code_sha256": "9d6de6bffe51d6fd7c7d5256947573c0912154b50e4844152077f6daa5b10be1",
+    "question_sha256": "50db166d2c319d1bcb3a48de25314bbf9a48096392e6f949f24c323b40042fcc"
+  },
+  "timing": null,
+  "prior_forecast_sha256": "e81502e92145c4e5a425789be4d5c3d4216c37e056175b568157558a32c05d4a",
+  "store_totals_sha256": "f774927bbc81f2fa24eb0ee278b09283a636107a456c605945d060fc8e5eec4b"
+}

@@ -1,0 +1,21 @@
+{
+  "development_origins": [1549, 1857, 1885, 1913],
+  "stress_origin": 1549,
+  "stress_window_status": "Observed in round three. Used here as a development window, with its original direct baseline forecast.",
+  "confirmation_origin": 1213,
+  "confirmation_dates": ["2014-05-26", "2014-06-22"],
+  "confirmation_reason": "The original private-window calendar aligned 728 days earlier, selected without scoring any candidate on it.",
+  "confirmation_scale_rule": "At each level exclude positive-weight series with undefined scale based on pre-origin history, then renormalize that level. Use full series in every other level's aggregation.",
+  "treatments": {
+    "seasonal": "Replace the two oldest of the six direct training origins with origin-392 and origin-364. Keep features, objective, row count and boosting budget fixed.",
+    "weighted": "Use the original six direct training origins. At each training origin divide prior 28 day dollar sales by the square root of historical post-launch mean squared day-to-day change. Divide positive valid values by their median, clip to 0.25-4.0, use 0.25 for zero recent revenue and 1 for positive revenue with undefined scale. Normalize to mean one within each snapshot and apply the same weight to its 28 target days."
+  },
+  "weight_bounds_before_mean_normalizing": [0.25, 4.0],
+  "selection": {
+    "minimum_mean_gain": 0.005,
+    "minimum_winning_windows": 3,
+    "maximum_stress_window_loss": 0.005,
+    "tie_order": ["seasonal", "weighted"],
+    "confirmation_minimum_gain_exclusive": 0.0
+  }
+}

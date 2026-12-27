@@ -1,0 +1,228 @@
+{
+  "scores": {
+    "recent_poisson": {
+      "wrmsse": 0.7349778235582879,
+      "by_level": {
+        "Total": 0.47253507146457363,
+        "State": 0.5320014517600725,
+        "Store": 0.6088266199361053,
+        "Category": 0.6615328803395575,
+        "Department": 0.7774591779092227,
+        "State × category": 0.70141801961803,
+        "State × department": 0.7996109340863534,
+        "Store × category": 0.7552408630128866,
+        "Store × department": 0.8402102667066849,
+        "Item": 0.9202662856061204,
+        "State × item": 0.8922545398082283,
+        "Store × item": 0.858377772451619
+      }
+    },
+    "recent_tweedie": {
+      "wrmsse": 0.7112170196506632,
+      "by_level": {
+        "Total": 0.5074545235939504,
+        "State": 0.547197527911201,
+        "Store": 0.5976421418065879,
+        "Category": 0.6271256886466362,
+        "Department": 0.7210540708290148,
+        "State × category": 0.6679314413720281,
+        "State × department": 0.7507466339271686,
+        "Store × category": 0.7108453219896554,
+        "Store × department": 0.7906768724622303,
+        "Item": 0.9039279576426911,
+        "State × item": 0.8713994972361756,
+        "Store × item": 0.8386025583906194
+      }
+    },
+    "seasonal_poisson": {
+      "wrmsse": 0.7051334079456252,
+      "by_level": {
+        "Total": 0.4067887955843287,
+        "State": 0.4971123311045587,
+        "Store": 0.583515928315572,
+        "Category": 0.6071663001005463,
+        "Department": 0.7319261820688143,
+        "State × category": 0.6728020281988639,
+        "State × department": 0.7744832589898388,
+        "Store × category": 0.7320020705304406,
+        "Store × department": 0.8195932702497735,
+        "Item": 0.9059774231057542,
+        "State × item": 0.879405402992483,
+        "Store × item": 0.8508279041065268
+      }
+    },
+    "seasonal_tweedie": {
+      "wrmsse": 0.6658287764371189,
+      "by_level": {
+        "Total": 0.4147576670582386,
+        "State": 0.48073019195073013,
+        "Store": 0.5495065152817785,
+        "Category": 0.5419749409219498,
+        "Department": 0.6559008698999416,
+        "State × category": 0.6113359856993943,
+        "State × department": 0.7063260320831433,
+        "Store × category": 0.673152661897352,
+        "Store × department": 0.7609067239121025,
+        "Item": 0.8934704883401511,
+        "State × item": 0.865563758442451,
+        "Store × item": 0.8363194817581949
+      }
+    }
+  },
+  "exclusions": [
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_2_296",
+        "TX_1"
+      ],
+      "first_positive_day": 877,
+      "prior_28_revenue_weight": 1.052254675691874e-06
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_3_605",
+        "WI_1"
+      ],
+      "first_positive_day": 877,
+      "prior_28_revenue_weight": 8.81618782336435e-07
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "HOUSEHOLD_2_230",
+        "TX_3"
+      ],
+      "first_positive_day": 877,
+      "prior_28_revenue_weight": 8.81618782336435e-07
+    }
+  ],
+  "gain_vs_poisson_arms": {
+    "recent_poisson": 0.06914904712116898,
+    "seasonal_poisson": 0.03930463150850627
+  },
+  "gain_from_seasonal_inputs_for_tweedie": 0.04538824321354429,
+  "tweedie_interaction": 0.015543827600881577,
+  "origin": 877,
+  "dates": [
+    "2013-06-24",
+    "2013-07-21"
+  ],
+  "stamps": {
+    "environment": {
+      "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "code_sha256": {
+        "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+        "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+        "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+      },
+      "versions": {
+        "python": "3.12.3",
+        "lightgbm": "4.6.0",
+        "numpy": "2.4.4",
+        "pandas": "3.1.1",
+        "scipy": "1.17.1"
+      },
+      "features": [
+        "item",
+        "department",
+        "category",
+        "store",
+        "state",
+        "weekday",
+        "month",
+        "event_1",
+        "event_2",
+        "snap",
+        "horizon",
+        "price",
+        "price_over_last_28_days",
+        "last_1",
+        "last_7",
+        "last_14",
+        "last_28",
+        "sales_mean_7",
+        "sales_mean_28",
+        "sales_mean_84",
+        "sales_std_28",
+        "nonzero_fraction_28",
+        "same_weekday_mean_4",
+        "sales_52_weeks_ago"
+      ]
+    },
+    "source_predictions": {
+      "round02/baseline_predictions.npz": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+      "round03/confirmation_predictions.npz": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4",
+      "round04/confirmation_predictions.npz": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+    },
+    "official_baseline": {
+      "candidate": "direct",
+      "submission_ref": "59120733",
+      "file_name": "M5-round01-direct-submission.csv",
+      "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+      "status": "SubmissionStatus.COMPLETE",
+      "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+      "kaggle_public_wrmsse": "0.70733",
+      "kaggle_private_wrmsse": "0.63721",
+      "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+      "historical_local_public_wrmsse": 0.7073765508645079,
+      "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+      "public_wrmsse_difference_vs_round01": "0.00000",
+      "private_wrmsse_difference_vs_round01": "0.00000"
+    },
+    "code_sha256": "a478c23b82a559f4d8091cfa655806e99296eb4ed51bae898f7dcb322db92233",
+    "question_sha256": "40aeb7c740b2bcbec6ab0a231dbe0806208efd015a09cdc2e204ff7a44d0e074",
+    "split_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a",
+    "trial_files": {
+      "run_tweedie_trial.py": "09128e610785f96affa9f1269d1f8998c762eec910a0d066ea33bec38bf58840",
+      "tweedie_question.json": "e179506620cd26771c916b4f01ac4ecdf1fc48cbc65958ad615a088db6f25910",
+      "run_cross_year_screen.py": "04dc3ea6c2c77f36889f46bd568d604b74db79a84a37df37294484b0d0345282",
+      "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+      "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+    },
+    "factorial_files": {
+      "run_seasonal_tweedie.py": "c0eea3474d2cb265b0ce575967cd4a0b59ffc6ff84887834ba4c71e9eea51784",
+      "seasonal_tweedie_question.json": "1eca9ba48763f07b755a2ea5442b45e85f90e661e36b807933098527cd64bf04",
+      "run_round04.py": "80f6558abd2b5f20869957ea974925165f7832de0406914db89285f696610bd1",
+      "round04_protocol.json": "8775718ec4389fbda69cd8a6dfbd8fc92064bd5c2b3d7396c79ff8046b2ad8b9"
+    }
+  },
+  "predictions_sha256": "e227f36752994d1bae823a36a75997245587f3e1922969650265c5d5f51b6bbf",
+  "fresh_fit_timing": {
+    "recent_poisson": {
+      "fit_seconds": 14.477265400000022,
+      "predict_seconds": 0.5043072999999936
+    },
+    "recent_tweedie": {
+      "fit_seconds": 14.407856600000002,
+      "predict_seconds": 0.5243314999999882,
+      "trees": 100
+    },
+    "seasonal_poisson": {
+      "fit_seconds": 12.723369500000018,
+      "predict_seconds": 0.5087554000000125
+    },
+    "seasonal_tweedie": {
+      "fit_seconds": 15.725690700000001,
+      "predict_seconds": 0.41025849999999764,
+      "trees": 100
+    }
+  },
+  "recent_origins": [
+    709,
+    737,
+    765,
+    793,
+    821,
+    849
+  ],
+  "seasonal_origins": [
+    485,
+    513,
+    765,
+    793,
+    821,
+    849
+  ]
+}

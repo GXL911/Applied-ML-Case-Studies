@@ -1,0 +1,4316 @@
+{
+  "status": "D15_ORIGIN_COMPLETE",
+  "manifest": {
+    "driver_sha256": "2d375ab522e1690b445ebc97def094f8ed2f633e98d75f6e69b0e7d304d8756e",
+    "protocol_sha256": "b1e59a81744c6757c9fce445da329cc56766cc41ef58919f0340b0a6eb134e5c",
+    "data_files": {
+      "train_transaction.csv": {
+        "bytes": 683351067,
+        "sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642"
+      },
+      "train_identity.csv": {
+        "bytes": 26529680,
+        "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c"
+      },
+      "test_transaction.csv": {
+        "bytes": 613194934,
+        "sha256": "2a8e51f1d335a86025d2b7f45beb9b78d0ab1edd726ef531d8b71a8a0065c011"
+      },
+      "test_identity.csv": {
+        "bytes": 25797161,
+        "sha256": "3e5978cb13ca5e72f52babc4349ae0125e14b87ca8bfabe952ab67bb4ff1e10b"
+      },
+      "sample_submission.csv": {
+        "bytes": 6080314,
+        "sha256": "50d7e0d6fcfc6e498efc297001f252101512ccdcb34aefbde6db98f8242a3626"
+      }
+    },
+    "model": {
+      "objective": "binary",
+      "n_estimators": 400,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 100,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "random_state": 2026,
+      "deterministic": true,
+      "force_col_wise": true,
+      "verbosity": -1,
+      "n_jobs": 8
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "polars": "2.2.0",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0"
+    },
+    "day_bootstrap_seed": 2026,
+    "day_bootstrap_replicates": 1000,
+    "gap_seconds": 2592093,
+    "cases": [
+      {
+        "case": {
+          "name": "earlier0",
+          "start": 6134332,
+          "end": 8553532,
+          "windows": 1,
+          "train_rows": 166270,
+          "train_positives": 4600
+        },
+        "source": "artifacts/experiments/proxy-validation-extension-20261130T044943900343Z",
+        "feature_file": "features-anchor-batch.parquet",
+        "feature_sha256": "2f1c4cded6a74e2d66770c6933abb3f4ac1648b906466383f733da7900aeac7e",
+        "checkpoint": {
+          "manifest_sha256": "45c63c19c823933cea11bafcecdbb7ebbf9dfc84026aad7cfd99b7fc9d05b299",
+          "predictions_sha256": "70e89c1cdd98a0a16b4fa9833ee801ab2b79b772c45e5669df73e9a4f5915ffc",
+          "model_sha256": "67a76189b398006027361861745e6ef19cc68bed4017e949389a2bda8cf77c68"
+        }
+      },
+      {
+        "case": {
+          "name": "w0_112",
+          "start": 6134332,
+          "end": 15811132,
+          "windows": 4,
+          "train_rows": 166270,
+          "train_positives": 4600
+        },
+        "source": "artifacts/experiments/long-proxy-batch-20261130T051302653706Z",
+        "feature_file": "features-e014.parquet",
+        "feature_sha256": "6acc12f5a505331861d66331028af719227cbb9edd01daa4740242b42297f5cd",
+        "checkpoint": {
+          "manifest_sha256": "809541ae605461cdd585196c4378d9b02db32699ede3ca52c7cc9a46a12f9470",
+          "predictions_sha256": "d5b44aad3dc1e293e58b4da27e72b7c88335415f3c6ac357ec4fae42328c4c6f",
+          "model_sha256": "16c7566b3759a20cee610cbfd9481a0fbefffcf4c6b4481f0859a53e58585e9e"
+        }
+      },
+      {
+        "case": {
+          "name": "wm1_140",
+          "start": 3715132,
+          "end": 15811132,
+          "windows": 5,
+          "train_rows": 47417,
+          "train_positives": 1312
+        },
+        "source": "artifacts/experiments/long-proxy-batch-20261130T051302653706Z",
+        "feature_file": "features-e014.parquet",
+        "feature_sha256": "5711407e4488e4a6084f02fa27ed002381defc18f97bb76a536468856f70e1c7",
+        "checkpoint": {
+          "manifest_sha256": "809541ae605461cdd585196c4378d9b02db32699ede3ca52c7cc9a46a12f9470",
+          "predictions_sha256": "ce4b888d823354f192693af2532c79bbd2c821314bb84ea37ee16b4be784a185",
+          "model_sha256": "8a610e5736f258f02176147e6f200b1ccecea6b93e21c2430d8decd5ce1380d1"
+        }
+      }
+    ],
+    "confirmation_case": {
+      "case": {
+        "name": "long84",
+        "start": 8553532,
+        "end": 15811132,
+        "windows": 3,
+        "train_rows": 250367,
+        "train_positives": 8151
+      },
+      "source": "artifacts/experiments/proxy-validation-extension-20261130T044943900343Z",
+      "feature_file": "features-anchor-batch.parquet",
+      "feature_sha256": "0793012638b79ce5126cca255422811d42f64cb74124a1de8b872b909b19ab60",
+      "checkpoint": {
+        "manifest_sha256": "45c63c19c823933cea11bafcecdbb7ebbf9dfc84026aad7cfd99b7fc9d05b299",
+        "predictions_sha256": "639dcdc1c4de8928bd0716d630b866d269a74101244c33d0a859c57487347b7b",
+        "model_sha256": "13f7ead94b57e7e0d40ca21422f3c52f6700e4829906faf7d5c92cc12d3a59ff"
+      }
+    },
+    "arms": {
+      "e023": [
+        "d15_origin_day"
+      ],
+      "e024": [
+        "d15_anchor_agreement"
+      ],
+      "e025": [
+        "d15_origin_day",
+        "d15_anchor_agreement"
+      ],
+      "e026": [
+        "transaction_day_control"
+      ]
+    },
+    "references_sha256": {
+      "reports\\proxy_validation_extension_results.json": "36673c43e4235d93d20c5bc4d1c7ed8731e9262ad47af22eef2e139d5e5ab70b",
+      "reports\\proxy_long_batch_results.json": "0ddb61fdf944baee5f7cb995b846b6b4d134b0543f1dc75b467fa9b2a37b5ce7"
+    },
+    "related_source_sha256": {
+      "baseline.py": "7de120f261ca046fd8d43f858d3c575db79faa3e16896de0464a54c55cdaa612",
+      "rolling_validation.py": "6a3dfe8b989a225f6837ceae7441ec7b5b4863220d3f2c79d275ebea4db4409b",
+      "rolling_diagnostics.py": "b0439a719d12da87805b292cd345a9ad42ea6f6a5810b5b082cfd95b3d14fcb1",
+      "proxy_behavior_experiment.py": "29f4c76f41c994f1747ab9650d4490f97de8ea7df37ed82305bb75cd6ce600cb",
+      "parallel_experiments.py": "8257596e1ebc6407d31456e130cf894fb9705240153e524ecc4af271ab967e44",
+      "long_proxy_batch.py": "f9da73ebe667fb3f17729146aa4d9bcb2c45ab6279bf4d057016eacfee93ba4a",
+      "proxy_group_features.py": "0d9325f14b58ffdaa013983039f3c1fb172c72e73a946217e59c44b8875871b8"
+    }
+  },
+  "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+  "run_directory": "artifacts/experiments/d15-origin-20261130T104759438372Z",
+  "screen": [
+    {
+      "case": {
+        "name": "earlier0",
+        "start": 6134332,
+        "end": 8553532,
+        "windows": 1,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8336692072965561,
+            "average_precision": 0.4766507841173951
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.7491355495210041,
+            "average_precision": 0.15932381603174084
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6894819699559613,
+            "average_precision": 0.2171499686019233
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6445848821158412,
+            "average_precision": 0.08577685264306215
+          }
+        },
+        "e023": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8354389742199952,
+            "average_precision": 0.478862170825592
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.753988134228553,
+            "average_precision": 0.16661151440366406
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6903864273385925,
+            "average_precision": 0.2178219479014692
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6471440045644451,
+            "average_precision": 0.08701902344835515
+          }
+        },
+        "e024": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8353719320212027,
+            "average_precision": 0.48295779099842767
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.7537618444260119,
+            "average_precision": 0.17170850927634762
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6917191116894873,
+            "average_precision": 0.21827785780807726
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6485803618427107,
+            "average_precision": 0.08651068054202041
+          }
+        },
+        "e025": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8344945001523286,
+            "average_precision": 0.4791926685892778
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.7486301965651169,
+            "average_precision": 0.17241517938001635
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6877012936958916,
+            "average_precision": 0.217866464587973
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6403891263136584,
+            "average_precision": 0.0869179262141796
+          }
+        }
+      },
+      "deltas": {
+        "e023": {
+          "all": {
+            "roc_auc": 0.001769766923439109,
+            "average_precision": 0.0022113867081969274
+          },
+          "product_w": {
+            "roc_auc": 0.0048525847075489015,
+            "average_precision": 0.0072876983719232236
+          },
+          "unseen_batch_peer": {
+            "roc_auc": 0.0009044573826311186,
+            "average_precision": 0.0006719792995459051
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": 0.002559122448603901,
+            "average_precision": 0.0012421708052929997
+          }
+        },
+        "e024": {
+          "all": {
+            "roc_auc": 0.0017027247246466093,
+            "average_precision": 0.006307006881032584
+          },
+          "product_w": {
+            "roc_auc": 0.004626294905007766,
+            "average_precision": 0.012384693244606781
+          },
+          "unseen_batch_peer": {
+            "roc_auc": 0.0022371417335259602,
+            "average_precision": 0.0011278892061539758
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": 0.003995479726869533,
+            "average_precision": 0.0007338278989582614
+          }
+        },
+        "e025": {
+          "all": {
+            "roc_auc": 0.0008252928557724859,
+            "average_precision": 0.002541884471882694
+          },
+          "product_w": {
+            "roc_auc": -0.0005053529558872727,
+            "average_precision": 0.013091363348275514
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.0017806762600697246,
+            "average_precision": 0.0007164959860497255
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.004195755802182788,
+            "average_precision": 0.0011410735711174513
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": -0.0026471987923132323,
+            "average_precision": -0.005976509117346818
+          },
+          "product_w": {
+            "roc_auc": -0.00998423256844394,
+            "average_precision": -0.006581028268254491
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.0049222753762268034,
+            "average_precision": -0.0010833725196501554
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.010750357977656222,
+            "average_precision": -0.0008349251331338098
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8336692072965561,
+                "average_precision": 0.4766507841173951
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7491355495210041,
+                "average_precision": 0.15932381603174084
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6894819699559613,
+                "average_precision": 0.2171499686019233
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6445848821158412,
+                "average_precision": 0.08577685264306215
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8354389742199952,
+                "average_precision": 0.478862170825592
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.753988134228553,
+                "average_precision": 0.16661151440366406
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6903864273385925,
+                "average_precision": 0.2178219479014692
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6471440045644451,
+                "average_precision": 0.08701902344835515
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8353719320212027,
+                "average_precision": 0.48295779099842767
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7537618444260119,
+                "average_precision": 0.17170850927634762
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6917191116894873,
+                "average_precision": 0.21827785780807726
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6485803618427107,
+                "average_precision": 0.08651068054202041
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8344945001523286,
+                "average_precision": 0.4791926685892778
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7486301965651169,
+                "average_precision": 0.17241517938001635
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6877012936958916,
+                "average_precision": 0.217866464587973
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6403891263136584,
+                "average_precision": 0.0869179262141796
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": 0.001769766923439109,
+                "average_precision": 0.0022113867081969274
+              },
+              "product_w": {
+                "roc_auc": 0.0048525847075489015,
+                "average_precision": 0.0072876983719232236
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0009044573826311186,
+                "average_precision": 0.0006719792995459051
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.002559122448603901,
+                "average_precision": 0.0012421708052929997
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": 0.0017027247246466093,
+                "average_precision": 0.006307006881032584
+              },
+              "product_w": {
+                "roc_auc": 0.004626294905007766,
+                "average_precision": 0.012384693244606781
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0022371417335259602,
+                "average_precision": 0.0011278892061539758
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.003995479726869533,
+                "average_precision": 0.0007338278989582614
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": 0.0008252928557724859,
+                "average_precision": 0.002541884471882694
+              },
+              "product_w": {
+                "roc_auc": -0.0005053529558872727,
+                "average_precision": 0.013091363348275514
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0017806762600697246,
+                "average_precision": 0.0007164959860497255
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.004195755802182788,
+                "average_precision": 0.0011410735711174513
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.0026471987923132323,
+                "average_precision": -0.005976509117346818
+              },
+              "product_w": {
+                "roc_auc": -0.00998423256844394,
+                "average_precision": -0.006581028268254491
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0049222753762268034,
+                "average_precision": -0.0010833725196501554
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.010750357977656222,
+                "average_precision": -0.0008349251331338098
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e023": {
+          "overall_auc": [
+            -0.001465065674259644,
+            0.00487364694366618
+          ],
+          "w_auc": [
+            -0.001160934693887483,
+            0.01067477583518315
+          ],
+          "w_ap": [
+            0.00036102706935794147,
+            0.014280605776330812
+          ]
+        },
+        "e024": {
+          "overall_auc": [
+            -0.0010593471818500732,
+            0.00458966951130468
+          ],
+          "w_auc": [
+            -0.0005022780411436334,
+            0.009998401180611273
+          ],
+          "w_ap": [
+            0.0057784277197082705,
+            0.01933191414994115
+          ]
+        },
+        "e025": {
+          "overall_auc": [
+            -0.002845216642024112,
+            0.004238936965236403
+          ],
+          "w_auc": [
+            -0.007444359036316453,
+            0.006551872894081359
+          ],
+          "w_ap": [
+            0.006955528790067083,
+            0.01936089827919311
+          ]
+        },
+        "interaction": {
+          "overall_auc": [
+            -0.007196819861753373,
+            0.0018333746668157474
+          ],
+          "w_auc": [
+            -0.018899617880717166,
+            -0.0008500883837530393
+          ],
+          "w_ap": [
+            -0.016257431765055348,
+            0.00256376850425155
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 82362,
+          "d15_anchor_agreement": 53418
+        },
+        "product_w": {
+          "d15_origin_day": 71683,
+          "d15_anchor_agreement": 52781
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 30795,
+          "d15_anchor_agreement": 30288
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 30410,
+          "d15_anchor_agreement": 29918
+        }
+      },
+      "features_sha256": "814a4f9de216d759d06931f2e4169add31cab1db5213d376745ab9ef0278db63",
+      "checkpoints": {
+        "e023": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "01374a4e4a2b0c599321f1e6c766921e49ac39dd277ca4f1199a0118c45be9fc",
+          "model_sha256": "ce7f08315f5e99c11cb6538d4be358dd0789ee067b0529f1fa7ef10e0880b449"
+        },
+        "e024": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "70e0f1d1c7539ff65c14178d73d2f37293ba9fd3fde594d921e683b0c851209a",
+          "model_sha256": "0387ef7bee315102d4e0838020231e51189be2c4e1ceb0c80365834874033138"
+        },
+        "e025": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "a7e76df93986b1ae4589d04614c30d254c4e2f57be9f8942ed31118803fe7e78",
+          "model_sha256": "b450bf68a8cd8a99b3c68802a1379b175466b75d57676a8803875b7addb2a697"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "w0_112",
+        "start": 6134332,
+        "end": 15811132,
+        "windows": 4,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8377538413131114,
+            "average_precision": 0.46255939534516416
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7465675769906271,
+            "average_precision": 0.12400730352277839
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6962728382746818,
+            "average_precision": 0.15407669228520246
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.6674574366626709,
+            "average_precision": 0.06464472040383976
+          }
+        },
+        "e023": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8354523503475376,
+            "average_precision": 0.4651438601067873
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7411397949213752,
+            "average_precision": 0.13175107071575579
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6889834490085035,
+            "average_precision": 0.15539371235539254
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.6585393874267474,
+            "average_precision": 0.06566959733748128
+          }
+        },
+        "e024": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8366411427294003,
+            "average_precision": 0.4649995387653719
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7416664197011134,
+            "average_precision": 0.12657359196720103
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6940108937648612,
+            "average_precision": 0.15655150369003448
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.6627077381954987,
+            "average_precision": 0.06535757437915116
+          }
+        },
+        "e025": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8361726312479046,
+            "average_precision": 0.4647869199352926
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.744508692570889,
+            "average_precision": 0.13074922321973062
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6919715715086522,
+            "average_precision": 0.15493692415306023
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.6641672979293178,
+            "average_precision": 0.06577015170647041
+          }
+        }
+      },
+      "deltas": {
+        "e023": {
+          "all": {
+            "roc_auc": -0.002301490965573749,
+            "average_precision": 0.002584464761623162
+          },
+          "product_w": {
+            "roc_auc": -0.005427782069251985,
+            "average_precision": 0.007743767192977397
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.007289389266178281,
+            "average_precision": 0.001317020070190078
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.008918049235923431,
+            "average_precision": 0.0010248769336415192
+          }
+        },
+        "e024": {
+          "all": {
+            "roc_auc": -0.0011126985837111025,
+            "average_precision": 0.002440143420207763
+          },
+          "product_w": {
+            "roc_auc": -0.004901157289513791,
+            "average_precision": 0.0025662884444226375
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.002261944509820535,
+            "average_precision": 0.0024748114048320224
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.004749698467172214,
+            "average_precision": 0.0007128539753114005
+          }
+        },
+        "e025": {
+          "all": {
+            "roc_auc": -0.0015812100652067285,
+            "average_precision": 0.002227524590128427
+          },
+          "product_w": {
+            "roc_auc": -0.002058884419738116,
+            "average_precision": 0.006741919696952231
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.004301266766029599,
+            "average_precision": 0.0008602318678577747
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.003290138733353043,
+            "average_precision": 0.0011254313026306528
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": 0.0018329794840781233,
+            "average_precision": -0.0027970835917024983
+          },
+          "product_w": {
+            "roc_auc": 0.00827005493902766,
+            "average_precision": -0.003568135940447803
+          },
+          "unseen_batch_peer": {
+            "roc_auc": 0.005250067009969217,
+            "average_precision": -0.0029315996071643258
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": 0.010377608969742602,
+            "average_precision": -0.0006122996063222669
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8363379179655642,
+                "average_precision": 0.47745036609808666
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7560968746935393,
+                "average_precision": 0.16141398356552275
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.7022583722219683,
+                "average_precision": 0.2066190190155726
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.6617594105142626,
+                "average_precision": 0.07765283259148914
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8355206829108303,
+                "average_precision": 0.48149796312564164
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7531326782560545,
+                "average_precision": 0.17607134091527754
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.6970566263799068,
+                "average_precision": 0.212483201095301
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.6549838522647746,
+                "average_precision": 0.08514677804163741
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8332495886230334,
+                "average_precision": 0.47945806581576167
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7454409480608037,
+                "average_precision": 0.16715093827205282
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.6948291301374325,
+                "average_precision": 0.20825290174164438
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.649573111434147,
+                "average_precision": 0.08241359212600556
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8326009731017389,
+                "average_precision": 0.4798179026810972
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.746092155616908,
+                "average_precision": 0.17261005056687734
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.6909812172627733,
+                "average_precision": 0.21091964754846723
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.6465619942720939,
+                "average_precision": 0.08278700466218698
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.0008172350547339668,
+                "average_precision": 0.004047597027554972
+              },
+              "product_w": {
+                "roc_auc": -0.0029641964374848007,
+                "average_precision": 0.01465735734975479
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.005201745842061456,
+                "average_precision": 0.005864182079728386
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.006775558249487945,
+                "average_precision": 0.007493945450148268
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.0030883293425307823,
+                "average_precision": 0.0020076997176750044
+              },
+              "product_w": {
+                "roc_auc": -0.010655926632735513,
+                "average_precision": 0.005736954706530073
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.00742924208453577,
+                "average_precision": 0.0016338827260717614
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.012186299080115592,
+                "average_precision": 0.0047607595345164205
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.0037369448638253644,
+                "average_precision": 0.002367536583010532
+              },
+              "product_w": {
+                "roc_auc": -0.010004719076631252,
+                "average_precision": 0.011196067001354587
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.011277154959195013,
+                "average_precision": 0.004300628532894618
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.015197416242168638,
+                "average_precision": 0.005134172070697843
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.00016861953343938474,
+                "average_precision": -0.0036877601622194445
+              },
+              "product_w": {
+                "roc_auc": 0.0036154039935890614,
+                "average_precision": -0.009198245054930276
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0013538329674022131,
+                "average_precision": -0.0031974362729055295
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.0037644410874349,
+                "average_precision": -0.0071205329139668455
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8579410424780095,
+                "average_precision": 0.5172841734451443
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7621681167471059,
+                "average_precision": 0.13053336415067038
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.7120053485453405,
+                "average_precision": 0.15569130268255524
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6838423852044179,
+                "average_precision": 0.06798194606476732
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8568563086832737,
+                "average_precision": 0.519001359562744
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7570476154369501,
+                "average_precision": 0.13425746912919595
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.7073401455138091,
+                "average_precision": 0.15763189764740873
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6746950899375233,
+                "average_precision": 0.06676261751289807
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8568329577912263,
+                "average_precision": 0.5239857351181139
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7556512982158327,
+                "average_precision": 0.1316837132037474
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.7082079732136398,
+                "average_precision": 0.16097495897275194
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6766622473680779,
+                "average_precision": 0.06807940500200305
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.858378753796181,
+                "average_precision": 0.5204725350050097
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.764808189296454,
+                "average_precision": 0.13097958893292072
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.7122594561202262,
+                "average_precision": 0.15786808504162836
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6857314430755569,
+                "average_precision": 0.06831065025329484
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.001084733794735837,
+                "average_precision": 0.001717186117599634
+              },
+              "product_w": {
+                "roc_auc": -0.005120501310155845,
+                "average_precision": 0.003724104978525572
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.004665203031531395,
+                "average_precision": 0.0019405949648534926
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.009147295266894617,
+                "average_precision": -0.0012193285518692504
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.0011080846867832506,
+                "average_precision": 0.006701561672969536
+              },
+              "product_w": {
+                "roc_auc": -0.006516818531273283,
+                "average_precision": 0.00115034905307701
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0037973753317006587,
+                "average_precision": 0.005283656290196698
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.007180137836339973,
+                "average_precision": 9.745893723572818e-05
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": 0.00043771131817149644,
+                "average_precision": 0.003188361559865349
+              },
+              "product_w": {
+                "roc_auc": 0.0026400725493480603,
+                "average_precision": 0.0004462247822503429
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.00025410757488575353,
+                "average_precision": 0.0021767823590731206
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.0018890578711390216,
+                "average_precision": 0.00032870418852752603
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.002630529799690584,
+                "average_precision": -0.005230386230703821
+              },
+              "product_w": {
+                "roc_auc": 0.014277392390777188,
+                "average_precision": -0.004428229249352239
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.008716685938117807,
+                "average_precision": -0.00504746889597707
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.01821649097437361,
+                "average_precision": 0.0014505738031610482
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8270032627262873,
+                "average_precision": 0.40192579320956
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7460584742152465,
+                "average_precision": 0.12367074400087137
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6955024193107703,
+                "average_precision": 0.10999533503327183
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6771836855195259,
+                "average_precision": 0.07711623272553128
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8210760206862433,
+                "average_precision": 0.40422294371319817
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7360079045886424,
+                "average_precision": 0.12419835523944713
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6819544868379155,
+                "average_precision": 0.10709296553805134
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6638627004539404,
+                "average_precision": 0.07624948001475072
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.827857314567747,
+                "average_precision": 0.4028404943808316
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7464513990356993,
+                "average_precision": 0.12144446599383467
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6982431689424807,
+                "average_precision": 0.11219298047365926
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6799854569348676,
+                "average_precision": 0.07796975571001202
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.827630346163837,
+                "average_precision": 0.40740737562250684
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7469451702341426,
+                "average_precision": 0.13109888158349586
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6956934813402652,
+                "average_precision": 0.11083295725183517
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6787777556046964,
+                "average_precision": 0.07985595925662099
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.005927242040044023,
+                "average_precision": 0.0022971505036381568
+              },
+              "product_w": {
+                "roc_auc": -0.010050569626604111,
+                "average_precision": 0.0005276112385757536
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.013547932472854796,
+                "average_precision": -0.0029023694952204915
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.013320985065585544,
+                "average_precision": -0.0008667527107805578
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": 0.000854051841459702,
+                "average_precision": 0.0009147011712715702
+              },
+              "product_w": {
+                "roc_auc": 0.0003929248204528335,
+                "average_precision": -0.0022262780070367028
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0027407496317104485,
+                "average_precision": 0.002197645440387433
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.0028017714153416584,
+                "average_precision": 0.0008535229844807424
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": 0.0006270834375496914,
+                "average_precision": 0.005481582412946828
+              },
+              "product_w": {
+                "roc_auc": 0.000886696018896127,
+                "average_precision": 0.007428137582624492
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.00019106202949492612,
+                "average_precision": 0.0008376222185633442
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.0015940700851705403,
+                "average_precision": 0.0027397265310897118
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.005700273636134012,
+                "average_precision": 0.0022697307380371012
+              },
+              "product_w": {
+                "roc_auc": 0.010544340825047405,
+                "average_precision": 0.00912680435108544
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.010998244870639273,
+                "average_precision": 0.0015423462733964027
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.012113283735414426,
+                "average_precision": 0.002752956257389527
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8246949772767908,
+                "average_precision": 0.43394580470324867
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7161162184892562,
+                "average_precision": 0.08123359496100667
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.6697114528284427,
+                "average_precision": 0.1361601675071783
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.6402240560092761,
+                "average_precision": 0.0451107525128409
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8223712161962468,
+                "average_precision": 0.43652178733959746
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7121488138507868,
+                "average_precision": 0.09045768317553275
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.6621551463013774,
+                "average_precision": 0.13373636730074742
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.633238493143779,
+                "average_precision": 0.044137633862839476
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8238684640145837,
+                "average_precision": 0.4323132645203392
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7141821451698781,
+                "average_precision": 0.08353927599986324
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.669270587302862,
+                "average_precision": 0.13553701492678535
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.6380454098608591,
+                "average_precision": 0.043879425943600794
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8209190855641275,
+                "average_precision": 0.4325479246412032
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7148786273150852,
+                "average_precision": 0.08947124458659592
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.6636034786113294,
+                "average_precision": 0.13098592115790128
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.6387687474793305,
+                "average_precision": 0.04435040832195725
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.0023237610805439957,
+                "average_precision": 0.0025759826363487837
+              },
+              "product_w": {
+                "roc_auc": -0.003967404638469452,
+                "average_precision": 0.009224088214526083
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.007556306527065293,
+                "average_precision": -0.002423800206430876
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.006985562865497119,
+                "average_precision": -0.0009731186500014227
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.0008265132622070626,
+                "average_precision": -0.001632540182909481
+              },
+              "product_w": {
+                "roc_auc": -0.0019340733193781157,
+                "average_precision": 0.0023056810388565746
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.00044086552558064707,
+                "average_precision": -0.0006231525803929439
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.002178646148417007,
+                "average_precision": -0.0012313265692401043
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.0037758917126632374,
+                "average_precision": -0.0013978800620454979
+              },
+              "product_w": {
+                "roc_auc": -0.0012375911741709933,
+                "average_precision": 0.008237649625589247
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.006107974217113288,
+                "average_precision": -0.005174246349277017
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.001455308529945576,
+                "average_precision": -0.0007603441908836453
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.0006256173699121792,
+                "average_precision": -0.0023413225154848005
+              },
+              "product_w": {
+                "roc_auc": 0.004663886783676574,
+                "average_precision": -0.0032921196277934106
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0018891978355326522,
+                "average_precision": -0.0021272935624531975
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.00770890048396855,
+                "average_precision": 0.0014441010283578817
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e023": {
+          "overall_auc": [
+            -0.0037910854293859014,
+            -0.0008565544559923673
+          ],
+          "w_auc": [
+            -0.007820917468046687,
+            -0.002827560780494388
+          ],
+          "w_ap": [
+            0.003864975952659394,
+            0.011796096725939656
+          ]
+        },
+        "e024": {
+          "overall_auc": [
+            -0.002589732034835271,
+            0.00034509356211336327
+          ],
+          "w_auc": [
+            -0.007859732453436677,
+            -0.0020175805577907417
+          ],
+          "w_ap": [
+            -0.0013945961586148974,
+            0.00637416363264862
+          ]
+        },
+        "e025": {
+          "overall_auc": [
+            -0.0031476621101266034,
+            -8.526428415954523e-05
+          ],
+          "w_auc": [
+            -0.004867388613046614,
+            0.0007698491237410582
+          ],
+          "w_ap": [
+            0.0027012323411460606,
+            0.01098424394946675
+          ]
+        },
+        "interaction": {
+          "overall_auc": [
+            -0.00042205662848467384,
+            0.004063220067093634
+          ],
+          "w_auc": [
+            0.004251780433582853,
+            0.012206221264254186
+          ],
+          "w_ap": [
+            -0.00887465659236257,
+            0.0015098576316758805
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 298983,
+          "d15_anchor_agreement": 212165
+        },
+        "product_w": {
+          "d15_origin_day": 259378,
+          "d15_anchor_agreement": 209045
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 142202,
+          "d15_anchor_agreement": 140439
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 140037,
+          "d15_anchor_agreement": 138349
+        }
+      },
+      "features_sha256": "a593268b0d4256088035e646cb77101d5437855e1ce2a88e901804b8c155319f",
+      "checkpoints": {
+        "e023": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "22b7ad15dbd2a68e872017947ef17c1fc4603e4a7de95e1c8c2c50050bb9aad7",
+          "model_sha256": "60f175c118f5c98e996cb96aff50376fdfd2339e7ae43edf9d89d292661554bb"
+        },
+        "e024": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "4e614a5d9fcfce586b246c28844ab3f1cda6e4a40f3c1b9fd088178084be5b5f",
+          "model_sha256": "e54a4877b10c6e39337f9f3ad1897caff0911194df5910659e23596ae01ac8e7"
+        },
+        "e025": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "d1e76e9922993dc1798f334591bb74df776fc436522632df2279e7be980244a7",
+          "model_sha256": "c42e68a729bf28171c8e76c9f0388232e9ecc8bd611b448b41129ffaa33b085e"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "wm1_140",
+        "start": 3715132,
+        "end": 15811132,
+        "windows": 5,
+        "train_rows": 47417,
+        "train_positives": 1312
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8265259909902982,
+            "average_precision": 0.41537176721653357
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7307776072867254,
+            "average_precision": 0.10452083050518465
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.715762898351201,
+            "average_precision": 0.1410687231287284
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6893513210768762,
+            "average_precision": 0.059834767444018666
+          }
+        },
+        "e023": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8205754146914056,
+            "average_precision": 0.41741866208991946
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7175039671944625,
+            "average_precision": 0.1105235594933698
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.7057944280743494,
+            "average_precision": 0.14258054853207242
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6768842163016987,
+            "average_precision": 0.058111608876734965
+          }
+        },
+        "e024": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8234365492622698,
+            "average_precision": 0.4205657379030573
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7249508324917198,
+            "average_precision": 0.11216636521403663
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.7103346390733704,
+            "average_precision": 0.1428895268126873
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6831468919092467,
+            "average_precision": 0.060855644250725024
+          }
+        },
+        "e025": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8242062306014174,
+            "average_precision": 0.4259676120275529
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7237465783098151,
+            "average_precision": 0.11511332771229803
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.7109703403250731,
+            "average_precision": 0.14637016113048246
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6812437151844646,
+            "average_precision": 0.05877613242638162
+          }
+        }
+      },
+      "deltas": {
+        "e023": {
+          "all": {
+            "roc_auc": -0.005950576298892618,
+            "average_precision": 0.002046894873385885
+          },
+          "product_w": {
+            "roc_auc": -0.01327364009226284,
+            "average_precision": 0.006002728988185144
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.009968470276851549,
+            "average_precision": 0.0015118254033440193
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.01246710477517754,
+            "average_precision": -0.0017231585672837016
+          }
+        },
+        "e024": {
+          "all": {
+            "roc_auc": -0.003089441728028386,
+            "average_precision": 0.005193970686523719
+          },
+          "product_w": {
+            "roc_auc": -0.005826774795005596,
+            "average_precision": 0.007645534708851973
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.005428259277830638,
+            "average_precision": 0.0018208036839588992
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.006204429167629533,
+            "average_precision": 0.0010208768067063584
+          }
+        },
+        "e025": {
+          "all": {
+            "roc_auc": -0.0023197603888808205,
+            "average_precision": 0.010595844811019328
+          },
+          "product_w": {
+            "roc_auc": -0.007031028976910214,
+            "average_precision": 0.010592497207113374
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.00479255802612788,
+            "average_precision": 0.005301438001754061
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.008107605892411662,
+            "average_precision": -0.0010586350176370468
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": 0.0067202576380401835,
+            "average_precision": 0.0033549792511097243
+          },
+          "product_w": {
+            "roc_auc": 0.012069385910358221,
+            "average_precision": -0.003055766489923742
+          },
+          "unseen_batch_peer": {
+            "roc_auc": 0.010604171528554307,
+            "average_precision": 0.0019688089144511423
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": 0.01056392805039541,
+            "average_precision": -0.0003563532570597036
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8536068362552918,
+                "average_precision": 0.4829593746007201
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.7793780566502477,
+                "average_precision": 0.21726428132487574
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.7434126501900402,
+                "average_precision": 0.20067474073623753
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7080280804377639,
+                "average_precision": 0.08010301918761077
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8509088416482306,
+                "average_precision": 0.48805065980419454
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.7712708961611199,
+                "average_precision": 0.21927054683804842
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.740270437458155,
+                "average_precision": 0.20173177858368135
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7018453464400658,
+                "average_precision": 0.07464651477012747
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.851411628217011,
+                "average_precision": 0.49021841906374103
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.776505964859765,
+                "average_precision": 0.22514838418570568
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.7440095136578895,
+                "average_precision": 0.20363038599881983
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7069366200356547,
+                "average_precision": 0.08022184166100392
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8511270033001919,
+                "average_precision": 0.49003615360384367
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.7753637865221481,
+                "average_precision": 0.22064886025284597
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.7430574358614782,
+                "average_precision": 0.20167454660818981
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7063356086820086,
+                "average_precision": 0.07578105579775248
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.002697994607061216,
+                "average_precision": 0.0050912852034744605
+              },
+              "product_w": {
+                "roc_auc": -0.008107160489127851,
+                "average_precision": 0.002006265513172678
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0031422127318851967,
+                "average_precision": 0.0010570378474438202
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.006182733997698087,
+                "average_precision": -0.005456504417483299
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.0021952080382807715,
+                "average_precision": 0.007259044463020947
+              },
+              "product_w": {
+                "roc_auc": -0.002872091790482756,
+                "average_precision": 0.007884102860829939
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.0005968634678492624,
+                "average_precision": 0.002955645262582296
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0010914604021091678,
+                "average_precision": 0.00011882247339314866
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.002479832955099903,
+                "average_precision": 0.00707677900312359
+              },
+              "product_w": {
+                "roc_auc": -0.0040142701280996285,
+                "average_precision": 0.0033845789279702276
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0003552143285620035,
+                "average_precision": 0.0009998058719522807
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0016924717557552649,
+                "average_precision": -0.0043219633898582965
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.0024133696902420843,
+                "average_precision": -0.005273550663371818
+              },
+              "product_w": {
+                "roc_auc": 0.006964982151510979,
+                "average_precision": -0.0065057894460323895
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.002190134935473931,
+                "average_precision": -0.0030128772380738356
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.00558172264405199,
+                "average_precision": 0.0010157185542318536
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8130086478391388,
+                "average_precision": 0.3980001949805244
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7121368100204828,
+                "average_precision": 0.07574484888491542
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7107712674578591,
+                "average_precision": 0.14928272389768876
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.6744633494336502,
+                "average_precision": 0.05471086379012344
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8087605145108261,
+                "average_precision": 0.395062566016078
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7023896721147358,
+                "average_precision": 0.07823851518729165
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7032967673684046,
+                "average_precision": 0.1469368504354229
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.665174965603621,
+                "average_precision": 0.051579686867887345
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.808542041164833,
+                "average_precision": 0.39914834699146323
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7025851726908248,
+                "average_precision": 0.0776611345614163
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7038517083915437,
+                "average_precision": 0.1449042140649325
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.6652578804315084,
+                "average_precision": 0.05195853681953086
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8133404991455597,
+                "average_precision": 0.407845491024099
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7083197387960074,
+                "average_precision": 0.08266135513241239
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7103036005720089,
+                "average_precision": 0.1515128786197728
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.6695310744420625,
+                "average_precision": 0.05179028041335775
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.004248133328312753,
+                "average_precision": -0.002937628964446437
+              },
+              "product_w": {
+                "roc_auc": -0.009747137905746994,
+                "average_precision": 0.0024936663023762268
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.007474500089454494,
+                "average_precision": -0.002345873462265863
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.009288383830029168,
+                "average_precision": -0.0031311769222360925
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.004466606674305873,
+                "average_precision": 0.0011481520109388188
+              },
+              "product_w": {
+                "roc_auc": -0.009551637329658025,
+                "average_precision": 0.001916285676500873
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.006919559066315473,
+                "average_precision": -0.0043785098327562555
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.009205469002141808,
+                "average_precision": -0.002752326970592578
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": 0.0003318513064208828,
+                "average_precision": 0.009845296043574592
+              },
+              "product_w": {
+                "roc_auc": -0.003817071224475388,
+                "average_precision": 0.00691650624749697
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0004676668858502042,
+                "average_precision": 0.0022301547220840434
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.00493227499158766,
+                "average_precision": -0.0029205833767656855
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.009046591309039509,
+                "average_precision": 0.01163477299708221
+              },
+              "product_w": {
+                "roc_auc": 0.015481704010929631,
+                "average_precision": 0.0025065542686198705
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.013926392269919763,
+                "average_precision": 0.008954538017106162
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.013561577840583317,
+                "average_precision": 0.002962920516062985
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8334046012335496,
+                "average_precision": 0.4441721241267954
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7330123365480051,
+                "average_precision": 0.0792047755796438
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.7166635839409463,
+                "average_precision": 0.12272356046205486
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.7015407608049201,
+                "average_precision": 0.060844090334928214
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8248986024606435,
+                "average_precision": 0.4429842568151642
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7135015686450794,
+                "average_precision": 0.0877672194216715
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.7015832072387089,
+                "average_precision": 0.12438097903873006
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.6824375510848215,
+                "average_precision": 0.05978159202411647
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8294644110235103,
+                "average_precision": 0.44654560719077574
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7216765164724323,
+                "average_precision": 0.08867140299111076
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.7077688023583631,
+                "average_precision": 0.126155400934295
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.6873657770634646,
+                "average_precision": 0.06065248813706464
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8301061302346757,
+                "average_precision": 0.45555818795677944
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7207913937398056,
+                "average_precision": 0.09512937931488795
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.7076932672032227,
+                "average_precision": 0.1284247073154666
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.6868034658919085,
+                "average_precision": 0.05865333604326552
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.008505998772906143,
+                "average_precision": -0.00118786731163123
+              },
+              "product_w": {
+                "roc_auc": -0.01951076790292572,
+                "average_precision": 0.0085624438420277
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.015080376702237386,
+                "average_precision": 0.0016574185766752014
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.019103209720098602,
+                "average_precision": -0.0010624983108117464
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.003940190210039329,
+                "average_precision": 0.0023734830639803306
+              },
+              "product_w": {
+                "roc_auc": -0.011335820075572878,
+                "average_precision": 0.009466627411466963
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.008894781582583167,
+                "average_precision": 0.0034318404722401413
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.014174983741455538,
+                "average_precision": -0.0001916021978635718
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.003298470998873926,
+                "average_precision": 0.011386063829984028
+              },
+              "product_w": {
+                "roc_auc": -0.01222094280819952,
+                "average_precision": 0.015924603735244153
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.008970316737723638,
+                "average_precision": 0.005701146853411734
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.014737294913011567,
+                "average_precision": -0.002190754291662697
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.009147717984071546,
+                "average_precision": 0.010200448077634927
+              },
+              "product_w": {
+                "roc_auc": 0.018625645170299077,
+                "average_precision": -0.0021044675182505107
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.015004841547096914,
+                "average_precision": 0.0006118878044963916
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.018540898548542573,
+                "average_precision": -0.0009366537829873789
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8090729176952749,
+                "average_precision": 0.3368525596215671
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7253325304737508,
+                "average_precision": 0.08051811673221342
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.7082306161283274,
+                "average_precision": 0.09732223597268204
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.6964838290729893,
+                "average_precision": 0.06562508156842764
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.799517204916184,
+                "average_precision": 0.3420939538934004
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7079832532839931,
+                "average_precision": 0.08793112161144868
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.6952435311676107,
+                "average_precision": 0.1009705111452919
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.679822537687658,
+                "average_precision": 0.06759836376441129
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8086270004377263,
+                "average_precision": 0.3462597380426455
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7239121641387648,
+                "average_precision": 0.0910967566788858
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.7076967052906745,
+                "average_precision": 0.10242675967620177
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.6952792241908468,
+                "average_precision": 0.07318084622574833
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8080335411082803,
+                "average_precision": 0.34777884497649886
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7220168111823573,
+                "average_precision": 0.08778866085164337
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.7065730740610918,
+                "average_precision": 0.10268959069701133
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.6927470331914952,
+                "average_precision": 0.06718762057061822
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.009555712779090841,
+                "average_precision": 0.005241394271833288
+              },
+              "product_w": {
+                "roc_auc": -0.01734927718975765,
+                "average_precision": 0.007413004879235269
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.012987084960716655,
+                "average_precision": 0.0036482751726098633
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.016661291385331345,
+                "average_precision": 0.0019732821959836527
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.00044591725754861145,
+                "average_precision": 0.009407178421078355
+              },
+              "product_w": {
+                "roc_auc": -0.0014203663349859896,
+                "average_precision": 0.01057863994667238
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0005339108376528623,
+                "average_precision": 0.005104523703519728
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0012046048821425792,
+                "average_precision": 0.0075557646573206905
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.0010393765869946003,
+                "average_precision": 0.01092628535493173
+              },
+              "product_w": {
+                "roc_auc": -0.003315719291393515,
+                "average_precision": 0.007270544119429956
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0016575420672355623,
+                "average_precision": 0.005367354724329296
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.003736795881494115,
+                "average_precision": 0.0015625390021905827
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.008962253449644852,
+                "average_precision": -0.0037222873379799126
+              },
+              "product_w": {
+                "roc_auc": 0.015453924233350125,
+                "average_precision": -0.010721100706477693
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.011863453731133955,
+                "average_precision": -0.003385444151800296
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.01412910038597981,
+                "average_precision": -0.00796650785111376
+              }
+            }
+          }
+        },
+        {
+          "band": 5,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8161646033669799,
+                "average_precision": 0.38802290748675017
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6955974976296843,
+                "average_precision": 0.05659106797976611
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.692331848412804,
+                "average_precision": 0.12779651355378766
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.663106649804075,
+                "average_precision": 0.044851937378485404
+              }
+            },
+            "e023": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8106945382370413,
+                "average_precision": 0.39177122066744474
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6830314649506587,
+                "average_precision": 0.061278126717050865
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.68024946747466,
+                "average_precision": 0.13098216728221154
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.6517318422112268,
+                "average_precision": 0.04574686242319656
+              }
+            },
+            "e024": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8123679871511887,
+                "average_precision": 0.39461285945872693
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6922659043377228,
+                "average_precision": 0.06256035804686502
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.6811484808255269,
+                "average_precision": 0.1304449121362166
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.6585410208843839,
+                "average_precision": 0.04769704164114491
+              }
+            },
+            "e025": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.810845345155752,
+                "average_precision": 0.40058627933271024
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6822574287632421,
+                "average_precision": 0.06605497523549608
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.677600490859466,
+                "average_precision": 0.13785485370705736
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.6459112058116911,
+                "average_precision": 0.04726083507369736
+              }
+            }
+          },
+          "deltas": {
+            "e023": {
+              "all": {
+                "roc_auc": -0.005470065129938639,
+                "average_precision": 0.0037483131806945735
+              },
+              "product_w": {
+                "roc_auc": -0.012566032679025563,
+                "average_precision": 0.004687058737284755
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.012082380938144066,
+                "average_precision": 0.0031856537284238873
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.011374807592848146,
+                "average_precision": 0.0008949250447111562
+              }
+            },
+            "e024": {
+              "all": {
+                "roc_auc": -0.003796616215791193,
+                "average_precision": 0.00658995197197676
+              },
+              "product_w": {
+                "roc_auc": -0.003331593291961421,
+                "average_precision": 0.005969290067098912
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.011183367587277115,
+                "average_precision": 0.0026483985824289347
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.004565628919691034,
+                "average_precision": 0.0028451042626595063
+              }
+            },
+            "e025": {
+              "all": {
+                "roc_auc": -0.005319258211227917,
+                "average_precision": 0.01256337184596007
+              },
+              "product_w": {
+                "roc_auc": -0.013340068866442123,
+                "average_precision": 0.009463907255729972
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.014731357553337987,
+                "average_precision": 0.010058340153269701
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.01719544399238382,
+                "average_precision": 0.0024088976952119576
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.003947423134501915,
+                "average_precision": 0.0022251066932887364
+              },
+              "product_w": {
+                "roc_auc": 0.002557557104544861,
+                "average_precision": -0.0011924415486536943
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.008534390972083195,
+                "average_precision": 0.0042242878424168795
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0012550074798446387,
+                "average_precision": -0.001331131612158705
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e023": {
+          "overall_auc": [
+            -0.007460027592260362,
+            -0.004445894766831576
+          ],
+          "w_auc": [
+            -0.016042078754848022,
+            -0.010621123961148962
+          ],
+          "w_ap": [
+            0.0034297655405886576,
+            0.008857788408338101
+          ]
+        },
+        "e024": {
+          "overall_auc": [
+            -0.004351633048219047,
+            -0.0019749437442464937
+          ],
+          "w_auc": [
+            -0.00813450533403858,
+            -0.0035819374446547235
+          ],
+          "w_ap": [
+            0.005053153938046206,
+            0.010150492825030047
+          ]
+        },
+        "e025": {
+          "overall_auc": [
+            -0.0036779045727918873,
+            -0.0009927705828490958
+          ],
+          "w_auc": [
+            -0.009671092884946839,
+            -0.004598393195532963
+          ],
+          "w_ap": [
+            0.007270943641688444,
+            0.01442917074453048
+          ]
+        },
+        "interaction": {
+          "overall_auc": [
+            0.004948750383468226,
+            0.008554075672421163
+          ],
+          "w_auc": [
+            0.00892923676298111,
+            0.015328419737266449
+          ],
+          "w_ap": [
+            -0.0064070704878663245,
+            0.00031993364004973576
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 377517,
+          "d15_anchor_agreement": 267796
+        },
+        "product_w": {
+          "d15_origin_day": 328058,
+          "d15_anchor_agreement": 264212
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 213377,
+          "d15_anchor_agreement": 211242
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 210412,
+          "d15_anchor_agreement": 208366
+        }
+      },
+      "features_sha256": "4bddf5c317c711ff0a35a5fa3b70ac4e1617bc1c52144a28dcd7bc25a9df0dca",
+      "checkpoints": {
+        "e023": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "9815832ffcb090ac2bf3d7ee9e54c9cf569061d3cfc857f245c8607345138b8e",
+          "model_sha256": "7d1cca9e35c9159cca3def4c9243e1d1f42f4baec5d7ec60df30d1cba5c6384b"
+        },
+        "e024": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "f144fd40f4aeb77e7462c7ce5dfcb7e075f2e94497e748973b4d1a7dd337e499",
+          "model_sha256": "d50e7858261d93c3f2c32b3d29f55265e520810b2bf6d40fc5013b267762ba7e"
+        },
+        "e025": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "07a2cad366489b3c4f0ba0b1795f2f289cfa6df1bfac4845b7a9c22cd3202979",
+          "model_sha256": "1c5735b0c40552288e15c61a27b3401bfb178c7caf4f7543b35e43c740e696ef"
+        }
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "case": {
+        "name": "earlier0",
+        "start": 6134332,
+        "end": 8553532,
+        "windows": 1,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8336692072965561,
+            "average_precision": 0.4766507841173951
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.7491355495210041,
+            "average_precision": 0.15932381603174084
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6894819699559613,
+            "average_precision": 0.2171499686019233
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6445848821158412,
+            "average_precision": 0.08577685264306215
+          }
+        },
+        "e026": {
+          "all": {
+            "rows": 90950,
+            "positives": 3352,
+            "positive_rate": 0.03685541506322155,
+            "roc_auc": 0.8371490211222552,
+            "average_precision": 0.4805478066986129
+          },
+          "product_w": {
+            "rows": 73692,
+            "positives": 1574,
+            "positive_rate": 0.021359170601964936,
+            "roc_auc": 0.7526258849457966,
+            "average_precision": 0.165438709154796
+          },
+          "unseen_batch_peer": {
+            "rows": 34686,
+            "positives": 1497,
+            "positive_rate": 0.043158623075592456,
+            "roc_auc": 0.6935254702964035,
+            "average_precision": 0.23196009771518405
+          },
+          "unseen_batch_peer_w": {
+            "rows": 31310,
+            "positives": 1125,
+            "positive_rate": 0.03593101245608432,
+            "roc_auc": 0.6446343253639594,
+            "average_precision": 0.08942529426506877
+          }
+        }
+      },
+      "deltas": {
+        "e026": {
+          "all": {
+            "roc_auc": 0.003479813825699063,
+            "average_precision": 0.003897022581217824
+          },
+          "product_w": {
+            "roc_auc": 0.00349033542479249,
+            "average_precision": 0.0061148931230551595
+          },
+          "unseen_batch_peer": {
+            "roc_auc": 0.004043500340442208,
+            "average_precision": 0.014810129113260767
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": 4.944324811817502e-05,
+            "average_precision": 0.003648441622006629
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8336692072965561,
+                "average_precision": 0.4766507841173951
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7491355495210041,
+                "average_precision": 0.15932381603174084
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6894819699559613,
+                "average_precision": 0.2171499686019233
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6445848821158412,
+                "average_precision": 0.08577685264306215
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8371490211222552,
+                "average_precision": 0.4805478066986129
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7526258849457966,
+                "average_precision": 0.165438709154796
+              },
+              "unseen_batch_peer": {
+                "rows": 34686,
+                "positives": 1497,
+                "positive_rate": 0.043158623075592456,
+                "roc_auc": 0.6935254702964035,
+                "average_precision": 0.23196009771518405
+              },
+              "unseen_batch_peer_w": {
+                "rows": 31310,
+                "positives": 1125,
+                "positive_rate": 0.03593101245608432,
+                "roc_auc": 0.6446343253639594,
+                "average_precision": 0.08942529426506877
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": 0.003479813825699063,
+                "average_precision": 0.003897022581217824
+              },
+              "product_w": {
+                "roc_auc": 0.00349033542479249,
+                "average_precision": 0.0061148931230551595
+              },
+              "unseen_batch_peer": {
+                "roc_auc": 0.004043500340442208,
+                "average_precision": 0.014810129113260767
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 4.944324811817502e-05,
+                "average_precision": 0.003648441622006629
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e026": {
+          "overall_auc": [
+            -0.0011832922498250936,
+            0.007880333975375948
+          ],
+          "w_auc": [
+            -0.0016580517793047978,
+            0.008302473799449327
+          ],
+          "w_ap": [
+            3.606237904568711e-05,
+            0.011313962344357874
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 82362,
+          "d15_anchor_agreement": 53418
+        },
+        "product_w": {
+          "d15_origin_day": 71683,
+          "d15_anchor_agreement": 52781
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 30795,
+          "d15_anchor_agreement": 30288
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 30410,
+          "d15_anchor_agreement": 29918
+        }
+      },
+      "features_sha256": "814a4f9de216d759d06931f2e4169add31cab1db5213d376745ab9ef0278db63",
+      "checkpoints": {
+        "e026": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "fca5202b3d504d19b373861dda47689234d6c52d44b4c604a854d17cc891d8ca",
+          "model_sha256": "d2a4585607e199950d3555ab7200ef01ff370726d734f626dd8b4af954e4dee2"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "w0_112",
+        "start": 6134332,
+        "end": 15811132,
+        "windows": 4,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8377538413131114,
+            "average_precision": 0.46255939534516416
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7465675769906271,
+            "average_precision": 0.12400730352277839
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6962728382746818,
+            "average_precision": 0.15407669228520246
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.6674574366626709,
+            "average_precision": 0.06464472040383976
+          }
+        },
+        "e026": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8374017738171662,
+            "average_precision": 0.4670466099445463
+          },
+          "product_w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7419016676392746,
+            "average_precision": 0.12165492196955215
+          },
+          "unseen_batch_peer": {
+            "rows": 159284,
+            "positives": 5296,
+            "positive_rate": 0.03324878832776676,
+            "roc_auc": 0.6942225855751933,
+            "average_precision": 0.16887957041518797
+          },
+          "unseen_batch_peer_w": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.660633996285218,
+            "average_precision": 0.0648296185493888
+          }
+        }
+      },
+      "deltas": {
+        "e026": {
+          "all": {
+            "roc_auc": -0.00035206749594518527,
+            "average_precision": 0.004487214599382117
+          },
+          "product_w": {
+            "roc_auc": -0.004665909351352582,
+            "average_precision": -0.002352381553226243
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.002050252699488442,
+            "average_precision": 0.014802878129985514
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.006823440377452861,
+            "average_precision": 0.00018489814554904782
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8363379179655642,
+                "average_precision": 0.47745036609808666
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7560968746935393,
+                "average_precision": 0.16141398356552275
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.7022583722219683,
+                "average_precision": 0.2066190190155726
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.6617594105142626,
+                "average_precision": 0.07765283259148914
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.836094884673591,
+                "average_precision": 0.48189671420920227
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7510849083880001,
+                "average_precision": 0.16766124375545968
+              },
+              "unseen_batch_peer": {
+                "rows": 39171,
+                "positives": 1532,
+                "positive_rate": 0.03911056649051594,
+                "roc_auc": 0.6993519651475328,
+                "average_precision": 0.22403975477059376
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35673,
+                "positives": 1157,
+                "positive_rate": 0.03243349311804446,
+                "roc_auc": 0.6540850920490521,
+                "average_precision": 0.08383101128557348
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.00024303329197317147,
+                "average_precision": 0.004446348111115606
+              },
+              "product_w": {
+                "roc_auc": -0.005011966305539128,
+                "average_precision": 0.006247260189936932
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0029064070744354575,
+                "average_precision": 0.01742073575502115
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0076743184652104945,
+                "average_precision": 0.006178178694084338
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8579410424780095,
+                "average_precision": 0.5172841734451443
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7621681167471059,
+                "average_precision": 0.13053336415067038
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.7120053485453405,
+                "average_precision": 0.15569130268255524
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6838423852044179,
+                "average_precision": 0.06798194606476732
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8567053558209138,
+                "average_precision": 0.5227518720058192
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7559495997062321,
+                "average_precision": 0.12024524341826362
+              },
+              "unseen_batch_peer": {
+                "rows": 39891,
+                "positives": 1356,
+                "positive_rate": 0.03399262991652252,
+                "roc_auc": 0.709637371381723,
+                "average_precision": 0.17606324793522307
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36722,
+                "positives": 1061,
+                "positive_rate": 0.028892761832144218,
+                "roc_auc": 0.6746181797115001,
+                "average_precision": 0.06578368563199269
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.0012356866570957248,
+                "average_precision": 0.005467698560674861
+              },
+              "product_w": {
+                "roc_auc": -0.006218517040873839,
+                "average_precision": -0.010288120732406758
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.002367977163617474,
+                "average_precision": 0.020371945252667834
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.009224205492917803,
+                "average_precision": -0.002198260432774629
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8270032627262873,
+                "average_precision": 0.40192579320956
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7460584742152465,
+                "average_precision": 0.12367074400087137
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6955024193107703,
+                "average_precision": 0.10999533503327183
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6771836855195259,
+                "average_precision": 0.07711623272553128
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8261973761020086,
+                "average_precision": 0.4088259603176868
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7408483858639925,
+                "average_precision": 0.11909310108952668
+              },
+              "unseen_batch_peer": {
+                "rows": 38871,
+                "positives": 1227,
+                "positive_rate": 0.03156594890792622,
+                "roc_auc": 0.6930673039759868,
+                "average_precision": 0.12081960770948526
+              },
+              "unseen_batch_peer_w": {
+                "rows": 35664,
+                "positives": 1026,
+                "positive_rate": 0.02876850605652759,
+                "roc_auc": 0.6713242799629519,
+                "average_precision": 0.07833141062939453
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.0008058866242787177,
+                "average_precision": 0.006900167108126798
+              },
+              "product_w": {
+                "roc_auc": -0.0052100883512540275,
+                "average_precision": -0.004577642911344687
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0024351153347834664,
+                "average_precision": 0.010824272676213428
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.005859405556574049,
+                "average_precision": 0.001215177903863246
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8246949772767908,
+                "average_precision": 0.43394580470324867
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7161162184892562,
+                "average_precision": 0.08123359496100667
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.6697114528284427,
+                "average_precision": 0.1361601675071783
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.6402240560092761,
+                "average_precision": 0.0451107525128409
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8255612053667899,
+                "average_precision": 0.4348365054937324
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7141423474180987,
+                "average_precision": 0.08116748089868567
+              },
+              "unseen_batch_peer": {
+                "rows": 41351,
+                "positives": 1181,
+                "positive_rate": 0.0285603733887935,
+                "roc_auc": 0.669471111029606,
+                "average_precision": 0.1470068603461962
+              },
+              "unseen_batch_peer_w": {
+                "rows": 36164,
+                "positives": 900,
+                "positive_rate": 0.024886627585444087,
+                "roc_auc": 0.6356175640250051,
+                "average_precision": 0.04447927354830932
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": 0.0008662280899991437,
+                "average_precision": 0.0008907007904837005
+              },
+              "product_w": {
+                "roc_auc": -0.0019738710711575402,
+                "average_precision": -6.611406232100159e-05
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.00024034179883669626,
+                "average_precision": 0.010846692839017902
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.004606491984270988,
+                "average_precision": -0.0006314789645315774
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e026": {
+          "overall_auc": [
+            -0.0021739945316720357,
+            0.001647933426037254
+          ],
+          "w_auc": [
+            -0.0074016264465189135,
+            -0.001821971171864767
+          ],
+          "w_ap": [
+            -0.005863043100642721,
+            0.0011043619216646627
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 298983,
+          "d15_anchor_agreement": 212165
+        },
+        "product_w": {
+          "d15_origin_day": 259378,
+          "d15_anchor_agreement": 209045
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 142202,
+          "d15_anchor_agreement": 140439
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 140037,
+          "d15_anchor_agreement": 138349
+        }
+      },
+      "features_sha256": "a593268b0d4256088035e646cb77101d5437855e1ce2a88e901804b8c155319f",
+      "checkpoints": {
+        "e026": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "a29e9c49fd7116e3d0a2428af38efa4d528078844081b1a492899fe566747c3b",
+          "model_sha256": "07e58380a2a9385e4b20a614a87053c38b0dcdc296831306d39fd139dd712180"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "wm1_140",
+        "start": 3715132,
+        "end": 15811132,
+        "windows": 5,
+        "train_rows": 47417,
+        "train_positives": 1312
+      },
+      "metrics": {
+        "e014": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8265259909902982,
+            "average_precision": 0.41537176721653357
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7307776072867254,
+            "average_precision": 0.10452083050518465
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.715762898351201,
+            "average_precision": 0.1410687231287284
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6893513210768762,
+            "average_precision": 0.059834767444018666
+          }
+        },
+        "e026": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8241301451866456,
+            "average_precision": 0.41301200902060486
+          },
+          "product_w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7291976289721974,
+            "average_precision": 0.10871147041108979
+          },
+          "unseen_batch_peer": {
+            "rows": 234199,
+            "positives": 7319,
+            "positive_rate": 0.03125120090179719,
+            "roc_auc": 0.7120365583202017,
+            "average_precision": 0.13614141912413727
+          },
+          "unseen_batch_peer_w": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.6872199608949114,
+            "average_precision": 0.059965662640191035
+          }
+        }
+      },
+      "deltas": {
+        "e026": {
+          "all": {
+            "roc_auc": -0.0023958458036525965,
+            "average_precision": -0.0023597581959287073
+          },
+          "product_w": {
+            "roc_auc": -0.0015799783145279411,
+            "average_precision": 0.004190639905905139
+          },
+          "unseen_batch_peer": {
+            "roc_auc": -0.0037263400309992534,
+            "average_precision": -0.0049273040045911265
+          },
+          "unseen_batch_peer_w": {
+            "roc_auc": -0.002131360181964803,
+            "average_precision": 0.00013089519617236894
+          }
+        }
+      },
+      "segments": [
+        {
+          "band": 1,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8536068362552918,
+                "average_precision": 0.4829593746007201
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.7793780566502477,
+                "average_precision": 0.21726428132487574
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.7434126501900402,
+                "average_precision": 0.20067474073623753
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7080280804377639,
+                "average_precision": 0.08010301918761077
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8489883221012047,
+                "average_precision": 0.4826559623489575
+              },
+              "product_w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.7764010580228723,
+                "average_precision": 0.22263815427704106
+              },
+              "unseen_batch_peer": {
+                "rows": 41858,
+                "positives": 1605,
+                "positive_rate": 0.03834392469778776,
+                "roc_auc": 0.7416386526559077,
+                "average_precision": 0.1951936047726266
+              },
+              "unseen_batch_peer_w": {
+                "rows": 38772,
+                "positives": 1135,
+                "positive_rate": 0.029273702672031363,
+                "roc_auc": 0.7103140491495445,
+                "average_precision": 0.08114076248768824
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.004618514154087094,
+                "average_precision": -0.00030341225176255815
+              },
+              "product_w": {
+                "roc_auc": -0.002976998627375438,
+                "average_precision": 0.005373872952165321
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0017739975341325431,
+                "average_precision": -0.005481135963610939
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": 0.0022859687117806615,
+                "average_precision": 0.0010377433000774705
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8130086478391388,
+                "average_precision": 0.3980001949805244
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7121368100204828,
+                "average_precision": 0.07574484888491542
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7107712674578591,
+                "average_precision": 0.14928272389768876
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.6744633494336502,
+                "average_precision": 0.05471086379012344
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8100807695449286,
+                "average_precision": 0.3896753010877217
+              },
+              "product_w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7088834679490583,
+                "average_precision": 0.07285391467451127
+              },
+              "unseen_batch_peer": {
+                "rows": 50443,
+                "positives": 1674,
+                "positive_rate": 0.03318597228555003,
+                "roc_auc": 0.7049446500684364,
+                "average_precision": 0.13568035391206548
+              },
+              "unseen_batch_peer_w": {
+                "rows": 46737,
+                "positives": 1293,
+                "positive_rate": 0.02766544707619231,
+                "roc_auc": 0.6693191923387789,
+                "average_precision": 0.051794328797745794
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.002927878294210262,
+                "average_precision": -0.00832489389280272
+              },
+              "product_w": {
+                "roc_auc": -0.00325334207142447,
+                "average_precision": -0.0028909342104041502
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.005826617389422695,
+                "average_precision": -0.01360236998562328
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.00514415709487126,
+                "average_precision": -0.0029165349923776437
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8334046012335496,
+                "average_precision": 0.4441721241267954
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7330123365480051,
+                "average_precision": 0.0792047755796438
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.7166635839409463,
+                "average_precision": 0.12272356046205486
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.7015407608049201,
+                "average_precision": 0.060844090334928214
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8309711253533996,
+                "average_precision": 0.438249593073267
+              },
+              "product_w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7295256659476673,
+                "average_precision": 0.08557350620907411
+              },
+              "unseen_batch_peer": {
+                "rows": 48454,
+                "positives": 1461,
+                "positive_rate": 0.030152309406860114,
+                "roc_auc": 0.713233259594068,
+                "average_precision": 0.11975080957260416
+              },
+              "unseen_batch_peer_w": {
+                "rows": 45078,
+                "positives": 1163,
+                "positive_rate": 0.025799724921247616,
+                "roc_auc": 0.6971639009111343,
+                "average_precision": 0.06048201267264444
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.002433475880150082,
+                "average_precision": -0.005922531053528413
+              },
+              "product_w": {
+                "roc_auc": -0.0034866706003378045,
+                "average_precision": 0.006368730629430316
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.0034303243468782885,
+                "average_precision": -0.0029727508894507038
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.004376859893785778,
+                "average_precision": -0.0003620776622837718
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8090729176952749,
+                "average_precision": 0.3368525596215671
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7253325304737508,
+                "average_precision": 0.08051811673221342
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.7082306161283274,
+                "average_precision": 0.09732223597268204
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.6964838290729893,
+                "average_precision": 0.06562508156842764
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8088703912665948,
+                "average_precision": 0.3373815888658204
+              },
+              "product_w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7266595533964398,
+                "average_precision": 0.08429290685719142
+              },
+              "unseen_batch_peer": {
+                "rows": 46119,
+                "positives": 1317,
+                "positive_rate": 0.02855656020295323,
+                "roc_auc": 0.7080934395318139,
+                "average_precision": 0.09715748456933335
+              },
+              "unseen_batch_peer_w": {
+                "rows": 42748,
+                "positives": 1108,
+                "positive_rate": 0.02591934125573126,
+                "roc_auc": 0.6959441334873091,
+                "average_precision": 0.06758203719644026
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.0002025264286801276,
+                "average_precision": 0.0005290292442532984
+              },
+              "product_w": {
+                "roc_auc": 0.0013270229226890473,
+                "average_precision": 0.0037747901249780003
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.00013717659651346636,
+                "average_precision": -0.00016475140334869243
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.0005396955856802332,
+                "average_precision": 0.0019569556280126243
+              }
+            }
+          }
+        },
+        {
+          "band": 5,
+          "metrics": {
+            "e014": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8161646033669799,
+                "average_precision": 0.38802290748675017
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6955974976296843,
+                "average_precision": 0.05659106797976611
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.692331848412804,
+                "average_precision": 0.12779651355378766
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.663106649804075,
+                "average_precision": 0.044851937378485404
+              }
+            },
+            "e026": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8154083540681447,
+                "average_precision": 0.39071991830956665
+              },
+              "product_w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.6968459837607409,
+                "average_precision": 0.06269126098412992
+              },
+              "unseen_batch_peer": {
+                "rows": 47325,
+                "positives": 1262,
+                "positive_rate": 0.02666666666666667,
+                "roc_auc": 0.6861796768175935,
+                "average_precision": 0.1277974673098949
+              },
+              "unseen_batch_peer_w": {
+                "rows": 41961,
+                "positives": 967,
+                "positive_rate": 0.02304520864612378,
+                "roc_auc": 0.6609236431250135,
+                "average_precision": 0.04782579723672288
+              }
+            }
+          },
+          "deltas": {
+            "e026": {
+              "all": {
+                "roc_auc": -0.000756249298835221,
+                "average_precision": 0.0026970108228164813
+              },
+              "product_w": {
+                "roc_auc": 0.0012484861310566586,
+                "average_precision": 0.006100193004363805
+              },
+              "unseen_batch_peer": {
+                "roc_auc": -0.006152171595210532,
+                "average_precision": 9.53756107258119e-07
+              },
+              "unseen_batch_peer_w": {
+                "roc_auc": -0.002183006679061461,
+                "average_precision": 0.0029738598582374765
+              }
+            }
+          }
+        }
+      ],
+      "conditional_day_ci_95": {
+        "e026": {
+          "overall_auc": [
+            -0.003547659211148341,
+            -0.0011460439092545517
+          ],
+          "w_auc": [
+            -0.0036366580423143223,
+            0.000717016329203976
+          ],
+          "w_ap": [
+            0.0014670770732253097,
+            0.007005857435641207
+          ]
+        }
+      },
+      "coverage": {
+        "all": {
+          "d15_origin_day": 377517,
+          "d15_anchor_agreement": 267796
+        },
+        "product_w": {
+          "d15_origin_day": 328058,
+          "d15_anchor_agreement": 264212
+        },
+        "unseen_batch_peer": {
+          "d15_origin_day": 213377,
+          "d15_anchor_agreement": 211242
+        },
+        "unseen_batch_peer_w": {
+          "d15_origin_day": 210412,
+          "d15_anchor_agreement": 208366
+        }
+      },
+      "features_sha256": "4bddf5c317c711ff0a35a5fa3b70ac4e1617bc1c52144a28dcd7bc25a9df0dca",
+      "checkpoints": {
+        "e026": {
+          "manifest_sha256": "cca13481eee7fa4de3c646bacc938a49062945b48e4076ae40d68911ba2d326b",
+          "predictions_sha256": "2e0c365f5efc503bc6ed6cf897badb00c6c035beee33de1e000a572ef8d024a9",
+          "model_sha256": "0b0b38123da999457598d32b0aa12fa86ea928e0cf2021191e5d894846632e64"
+        }
+      }
+    }
+  ],
+  "selected_candidate": null,
+  "confirmation": null
+}

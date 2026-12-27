@@ -1,0 +1,358 @@
+{
+  "base_report_sha256": "1e2ed1cf8c91c6e07842f878a0e64d6fd29df02a6c26f356d52845914c461c96",
+  "diagnostic_source_sha256": "b0439a719d12da87805b292cd345a9ad42ea6f6a5810b5b082cfd95b3d14fcb1",
+  "replicates": 2000,
+  "seed": 2026,
+  "resampling_unit": "24-hour relative bucket within each window; conditional on predictions",
+  "comparison": "gap30_minus_matched_recent",
+  "windows": [
+    {
+      "window": "w1",
+      "gap_minus_matched_roc_auc": -0.030469454348004077,
+      "day_resample_ci_95": [
+        -0.03899305929034342,
+        -0.022757087692153177
+      ],
+      "proxy_pair_breakdown": [
+        {
+          "positive_group": "seen",
+          "negative_group": "seen",
+          "pairs": 113290975,
+          "opportunity_share": 0.39001110528905175,
+          "auc_delta_within_pair_type": -0.04692779367465061,
+          "contribution_to_overall_auc_delta": -0.018302360679827056
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "unseen_complete",
+          "pairs": 9250650,
+          "opportunity_share": 0.03184592798448567,
+          "auc_delta_within_pair_type": -0.03502521444439039,
+          "contribution_to_overall_auc_delta": -0.0011154104568372237
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "incomplete",
+          "pairs": 17866055,
+          "opportunity_share": 0.061504986233060395,
+          "auc_delta_within_pair_type": -0.09364904563430483,
+          "contribution_to_overall_auc_delta": -0.005759883262477164
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "seen",
+          "pairs": 16674280,
+          "opportunity_share": 0.057402227959456875,
+          "auc_delta_within_pair_type": -0.07991451504952538,
+          "contribution_to_overall_auc_delta": -0.004587271210142302
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "unseen_complete",
+          "pairs": 1361520,
+          "opportunity_share": 0.004687115810179493,
+          "auc_delta_within_pair_type": -0.07150611081732182,
+          "contribution_to_overall_auc_delta": -0.000335157422536316
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "incomplete",
+          "pairs": 2629544,
+          "opportunity_share": 0.009052365926290195,
+          "auc_delta_within_pair_type": -0.11987534720848939,
+          "contribution_to_overall_auc_delta": -0.0010851555084723356
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "seen",
+          "pairs": 104415955,
+          "opportunity_share": 0.3594583065364376,
+          "auc_delta_within_pair_type": 0.0017750065112175624,
+          "contribution_to_overall_auc_delta": 0.0006380408346134153
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "unseen_complete",
+          "pairs": 8525970,
+          "opportunity_share": 0.029351172795196587,
+          "auc_delta_within_pair_type": 0.004546227584661921,
+          "contribution_to_overall_auc_delta": 0.00013343711140370126
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "incomplete",
+          "pairs": 16466459,
+          "opportunity_share": 0.05668679146584142,
+          "auc_delta_within_pair_type": -0.0009824820260385064,
+          "contribution_to_overall_auc_delta": -5.56937537289822e-05
+        }
+      ],
+      "identity_pair_breakdown": [
+        {
+          "positive_group": "present",
+          "negative_group": "present",
+          "pairs": 30761836,
+          "opportunity_share": 0.10589950045959567,
+          "auc_delta_within_pair_type": -0.008293685721489445,
+          "contribution_to_overall_auc_delta": -0.0008782971748746137
+        },
+        {
+          "positive_group": "present",
+          "negative_group": "missing",
+          "pairs": 137060756,
+          "opportunity_share": 0.47184002908716277,
+          "auc_delta_within_pair_type": -0.005867084229420127,
+          "contribution_to_overall_auc_delta": -0.0027683251934664268
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "present",
+          "pairs": 22483328,
+          "opportunity_share": 0.07740023072320001,
+          "auc_delta_within_pair_type": -0.08409022009553034,
+          "contribution_to_overall_auc_delta": -0.006508602436958719
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "missing",
+          "pairs": 100175488,
+          "opportunity_share": 0.34486023973004154,
+          "auc_delta_within_pair_type": -0.05890568758696738,
+          "contribution_to_overall_auc_delta": -0.020314229542704502
+        }
+      ]
+    },
+    {
+      "window": "w2",
+      "gap_minus_matched_roc_auc": -0.03892297550816215,
+      "day_resample_ci_95": [
+        -0.04803178547380766,
+        -0.030594248727909088
+      ],
+      "proxy_pair_breakdown": [
+        {
+          "positive_group": "seen",
+          "negative_group": "seen",
+          "pairs": 97686568,
+          "opportunity_share": 0.4927058760536037,
+          "auc_delta_within_pair_type": -0.058590926236655176,
+          "contribution_to_overall_auc_delta": -0.028868093640223264
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "unseen_complete",
+          "pairs": 6058520,
+          "opportunity_share": 0.030557613654604788,
+          "auc_delta_within_pair_type": -0.04917339548272515,
+          "contribution_to_overall_auc_delta": -0.0015026216212462036
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "incomplete",
+          "pairs": 11139120,
+          "opportunity_share": 0.0561828508302822,
+          "auc_delta_within_pair_type": -0.0863576296870848,
+          "contribution_to_overall_auc_delta": -0.004851817826766235
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "seen",
+          "pairs": 9781443,
+          "opportunity_share": 0.04933507790327315,
+          "auc_delta_within_pair_type": -0.036997199697427055,
+          "contribution_to_overall_auc_delta": -0.0018252597292755177
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "unseen_complete",
+          "pairs": 606645,
+          "opportunity_share": 0.003059761053111605,
+          "auc_delta_within_pair_type": -0.025710258882872192,
+          "contribution_to_overall_auc_delta": -7.866724879522902e-05
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "incomplete",
+          "pairs": 1115370,
+          "opportunity_share": 0.005625638859314906,
+          "auc_delta_within_pair_type": -0.046557644548445805,
+          "contribution_to_overall_auc_delta": -0.00026191649436990754
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "seen",
+          "pairs": 61118036,
+          "opportunity_share": 0.30826362402306623,
+          "auc_delta_within_pair_type": -0.004005920609098107,
+          "contribution_to_overall_auc_delta": -0.0012348796045092711
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "unseen_complete",
+          "pairs": 3790540,
+          "opportunity_share": 0.019118506972383625,
+          "auc_delta_within_pair_type": -5.0388598985896466e-05,
+          "contribution_to_overall_auc_delta": -9.63354781040504e-07
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "incomplete",
+          "pairs": 6969240,
+          "opportunity_share": 0.035151050650359804,
+          "auc_delta_within_pair_type": -0.00849920507831557,
+          "contribution_to_overall_auc_delta": -0.00029875598819566586
+        }
+      ],
+      "identity_pair_breakdown": [
+        {
+          "positive_group": "present",
+          "negative_group": "present",
+          "pairs": 15753072,
+          "opportunity_share": 0.07945443574489683,
+          "auc_delta_within_pair_type": -0.0033461092541188157,
+          "contribution_to_overall_auc_delta": -0.0002658632227267881
+        },
+        {
+          "positive_group": "present",
+          "negative_group": "missing",
+          "pairs": 80259450,
+          "opportunity_share": 0.4048079836711062,
+          "auc_delta_within_pair_type": -0.0050706801504371134,
+          "contribution_to_overall_auc_delta": -0.0020526518075395495
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "present",
+          "pairs": 16776960,
+          "opportunity_share": 0.0846186629702895,
+          "auc_delta_within_pair_type": -0.080298099298085,
+          "contribution_to_overall_auc_delta": -0.0067947178016594945
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "missing",
+          "pairs": 85476000,
+          "opportunity_share": 0.43111891761370746,
+          "auc_delta_within_pair_type": -0.06914505826196828,
+          "contribution_to_overall_auc_delta": -0.0298097426762365
+        }
+      ]
+    },
+    {
+      "window": "w3",
+      "gap_minus_matched_roc_auc": -0.023096538123047017,
+      "day_resample_ci_95": [
+        -0.03063714019103657,
+        -0.01602109955493576
+      ],
+      "proxy_pair_breakdown": [
+        {
+          "positive_group": "seen",
+          "negative_group": "seen",
+          "pairs": 95172778,
+          "opportunity_share": 0.4528026940712221,
+          "auc_delta_within_pair_type": -0.03402051057078527,
+          "contribution_to_overall_auc_delta": -0.01540457884013006
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "unseen_complete",
+          "pairs": 4941830,
+          "opportunity_share": 0.02351170139892299,
+          "auc_delta_within_pair_type": -0.03045491245146029,
+          "contribution_to_overall_auc_delta": -0.0007160468076890761
+        },
+        {
+          "positive_group": "seen",
+          "negative_group": "incomplete",
+          "pairs": 13010002,
+          "opportunity_share": 0.061897572806711466,
+          "auc_delta_within_pair_type": -0.05084926197551699,
+          "contribution_to_overall_auc_delta": -0.0031474458952971077
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "seen",
+          "pairs": 7585774,
+          "opportunity_share": 0.036090770659394124,
+          "auc_delta_within_pair_type": -0.06132057190208936,
+          "contribution_to_overall_auc_delta": -0.0022131066972211942
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "unseen_complete",
+          "pairs": 393890,
+          "opportunity_share": 0.0018740070103629176,
+          "auc_delta_within_pair_type": -0.06021224199649648,
+          "contribution_to_overall_auc_delta": -0.00011283816361110289
+        },
+        {
+          "positive_group": "unseen_complete",
+          "negative_group": "incomplete",
+          "pairs": 1036966,
+          "opportunity_share": 0.00493356407501585,
+          "auc_delta_within_pair_type": -0.08415126436160877,
+          "contribution_to_overall_auc_delta": -0.00041516565472159465
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "seen",
+          "pairs": 74072852,
+          "opportunity_share": 0.35241576055643675,
+          "auc_delta_within_pair_type": -0.0026190027083066816,
+          "contribution_to_overall_auc_delta": -0.0009229778313472668
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "unseen_complete",
+          "pairs": 3846220,
+          "opportunity_share": 0.01829912727766143,
+          "auc_delta_within_pair_type": -0.001201179339715357,
+          "contribution_to_overall_auc_delta": -2.1980533620748635e-05
+        },
+        {
+          "positive_group": "incomplete",
+          "negative_group": "incomplete",
+          "pairs": 10125668,
+          "opportunity_share": 0.04817480214427242,
+          "auc_delta_within_pair_type": -0.0029558543693117335,
+          "contribution_to_overall_auc_delta": -0.0001423976994088759
+        }
+      ],
+      "identity_pair_breakdown": [
+        {
+          "positive_group": "present",
+          "negative_group": "present",
+          "pairs": 24693217,
+          "opportunity_share": 0.11748270269977093,
+          "auc_delta_within_pair_type": -0.01380375023635033,
+          "contribution_to_overall_auc_delta": -0.0016217018851590386
+        },
+        {
+          "positive_group": "present",
+          "negative_group": "missing",
+          "pairs": 95250693,
+          "opportunity_share": 0.45317338958573733,
+          "auc_delta_within_pair_type": -0.012670962929372073,
+          "contribution_to_overall_auc_delta": -0.005742143220018766
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "present",
+          "pairs": 18578409,
+          "opportunity_share": 0.08839033412219026,
+          "auc_delta_within_pair_type": -0.04072689970384439,
+          "contribution_to_overall_auc_delta": -0.0035998642725837376
+        },
+        {
+          "positive_group": "missing",
+          "negative_group": "missing",
+          "pairs": 71663661,
+          "opportunity_share": 0.34095357359230144,
+          "auc_delta_within_pair_type": -0.03558498776667299,
+          "contribution_to_overall_auc_delta": -0.012132828745285484
+        }
+      ]
+    }
+  ]
+}

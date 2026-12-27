@@ -1,0 +1,1173 @@
+{
+  "question": {
+    "observation": "持有门店周总量时，全网日节奏解释五个已评分窗周内形状改善的主要份额。",
+    "competing_explanations": "基线的全网日份额误差可能有可学习的日历结构，也可能随窗口变化而缺乏可迁移性。",
+    "baseline": "Kaggle 私榜 0.62908 的混合方案，100 轮门店日总量和 200 轮店内商品份额。",
+    "change": "每个起点用此前六个完整预测窗的实际与预测全网周内日份额的对数差训练一个 Ridge。特征为星期几、月内位置、基线门店周销量加权的 SNAP 覆盖，以及节日类型、相邻日和周末的交互。对齐基线全网周总量后把全网逐日修正控制在正负 10%，分回门店时对齐原门店周总量。",
+    "decision": "d1213、d1577 均改善且平均至少 0.005，d1605 最多退步 0.010，才评分 d1675。d1675 至少改善 0.005 才晋级。",
+    "primary_origins": [
+      1213,
+      1577
+    ],
+    "stress_origin": 1605,
+    "confirmation_origin": 1675,
+    "confirmation_dates": [
+      "2015-08-31",
+      "2015-09-27"
+    ],
+    "calibration_windows": 6,
+    "ridge_penalty": 10.0,
+    "maximum_network_day_change": 0.1,
+    "minimum_primary_mean_gain": 0.005,
+    "maximum_stress_loss": 0.01,
+    "minimum_confirmation_gain": 0.005
+  },
+  "stamps": {
+    "baseline": {
+      "baseline": {
+        "initial_curve_stamps": {
+          "upstream": {
+            "round_one_environment": {
+              "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+              "code_sha256": {
+                "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+                "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+                "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+              },
+              "versions": {
+                "python": "3.12.3",
+                "lightgbm": "4.6.0",
+                "numpy": "2.4.4",
+                "pandas": "3.1.1",
+                "scipy": "1.17.1"
+              },
+              "features": [
+                "item",
+                "department",
+                "category",
+                "store",
+                "state",
+                "weekday",
+                "month",
+                "event_1",
+                "event_2",
+                "snap",
+                "horizon",
+                "price",
+                "price_over_last_28_days",
+                "last_1",
+                "last_7",
+                "last_14",
+                "last_28",
+                "sales_mean_7",
+                "sales_mean_28",
+                "sales_mean_84",
+                "sales_std_28",
+                "nonzero_fraction_28",
+                "same_weekday_mean_4",
+                "sales_52_weeks_ago"
+              ]
+            },
+            "kaggle_baseline_receipt": {
+              "candidate": "direct",
+              "submission_ref": "59120733",
+              "file_name": "M5-round01-direct-submission.csv",
+              "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+              "status": "SubmissionStatus.COMPLETE",
+              "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+              "kaggle_public_wrmsse": "0.70733",
+              "kaggle_private_wrmsse": "0.63721",
+              "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+              "historical_local_public_wrmsse": 0.7073765508645079,
+              "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+              "public_wrmsse_difference_vs_round01": "0.00000",
+              "private_wrmsse_difference_vs_round01": "0.00000"
+            },
+            "source_selection_sha256": "7bf23dbfc996aa53316ff0018282d34a3698647b72291fce6cc00fcf265e3621",
+            "code_sha256": {
+              "run_store_weekday_change.py": "1af46fbc0adaca55c6f99d2bca98f6263d8afd5e3d3193d8549cceff82b75f52",
+              "store_weekday_change_question.json": "929065e5d81c58034052d6774d64f2682e821f6a06e0870b414233200f8c0b40",
+              "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+              "run_bottleneck_audit.py": "a0d0938fd2694908af1540a44fe6c366230eb4ddbf09becbfeea00bd743f4e85",
+              "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+            }
+          },
+          "code_sha256": "6ce4ad70600d912d2cd89d1b97b2059966215c1372457b9b9be53ad8f3ae9a59",
+          "question_sha256": "8ba20420508297208f1592a87b9957b415ee870d50baa0a3d50d876c4dc79089",
+          "round02_confirmation_sha256": "1ef64878cf54bb167533cdcc3f181f8c6719b21846e7079cace8a721b73fef7c"
+        },
+        "audit_sha256": "f02bcd46ad02bb8a82cc7fddcc19268f65b11b5a8aba3a71b9f74270aebea2a7",
+        "mix_code_sha256": "318aca74471fe3d08ea292235b72c237676c02731fb69c1124cd054ef6d7cddb",
+        "mix_question_sha256": "23b20ea4840d4407c167076f47798685e6c810a043a6891e3ce56b212fbf10bb",
+        "mix_implementation_sha256": "e359d11b4edeb8bd34a6e7e7437fa44731a497db474c23ffd366b523868778e3"
+      },
+      "receipt_sha256": "32ce30e234a537ca5d2d9725d6538ba9d5b5a6d195f217c27b957a1c642fc341",
+      "code_sha256": "6ecc97cb4588cb3e47fefee5b45b630ab913c8c9770d89ac475129871481afa0",
+      "question_sha256": "1f56d3e7c86da396b59ab5c9b365ef275b65f3bd79bc315d2ed9663929af142c",
+      "source_code": {
+        "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+        "run_network_gap_details.py": "22dec7b0410bd8314574e4bcfaa39b4bccf02949ac5e894ca6e9b819d4890814",
+        "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+      }
+    },
+    "cache": {
+      "round_one": {
+        "upstream": {
+          "round_one_environment": {
+            "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+            "code_sha256": {
+              "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+              "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+              "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+            },
+            "versions": {
+              "python": "3.12.3",
+              "lightgbm": "4.6.0",
+              "numpy": "2.4.4",
+              "pandas": "3.1.1",
+              "scipy": "1.17.1"
+            },
+            "features": [
+              "item",
+              "department",
+              "category",
+              "store",
+              "state",
+              "weekday",
+              "month",
+              "event_1",
+              "event_2",
+              "snap",
+              "horizon",
+              "price",
+              "price_over_last_28_days",
+              "last_1",
+              "last_7",
+              "last_14",
+              "last_28",
+              "sales_mean_7",
+              "sales_mean_28",
+              "sales_mean_84",
+              "sales_std_28",
+              "nonzero_fraction_28",
+              "same_weekday_mean_4",
+              "sales_52_weeks_ago"
+            ]
+          },
+          "kaggle_baseline_receipt": {
+            "candidate": "direct",
+            "submission_ref": "59120733",
+            "file_name": "M5-round01-direct-submission.csv",
+            "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+            "status": "SubmissionStatus.COMPLETE",
+            "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+            "kaggle_public_wrmsse": "0.70733",
+            "kaggle_private_wrmsse": "0.63721",
+            "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+            "historical_local_public_wrmsse": 0.7073765508645079,
+            "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+            "public_wrmsse_difference_vs_round01": "0.00000",
+            "private_wrmsse_difference_vs_round01": "0.00000"
+          },
+          "source_selection_sha256": "7bf23dbfc996aa53316ff0018282d34a3698647b72291fce6cc00fcf265e3621",
+          "code_sha256": {
+            "run_store_weekday_change.py": "1af46fbc0adaca55c6f99d2bca98f6263d8afd5e3d3193d8549cceff82b75f52",
+            "store_weekday_change_question.json": "929065e5d81c58034052d6774d64f2682e821f6a06e0870b414233200f8c0b40",
+            "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+            "run_bottleneck_audit.py": "a0d0938fd2694908af1540a44fe6c366230eb4ddbf09becbfeea00bd743f4e85",
+            "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+          }
+        },
+        "code_sha256": "6ce4ad70600d912d2cd89d1b97b2059966215c1372457b9b9be53ad8f3ae9a59",
+        "question_sha256": "8ba20420508297208f1592a87b9957b415ee870d50baa0a3d50d876c4dc79089",
+        "round02_confirmation_sha256": "1ef64878cf54bb167533cdcc3f181f8c6719b21846e7079cace8a721b73fef7c"
+      },
+      "code_sha256": "9d6de6bffe51d6fd7c7d5256947573c0912154b50e4844152077f6daa5b10be1",
+      "question_sha256": "50db166d2c319d1bcb3a48de25314bbf9a48096392e6f949f24c323b40042fcc"
+    },
+    "code_sha256": "0b6a7e99ad5a62cc373333c69cd7c0d8117a171140b891e3a17ce2bb5dafb623",
+    "shape_diagnostic_sha256": "02b2fd2b843f2d86e24580fa33efc477824e8b4954546b70201a0629ea3ad3fb",
+    "reconciliation_sha256": "0fa8a9fbce9285b1f8207f84678d04e81b7de4cb864431d18c20d1f08ebc0d24"
+  },
+  "windows": [
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.5856896107048596,
+          "by_level": {
+            "Total": 0.3502869999936221,
+            "State": 0.40537485067380635,
+            "Store": 0.5638813712835841,
+            "Category": 0.41690150357378497,
+            "Department": 0.4548015004682536,
+            "State × category": 0.47003145248660666,
+            "State × department": 0.504015963684212,
+            "Store × category": 0.6127613301406877,
+            "Store × department": 0.6471728375128358,
+            "Item": 0.8925524304994181,
+            "State × item": 0.8689607109563731,
+            "Store × item": 0.8415343771851302
+          }
+        },
+        "B": {
+          "wrmsse": 0.6276642351522471,
+          "by_level": {
+            "Total": 0.43563297293323594,
+            "State": 0.474615926138777,
+            "Store": 0.6120963964777046,
+            "Category": 0.4829082652143676,
+            "Department": 0.5099763843167121,
+            "State × category": 0.5252428728941236,
+            "State × department": 0.5498291430399447,
+            "Store × category": 0.6508496183064857,
+            "Store × department": 0.6776850599195554,
+            "Item": 0.8979884203933038,
+            "State × item": 0.8720328959938006,
+            "Store × item": 0.8431128661989546
+          }
+        }
+      },
+      "gain": -0.04197462444738753,
+      "event_or_adjacent_gain": 7.534516299204791e-05,
+      "other_day_gain": -0.04204996961037957,
+      "daily_gain": [
+        {
+          "date": "2014-05-26",
+          "gain": -0.013372098972249214,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-05-27",
+          "gain": 0.005040037595522033,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-05-28",
+          "gain": 0.010179050381737666,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-05-29",
+          "gain": -0.0014149563551583734,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-05-30",
+          "gain": -0.0010963019003088492,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-05-31",
+          "gain": -0.0029653893614135472,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-01",
+          "gain": -0.0034423790046151648,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-02",
+          "gain": 0.004182605710354318,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-03",
+          "gain": 0.0005435459812606763,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-04",
+          "gain": -0.01014466086347359,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-05",
+          "gain": 0.0008963766540559664,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-06",
+          "gain": -0.000481001692113462,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-07",
+          "gain": 0.00014649062505384808,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-08",
+          "gain": 0.0025524276302774478,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-09",
+          "gain": 0.006338434921009536,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-10",
+          "gain": -0.000901837842231119,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-11",
+          "gain": -0.027453029895633346,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-12",
+          "gain": 0.0006526223510279275,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-13",
+          "gain": 0.003183803029714518,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-14",
+          "gain": 0.008944815761584686,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-15",
+          "gain": 0.0003311510982939303,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-16",
+          "gain": 0.008860725581371695,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2014-06-17",
+          "gain": 0.0037376949744116466,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-18",
+          "gain": -0.020354186235998516,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-19",
+          "gain": 0.003591677801180977,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-20",
+          "gain": 0.013635380188939936,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-21",
+          "gain": 0.0010332647981284374,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2014-06-22",
+          "gain": -0.03419888740811759,
+          "event_or_adjacent": false
+        }
+      ],
+      "excluded_undefined_scale": [
+        {
+          "level": "Item",
+          "key": [
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "State × item",
+          "key": [
+            "WI",
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.029680646193671e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.059361292387342e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_200",
+            "WI_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_168",
+            "CA_1"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.7878428379937493e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_214",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 8.755787807769313e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_218",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 7.00463024621545e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_633",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.0086667554550248e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 6.794491338828986e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "WI_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.397245669414493e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_040",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.082037308334798e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_164",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 2.0103288806638343e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_266",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.502315123107725e-07
+        }
+      ],
+      "calibration": {
+        "anchors": {
+          "1045": "7886bb531cde6ec2e2ffbd7102753f1c576b9f36d25f38a98a976c8b35d5b7cd",
+          "1073": "a628880a0719b83ae10a7f76d94206e8bbf29005a0807d921ea612c5ff0fe4fa",
+          "1101": "ef5249606bcd9b5e9761445b5dfa8ed7232e9c8dd8519458f802a21670ab2652",
+          "1129": "bbc3f6508d1142919e579bb9dd0baecb4192c31837a11640153e3ca9c2d7c2c6",
+          "1157": "fcae614f809151fda4005f3ebea421aaa0ce78a1ea6415097cd4be73cc678278",
+          "1185": "f774927bbc81f2fa24eb0ee278b09283a636107a456c605945d060fc8e5eec4b"
+        },
+        "training_days": 168,
+        "feature_count": 38,
+        "max_store_week_error": 7.275957614183426e-12,
+        "max_network_day_error": 1.0099029168486595e-08,
+        "max_absolute_store_week_total_change": 7.639755494892597e-11,
+        "fallback_weeks": 0,
+        "target_national": [
+          30142.61113751923,
+          28592.238184288246,
+          28550.95235002406,
+          31595.34517305929,
+          35059.53901665064,
+          42660.65664793143,
+          47269.99333690856,
+          36408.104201910246,
+          34475.85659214529,
+          29990.678963804672,
+          34791.88111324543,
+          38190.149252520074,
+          45037.62637098978,
+          44865.96112975147,
+          37760.50088040013,
+          32377.620539704694,
+          29394.381140110763,
+          32746.86014081989,
+          35371.06489401357,
+          44168.38019074072,
+          43341.069081184134,
+          34116.063349766366,
+          31783.26401879932,
+          27929.77365572796,
+          32243.290876470146,
+          35968.906985375324,
+          43857.21968483454,
+          37318.32695236878
+        ],
+        "maximum_abs_national_day_change": 0.09999999999999998,
+        "ridge_coefficients": [
+          -0.039087932408778316,
+          0.05016502681951912,
+          0.04533307616382557,
+          0.05121257891988121,
+          0.004752144548844769,
+          -0.19598629798040687,
+          0.013300385455670739,
+          0.031223086072665777,
+          0.023231696857385364,
+          0.021668260941226047,
+          0.05055140542076507,
+          -0.10642125067767626,
+          0.010969887458299547,
+          0.032674485164164456,
+          -0.014878667539909216,
+          -0.0070488403605991675,
+          0.012926355920051494,
+          0.0,
+          0.020623408430823924,
+          0.0,
+          -0.002283669614788698,
+          0.0,
+          -0.033940329124015324,
+          -0.020895468954885067,
+          -0.4993839711383589,
+          0.0,
+          0.012461583039016554,
+          -0.01623675922787163,
+          0.004185781087458789,
+          0.004185781087458789,
+          0.009535857493454225,
+          -0.0011870922463846447,
+          0.025126293029488628,
+          -0.013295250979277154,
+          -0.029660921488606887,
+          -0.00363872247518461,
+          0.007704883638117311,
+          0.00770488363811731
+        ]
+      },
+      "predictions_sha256": "dd11fa79793e6338e7d04804d0a2f090949dca7cb23dc66e86da4bbecf6c5516"
+    },
+    {
+      "origin": 1577,
+      "dates": [
+        "2015-05-25",
+        "2015-06-21"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.7906303857622441,
+          "by_level": {
+            "Total": 0.6281277904255667,
+            "State": 0.7270397095710657,
+            "Store": 0.7984824034531199,
+            "Category": 0.671845633290956,
+            "Department": 0.6989828924242013,
+            "State × category": 0.7627798879711437,
+            "State × department": 0.7782467484615039,
+            "Store × category": 0.8277628372219211,
+            "Store × department": 0.8419428120745583,
+            "Item": 0.9682192541062429,
+            "State × item": 0.9171486261783617,
+            "Store × item": 0.8669860339682861
+          }
+        },
+        "B": {
+          "wrmsse": 0.8170388103196872,
+          "by_level": {
+            "Total": 0.6557967574820878,
+            "State": 0.7508743824343268,
+            "Store": 0.8320052073601154,
+            "Category": 0.7182510989184263,
+            "Department": 0.7426572723000259,
+            "State × category": 0.7982552932219596,
+            "State × department": 0.8127881752818996,
+            "Store × category": 0.8607628474202537,
+            "Store × department": 0.8699150096792396,
+            "Item": 0.9736059209708728,
+            "State × item": 0.9204838298138907,
+            "Store × item": 0.8690699289531484
+          }
+        }
+      },
+      "gain": -0.026408424557443078,
+      "event_or_adjacent_gain": -0.02565335470999469,
+      "other_day_gain": -0.0007550698474486223,
+      "daily_gain": [
+        {
+          "date": "2015-05-25",
+          "gain": -0.01872931078739251,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-05-26",
+          "gain": -0.0006018120983995248,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-05-27",
+          "gain": 0.0026216919744120283,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-05-28",
+          "gain": 0.0026682470092788194,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-05-29",
+          "gain": -0.012766399894638921,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-05-30",
+          "gain": -0.01318194769347603,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-05-31",
+          "gain": 0.002462296298768027,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-01",
+          "gain": 0.005774130962454334,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-02",
+          "gain": -0.0011936474919713967,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-03",
+          "gain": 0.0019027287950551253,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-04",
+          "gain": -0.016160511083071025,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-05",
+          "gain": 0.0009450383689040102,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-06",
+          "gain": 0.003365690294057394,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-07",
+          "gain": 0.0059468275147729205,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-08",
+          "gain": 0.004345534471637602,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-09",
+          "gain": 0.001078145002914293,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-10",
+          "gain": -0.0008542140010512934,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-11",
+          "gain": -0.016591504600396958,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-12",
+          "gain": 0.004294830417946784,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-13",
+          "gain": 0.0021139710010033355,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-14",
+          "gain": 0.009161278886840436,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-15",
+          "gain": 0.04868774100423817,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-16",
+          "gain": 0.0009954139899988508,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-17",
+          "gain": -1.9213778111586144e-05,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-18",
+          "gain": -0.022108347303087132,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-19",
+          "gain": -0.024712512152569876,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-20",
+          "gain": 0.0031411797687233255,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-21",
+          "gain": 0.001006250565717473,
+          "event_or_adjacent": true
+        }
+      ],
+      "excluded_undefined_scale": [
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_204",
+            "CA_2"
+          ],
+          "first_positive_day": 1577,
+          "prior_28_revenue_weight": 2.494293710741922e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_512",
+            "WI_3"
+          ],
+          "first_positive_day": 1576,
+          "prior_28_revenue_weight": 1.1660823097718484e-06
+        }
+      ],
+      "calibration": {
+        "anchors": {
+          "1409": "40426b112fb48fe97032007c8a1096a61600323e40c90eae43341aa23b323aa6",
+          "1437": "798353fb67aef44e44da67339eb4e6772e4fb735d95374831921143f54f69795",
+          "1465": "816bc42baa706896ba5351cbcbd0bee7f007cbe60e01b5d73cb892d414c0c699",
+          "1493": "8a66855d329b87f7738d57b848d2c15d73bf20484c8f77bb8327f61659862917",
+          "1521": "912ca539335745081ea69cb84c2828642964fe4a8084dbccf800cbd4d97c88af",
+          "1549": "65c0e52cbcc0a330e7499905ed93c5e05b2886627af6c348b37fb72b4bb8a2bc"
+        },
+        "training_days": 168,
+        "feature_count": 38,
+        "max_store_week_error": 7.275957614183426e-12,
+        "max_network_day_error": 1.6785634215921164e-08,
+        "max_absolute_store_week_total_change": 4.001776687800884e-11,
+        "fallback_weeks": 0,
+        "target_national": [
+          31887.777222916957,
+          29997.571671883452,
+          29836.369498565015,
+          29933.633168480792,
+          37509.84526756729,
+          45275.20135014239,
+          45320.14228395174,
+          37107.95751462686,
+          34055.27024997609,
+          35050.0116137848,
+          30264.391345433367,
+          38586.34577772648,
+          46274.71664709863,
+          44564.81722734314,
+          37815.2272086607,
+          34911.00891111102,
+          32518.431057824044,
+          30029.918023310947,
+          37391.62131128342,
+          43611.46452180089,
+          42942.307805264034,
+          38713.982295511116,
+          32090.94436615325,
+          32335.353421838878,
+          28558.992516499886,
+          31607.190674093476,
+          44262.27765331688,
+          41187.33818343401
+        ],
+        "maximum_abs_national_day_change": 0.09999999999999998,
+        "ridge_coefficients": [
+          -0.024876923223057547,
+          0.042138002544014896,
+          0.042079563575271456,
+          0.04805634813414605,
+          -0.001780949652254938,
+          -0.004989160506575231,
+          -0.1615285904928587,
+          0.03602478639825639,
+          0.024601285360295447,
+          0.02455335397860406,
+          0.04187264761435011,
+          -0.10228513038513581,
+          0.011257843431886273,
+          0.02751746951514618,
+          -0.025031006101054683,
+          -0.008452244552801861,
+          0.015120674161285708,
+          0.0,
+          -0.36759568376439783,
+          0.028461849822871713,
+          -0.01586956998032238,
+          0.0,
+          -0.029604073932635755,
+          -0.03161019402255487,
+          -0.4605599140006787,
+          0.0,
+          0.028436336911781976,
+          0.018258553147624583,
+          -0.006398217292064258,
+          -0.00639821729206426,
+          -0.001518885563290024,
+          0.0013193865864943482,
+          0.021689790100664692,
+          -0.01483714420888804,
+          0.017631373509696718,
+          -0.01020329667524713,
+          0.01751379867207977,
+          0.017513798672079774
+        ]
+      },
+      "predictions_sha256": "966d2c3bafad13ae72be68631a24c73d899d6e9aa98427a240c245eddebeda76"
+    },
+    {
+      "origin": 1605,
+      "dates": [
+        "2015-06-22",
+        "2015-07-19"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.7628026322406175,
+          "by_level": {
+            "Total": 0.6715689769558579,
+            "State": 0.6838255263582614,
+            "Store": 0.7300683133814091,
+            "Category": 0.6978034078742369,
+            "Department": 0.7406147018640078,
+            "State × category": 0.7098593818715304,
+            "State × department": 0.7492570161846638,
+            "Store × category": 0.7682614975804497,
+            "Store × department": 0.807794690334822,
+            "Item": 0.8903278567738455,
+            "State × item": 0.8639939730699508,
+            "Store × item": 0.840256244638376
+          }
+        },
+        "B": {
+          "wrmsse": 0.793505678100552,
+          "by_level": {
+            "Total": 0.7241762481178586,
+            "State": 0.724833719191758,
+            "Store": 0.7724025095158589,
+            "Category": 0.7471234817254792,
+            "Department": 0.786355439624672,
+            "State × category": 0.7460424543281278,
+            "State × department": 0.7816910286652047,
+            "Store × category": 0.8010798066687158,
+            "Store × department": 0.8340866983551081,
+            "Item": 0.8961104113933891,
+            "State × item": 0.866645720878283,
+            "Store × item": 0.841520618742167
+          }
+        }
+      },
+      "gain": -0.03070304585993444,
+      "event_or_adjacent_gain": -0.026114686508097222,
+      "other_day_gain": -0.004588359351837049,
+      "daily_gain": [
+        {
+          "date": "2015-06-22",
+          "gain": 0.0012806514100109287,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-06-23",
+          "gain": 0.0011276990475083508,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-24",
+          "gain": 0.0035328226647383006,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-25",
+          "gain": 0.0021387829330820358,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-26",
+          "gain": -0.0001776984508810378,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-27",
+          "gain": -0.006501512872395414,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-28",
+          "gain": -0.004771448052562022,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-29",
+          "gain": 0.004379672334230575,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-06-30",
+          "gain": 0.0057151724935700365,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-01",
+          "gain": -0.0022356820358150134,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-02",
+          "gain": -0.00558093042453333,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-03",
+          "gain": 0.009360636653020532,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-07-04",
+          "gain": -0.03374780244973803,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-07-05",
+          "gain": -0.010409996001499416,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-07-06",
+          "gain": 0.0005739769451267637,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-07",
+          "gain": -0.0011003773171390403,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-08",
+          "gain": 0.0006516402670529615,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-09",
+          "gain": -0.0008454577207308023,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-10",
+          "gain": 0.0002440801372772805,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-11",
+          "gain": 9.07963232714068e-05,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-12",
+          "gain": 0.005292327650179236,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-13",
+          "gain": 0.0003684179730126455,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-14",
+          "gain": -0.001767812264562154,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-15",
+          "gain": -0.0014765608374006194,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-16",
+          "gain": -0.0042462681448672095,
+          "event_or_adjacent": false
+        },
+        {
+          "date": "2015-07-17",
+          "gain": 0.002168983617833315,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-07-18",
+          "gain": 0.0007820916297449909,
+          "event_or_adjacent": true
+        },
+        {
+          "date": "2015-07-19",
+          "gain": 0.004450748632530456,
+          "event_or_adjacent": true
+        }
+      ],
+      "excluded_undefined_scale": [],
+      "calibration": {
+        "anchors": {
+          "1437": "798353fb67aef44e44da67339eb4e6772e4fb735d95374831921143f54f69795",
+          "1465": "816bc42baa706896ba5351cbcbd0bee7f007cbe60e01b5d73cb892d414c0c699",
+          "1493": "8a66855d329b87f7738d57b848d2c15d73bf20484c8f77bb8327f61659862917",
+          "1521": "912ca539335745081ea69cb84c2828642964fe4a8084dbccf800cbd4d97c88af",
+          "1549": "65c0e52cbcc0a330e7499905ed93c5e05b2886627af6c348b37fb72b4bb8a2bc",
+          "1577": "05570a147889d34ac5d220337eca3994c9b72605487c6315bf7acb7d2ee05168"
+        },
+        "training_days": 168,
+        "feature_count": 38,
+        "max_store_week_error": 1.4551915228366852e-11,
+        "max_network_day_error": 1.7149432096630335e-08,
+        "max_absolute_store_week_total_change": 4.3655745685100555e-11,
+        "fallback_weeks": 0,
+        "target_national": [
+          37059.03716731156,
+          33523.54884858934,
+          33381.280368186075,
+          33332.080080983505,
+          37870.430218636546,
+          46620.33210929962,
+          46766.25064881483,
+          37190.800852444,
+          33764.05982245965,
+          35778.25241734385,
+          36794.35128483125,
+          41224.92560458231,
+          48335.88318890314,
+          49329.163007197516,
+          41031.172537994695,
+          35640.990262264335,
+          35627.4276066968,
+          36452.94616016115,
+          38905.86224431824,
+          47635.93434136684,
+          47169.29510383137,
+          38235.06858166608,
+          34543.330383276785,
+          35580.523795662346,
+          33201.706051959096,
+          37226.88734158535,
+          45746.75571046728,
+          45849.99266297664
+        ],
+        "maximum_abs_national_day_change": 0.04726224635500098,
+        "ridge_coefficients": [
+          -0.00883451690545292,
+          0.02756580492831677,
+          0.02660813781728977,
+          0.0032110221019582487,
+          -0.018227886672952786,
+          -0.02339854192296349,
+          -0.022819806970013002,
+          0.007061270718364449,
+          0.004333849107922151,
+          -0.0003417124835465881,
+          0.006500479959035405,
+          -0.004819696383502397,
+          -0.005672920199908564,
+          0.014118458081131059,
+          -0.0074439273042365625,
+          -0.003611705945337372,
+          -0.0035716799942342816,
+          0.0,
+          -0.010949984409018293,
+          0.003758048949756351,
+          -0.016788829475508756,
+          0.0,
+          -0.022320295099249716,
+          -0.029854427097280544,
+          0.02207901919947164,
+          0.0,
+          -0.009223369996310177,
+          0.003103904538934741,
+          -0.008734979373024062,
+          -0.0035248074562221118,
+          0.009878748572872879,
+          7.454975444253294e-05,
+          -0.010678285121160484,
+          -0.010678285121160484,
+          -0.003404639790157092,
+          -0.000654144410821611,
+          0.034939410950449064,
+          0.017335157094945146
+        ]
+      },
+      "predictions_sha256": "283fdb5affc4054994d31cffc96c59eeb808f55da6bcc1450638d1594ae2e8a8"
+    }
+  ],
+  "primary_mean_gain": -0.034191524502415305,
+  "stress_gain": -0.03070304585993444,
+  "advance": false
+}

@@ -1,0 +1,204 @@
+{
+  "competition": "m5-forecasting-accuracy",
+  "submission_type": "late submission",
+  "receipt_source": "Kaggle competitions submissions API",
+  "submission": {
+    "ref": "59140061",
+    "fileName": "M5-one-snapshot-submission.csv",
+    "date": "2026-11-30 05:01:16.950000",
+    "description": "M5 late replay | one seasonal training snapshot | sha 3df3c286be",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.69888",
+    "privateScore": "0.65644"
+  },
+  "comparisons": {
+    "direct": {
+      "receipt": {
+        "ref": "59120733",
+        "fileName": "M5-round01-direct-submission.csv",
+        "date": "2026-11-29 20:10:06.233000",
+        "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+        "status": "SubmissionStatus.COMPLETE",
+        "publicScore": "0.70733",
+        "privateScore": "0.63721"
+      },
+      "candidate_minus_reference_public_wrmsse": "-0.00845",
+      "candidate_minus_reference_private_wrmsse": "0.01923"
+    },
+    "seasonal": {
+      "receipt": {
+        "ref": "59120729",
+        "fileName": "M5-baseline-submission.csv",
+        "date": "2026-11-29 20:09:58.217000",
+        "description": "M5 late replay | seasonal-window direct | sha c6ce4ee90b",
+        "status": "SubmissionStatus.COMPLETE",
+        "publicScore": "0.67632",
+        "privateScore": "0.64464"
+      },
+      "candidate_minus_reference_public_wrmsse": "0.02256",
+      "candidate_minus_reference_private_wrmsse": "0.01180"
+    }
+  },
+  "build": {
+    "recipe": "replace one training snapshot with the previous year",
+    "official_archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+    "archive_member_sha256": {
+      "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+      "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+      "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+      "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+      "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+    },
+    "decision_sha256": "7bf23dbfc996aa53316ff0018282d34a3698647b72291fce6cc00fcf265e3621",
+    "confirmation_sha256": "c3550db8e81befa7f7da379c79aca383fcff5cf0e0dba14e2bbb3bcbb1343b7f",
+    "builder_sha256": "7318e8b4a0005d780e265fabf176fa855b836364636a81a829e2971783608e15",
+    "official_reader_sha256": "5923906a32ea2ef8058b8bf1cf859acccaefde50b781ee98df41c9e0650fac68",
+    "environment": {
+      "prior": {
+        "environment": {
+          "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+          "code_sha256": {
+            "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+            "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+            "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+          },
+          "versions": {
+            "python": "3.12.3",
+            "lightgbm": "4.6.0",
+            "numpy": "2.4.4",
+            "pandas": "3.1.1",
+            "scipy": "1.17.1"
+          },
+          "features": [
+            "item",
+            "department",
+            "category",
+            "store",
+            "state",
+            "weekday",
+            "month",
+            "event_1",
+            "event_2",
+            "snap",
+            "horizon",
+            "price",
+            "price_over_last_28_days",
+            "last_1",
+            "last_7",
+            "last_14",
+            "last_28",
+            "sales_mean_7",
+            "sales_mean_28",
+            "sales_mean_84",
+            "sales_std_28",
+            "nonzero_fraction_28",
+            "same_weekday_mean_4",
+            "sales_52_weeks_ago"
+          ]
+        },
+        "source_predictions": {
+          "round02/baseline_predictions.npz": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+          "round03/confirmation_predictions.npz": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4",
+          "round04/confirmation_predictions.npz": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+        },
+        "official_baseline": {
+          "candidate": "direct",
+          "submission_ref": "59120733",
+          "file_name": "M5-round01-direct-submission.csv",
+          "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+          "status": "SubmissionStatus.COMPLETE",
+          "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+          "kaggle_public_wrmsse": "0.70733",
+          "kaggle_private_wrmsse": "0.63721",
+          "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+          "historical_local_public_wrmsse": 0.7073765508645079,
+          "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+          "public_wrmsse_difference_vs_round01": "0.00000",
+          "private_wrmsse_difference_vs_round01": "0.00000"
+        },
+        "code_sha256": "a478c23b82a559f4d8091cfa655806e99296eb4ed51bae898f7dcb322db92233",
+        "question_sha256": "40aeb7c740b2bcbec6ab0a231dbe0806208efd015a09cdc2e204ff7a44d0e074",
+        "split_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a",
+        "trial_files": {
+          "run_tweedie_trial.py": "09128e610785f96affa9f1269d1f8998c762eec910a0d066ea33bec38bf58840",
+          "tweedie_question.json": "e179506620cd26771c916b4f01ac4ecdf1fc48cbc65958ad615a088db6f25910",
+          "run_cross_year_screen.py": "04dc3ea6c2c77f36889f46bd568d604b74db79a84a37df37294484b0d0345282",
+          "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+          "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+        },
+        "factorial_files": {
+          "run_seasonal_tweedie.py": "c0eea3474d2cb265b0ce575967cd4a0b59ffc6ff84887834ba4c71e9eea51784",
+          "seasonal_tweedie_question.json": "1eca9ba48763f07b755a2ea5442b45e85f90e661e36b807933098527cd64bf04",
+          "run_round04.py": "80f6558abd2b5f20869957ea974925165f7832de0406914db89285f696610bd1",
+          "round04_protocol.json": "8775718ec4389fbda69cd8a6dfbd8fc92064bd5c2b3d7396c79ff8046b2ad8b9"
+        }
+      },
+      "code_sha256": "1d1be06db05a31ac2fc6ad6503850d346a2f0f9f3e847f65f68150f21d85c290",
+      "protocol_sha256": "b7596024a935ffcc26d093276215d0d07ee78638d14b182e14179247e4ed0395"
+    },
+    "parameters": {
+      "objective": "poisson",
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "min_data_in_leaf": 256,
+      "max_bin": 63,
+      "num_threads": 8,
+      "deterministic": true,
+      "force_col_wise": true,
+      "seed": 1029,
+      "verbosity": -1
+    },
+    "rounds": 100,
+    "shape": [
+      60980,
+      29
+    ],
+    "blocks": {
+      "validation": {
+        "sales_cutoff": "d_1913",
+        "forecast_dates": [
+          "2016-04-25",
+          "2016-05-22"
+        ],
+        "training_origins": [
+          1549,
+          1773,
+          1801,
+          1829,
+          1857,
+          1885
+        ],
+        "training_rows": 5122320,
+        "timing": {
+          "fit_seconds": 10.758954500000073,
+          "predict_seconds": 0.37741970000001857
+        }
+      },
+      "evaluation": {
+        "sales_cutoff": "d_1941",
+        "forecast_dates": [
+          "2016-05-23",
+          "2016-06-19"
+        ],
+        "training_origins": [
+          1577,
+          1801,
+          1829,
+          1857,
+          1885,
+          1913
+        ],
+        "training_rows": 5122320,
+        "timing": {
+          "fit_seconds": 11.15786019999996,
+          "predict_seconds": 0.3929806999999528
+        }
+      }
+    },
+    "validation_bitwise_match": true,
+    "validation_replay_wrmsse": 0.6989260402442637,
+    "template_order_match": true,
+    "submission_sha256": "3df3c286be46cdd3c5714e2b789179da75bc60435e540469fc3f4b13ee34f0d3"
+  },
+  "verdict": "keep the original recent-only Poisson model"
+}

@@ -1,0 +1,20 @@
+{
+  "observation": "13 快照混合在三开发窗改善，在 d1675 未确认。当前最佳的日总量仍来自单品模型加总。",
+  "competing_explanations": "绝对销量的聚合训练可降低共同行为的噪声，或原单品模型的价格和产品组合信息更重要。",
+  "baseline": "私榜 0.62908 的 100 轮门店日总量加 200 轮商品份额。",
+  "change": "独立训练一个共享的 Store × Department 绝对日销量 Poisson，即 70 条序列。聚合到门店后以 25% 权重融入基线日总量，店内比例使用基线。",
+  "decision": "两个晚春窗都改善且平均至少 0.005，盛夏最多退步 0.010 才评分 d1703。确认须改善至少 0.005。",
+  "primary_origins": [1213, 1577],
+  "stress_origin": 1605,
+  "confirmation_origin": 1703,
+  "confirmation_dates": ["2015-09-28", "2015-10-25"],
+  "training_snapshots": 13,
+  "blend_share": 0.25,
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "minimum_confirmation_gain": 0.005,
+  "rounds": 160,
+  "lightgbm": {"objective": "poisson", "learning_rate": 0.05, "num_leaves": 15,
+    "min_data_in_leaf": 50, "max_bin": 63, "num_threads": 8, "deterministic": true,
+    "force_col_wise": true, "seed": 1029, "verbosity": -1}
+}

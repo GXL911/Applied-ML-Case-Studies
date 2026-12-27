@@ -1,0 +1,18 @@
+M5 门店 × 部门分组试跑
+
+本轮问的是，在相同时间、相同训练行和同一特征定义下，改变
+样本共享范围能否改善中间六层及完整 12 层。基线是第一轮
+已经取得 Kaggle 私榜回执的全局直接模型。
+
+在已有 M5 工作目录运行。依赖用 requirements.txt，数据用
+protocol.json 固定的赛后归档。--outputs 指向包含官方回执
+M5-Kaggle-late-results.json 和第一轮下发 CSV 的目录。
+
+python run_store_department.py window --origin 1213 --outputs outputs
+python run_store_department.py window --origin 1885 --outputs outputs
+python run_store_department.py pilot --outputs outputs
+
+两次 window 可并行。第一个用 2014 年 5 月 26 日至 6 月 22 日，
+第二个用 2016 年 3 月 28 日至 4 月 24 日。基线复用缓存，
+固定各半的融合使用这一对预测。所有目标标签都早于或等于
+各自的训练截止点。

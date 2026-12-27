@@ -1,0 +1,38 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "local_run": "20261128T120854912502Z",
+  "local_run_sha256": "36b65ee60508158ca90f83db5ff86f9733af797a3037d50b858ef063574d6d04",
+  "retrieved_at_utc": "2026-11-28T12:10:49.957368+00:00",
+  "submission": {
+    "submission_id": 59051766,
+    "filename": "E021_active.csv",
+    "description": "HCDR P6 E021 active 20261128T120854912502Z",
+    "submitted_at_utc": "2026-11-28T12:10:38.917000",
+    "public_auc": "0.79681",
+    "private_auc": "0.78905",
+    "rows": 48744,
+    "csv_sha256": "575c5ed7f579437579c678cdf5a17b21e86871ad98f77613b764c36349c87ab3",
+    "csv_bytes": 1328038
+  },
+  "prior_scores_sha256": "58b20524fc81c244793b0dc2489b709af44803fbd8296f90f0a136d0e28f245e",
+  "delta_vs_prior": {
+    "E015_recent": {
+      "public_auc": "0.00395",
+      "private_auc": "0.00284"
+    },
+    "W_INST_30": {
+      "public_auc": "0.00417",
+      "private_auc": "0.00095"
+    },
+    "K_INST_5": {
+      "public_auc": "0.00359",
+      "private_auc": "0.00126"
+    },
+    "K_INST_5_ORDER": {
+      "public_auc": "0.00456",
+      "private_auc": "0.00021"
+    }
+  }
+}

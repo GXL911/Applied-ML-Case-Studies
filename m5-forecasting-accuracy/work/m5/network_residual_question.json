@@ -1,0 +1,17 @@
+{
+  "observation": "持有门店周总量时，全网日节奏解释五个已评分窗周内形状改善的主要份额。",
+  "competing_explanations": "基线的全网日份额误差可能有可学习的日历结构，也可能随窗口变化而缺乏可迁移性。",
+  "baseline": "Kaggle 私榜 0.62908 的混合方案，100 轮门店日总量和 200 轮店内商品份额。",
+  "change": "每个起点用此前六个完整预测窗的实际与预测全网周内日份额的对数差训练一个 Ridge。特征为星期几、月内位置、基线门店周销量加权的 SNAP 覆盖，以及节日类型、相邻日和周末的交互。对齐基线全网周总量后把全网逐日修正控制在正负 10%，分回门店时对齐原门店周总量。",
+  "decision": "d1213、d1577 均改善且平均至少 0.005，d1605 最多退步 0.010，才评分 d1675。d1675 至少改善 0.005 才晋级。",
+  "primary_origins": [1213, 1577],
+  "stress_origin": 1605,
+  "confirmation_origin": 1675,
+  "confirmation_dates": ["2015-08-31", "2015-09-27"],
+  "calibration_windows": 6,
+  "ridge_penalty": 10.0,
+  "maximum_network_day_change": 0.10,
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "minimum_confirmation_gain": 0.005
+}

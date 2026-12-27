@@ -1,0 +1,9 @@
+{
+  "name": "recent_level_change",
+  "feature_definition": "log1p(mean sales over the last 7 days) minus log1p(mean sales over the preceding 21 days).",
+  "reason": "The priced 1-7 day group accounts for 5.67-6.21% of layer-12 error and misses the 15% screen. The priced 22-28 day group accounts for 55.89-58.25% and is underforecast in 3/3 windows. Its pre-origin falling sub-group is underforecast in every window with changing bias contrasts against stable and rising sub-groups. Test one explicit 7 versus prior 21 day level-change feature.",
+  "code_sha256": "fea6875675efda1b6d53fe7070761adaed2c0b397b174b238e6c8d7b29d09d7d",
+  "protocol_sha256": "06e669dd233f7d92101d21595d765b4535370543521441e7f5a09147b965a1fd",
+  "baseline_sha256": "2a75a99d4e039443938731cd002a64fe4a8c2e460a6f0ff9b7486efdf2ce1ae5",
+  "intermittent_screen_passed": false
+}

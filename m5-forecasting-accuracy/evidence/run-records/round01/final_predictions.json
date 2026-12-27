@@ -1,0 +1,17 @@
+{
+  "prediction_sha256": "5785ceb3c64fba87925111af256a02996720f96b4189f089801dd95e8054d5be",
+  "selection_sha256": "dab616489dc1eda23238a35f5c90b0e9bb3cfc165f2758814ae4fb750fb85b3a",
+  "timing": {
+    "shared_features_seconds": 0.3694476000000577,
+    "arms": {
+      "per_store": {
+        "fit_seconds": 14.969309799999564,
+        "predict_seconds": 0.5251905000002353
+      },
+      "global": {
+        "fit_seconds": 12.16009380000014,
+        "predict_seconds": 0.39072089999990567
+      }
+    }
+  }
+}

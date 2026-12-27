@@ -1,0 +1,66 @@
+project:
+  name: "Home Credit Default Risk"
+  project_id: "HCDR-01"
+  data_version: "UNSET_AFTER_DOWNLOAD"
+  raw_dir: "data/raw/original"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  manifest_template: "data/manifest.template.yaml"
+
+tables:
+  application_train:
+    file: "application_train.csv"
+    grain: "one current labelled application; verify"
+    primary_key: ["SK_ID_CURR"]
+    target: "TARGET"
+  application_test:
+    file: "application_test.csv"
+    grain: "one current unlabelled application; verify"
+    primary_key: ["SK_ID_CURR"]
+  bureau:
+    file: "bureau.csv"
+    grain: "one external credit record; verify"
+    primary_key: ["SK_ID_BUREAU"]
+    foreign_keys:
+      - ["SK_ID_CURR"]
+  bureau_balance:
+    file: "bureau_balance.csv"
+    grain: "one monthly status per bureau record; verify"
+    candidate_key: ["SK_ID_BUREAU", "MONTHS_BALANCE"]
+    foreign_keys:
+      - ["SK_ID_BUREAU"]
+  previous_application:
+    file: "previous_application.csv"
+    grain: "one previous application; verify"
+    primary_key: ["SK_ID_PREV"]
+    foreign_keys:
+      - ["SK_ID_CURR"]
+  POS_CASH_balance:
+    file: "POS_CASH_balance.csv"
+    grain: "one monthly POS/cash record; verify"
+    candidate_key: ["SK_ID_PREV", "MONTHS_BALANCE"]
+    foreign_keys:
+      - ["SK_ID_PREV"]
+  credit_card_balance:
+    file: "credit_card_balance.csv"
+    grain: "one monthly card record; verify"
+    candidate_key: ["SK_ID_PREV", "MONTHS_BALANCE"]
+    foreign_keys:
+      - ["SK_ID_PREV"]
+  installments_payments:
+    file: "installments_payments.csv"
+    grain: "one instalment/payment event; verify"
+    candidate_key: null
+    foreign_keys:
+      - ["SK_ID_PREV"]
+  columns_description:
+    file: "HomeCredit_columns_description.csv"
+  sample_submission:
+    file: "sample_submission.csv"
+
+read:
+  csv_encoding: "utf-8"
+  infer_schema_length: 10000
+  null_values: ["", "NA", "NaN"]
+  preserve_original_files: true
+  prefer_parquet_intermediates: true

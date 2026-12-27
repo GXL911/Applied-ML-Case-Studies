@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hcdr-research"
+version = "0.1.0"
+description = "Reproducible research pipeline for Home Credit Default Risk"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy>=1.26",
+  "polars>=1.0",
+  "pyarrow>=15.0",
+  "duckdb>=1.0",
+  "scikit-learn>=1.4",
+  "lightgbm>=4.0",
+  "matplotlib>=3.8",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+models = [
+  "catboost>=1.2",
+  "xgboost>=2.0",
+]
+research = [
+  "optuna>=3.6",
+  "shap>=0.45",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.5",
+  "ipykernel>=6.29",
+  "jupyterlab>=4.0",
+]
+
+[project.scripts]
+hcdr-audit-data = "hcdr.data_audit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

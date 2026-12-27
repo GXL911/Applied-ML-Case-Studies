@@ -1,0 +1,78 @@
+{
+  "assessment": {
+    "origin": 1605,
+    "dates": [
+      "2015-06-22",
+      "2015-07-19"
+    ],
+    "scores": {
+      "A": {
+        "wrmsse": 0.7725086746711679,
+        "by_level": {
+          "Total": 0.6715689769558579,
+          "State": 0.6838255263582612,
+          "Store": 0.7300683133814082,
+          "Category": 0.7053012075595152,
+          "Department": 0.777591498503786,
+          "State × category": 0.7215154379515301,
+          "State × department": 0.7793902337074615,
+          "Store × category": 0.7768798057926669,
+          "Store × department": 0.8268373285772032,
+          "Item": 0.893905355245235,
+          "State × item": 0.8642501996260024,
+          "Store × item": 0.838970212395086
+        }
+      },
+      "tweedie": {
+        "wrmsse": 0.7945654812366346,
+        "by_level": {
+          "Total": 0.7243517691562529,
+          "State": 0.7411708748723271,
+          "Store": 0.7691897125229783,
+          "Category": 0.7438390256109497,
+          "Department": 0.7848507513352269,
+          "State × category": 0.7552648111685649,
+          "State × department": 0.7901415658040948,
+          "Store × category": 0.7946794143676494,
+          "Store × department": 0.8302080398796171,
+          "Item": 0.8955152810059172,
+          "State × item": 0.8667351786576968,
+          "Store × item": 0.8388393504583407
+        }
+      }
+    },
+    "exclusions": [],
+    "training_origins": [
+      1437,
+      1465,
+      1493,
+      1521,
+      1549,
+      1577
+    ],
+    "training_rows": 5122320,
+    "baseline_from_cache": false,
+    "tweedie_timing": {
+      "fit_seconds": 14.640207700000246,
+      "predict_seconds": 0.6737015999988216,
+      "trees": 100
+    },
+    "gain": -0.022056806565466713,
+    "gain_by_level": {
+      "Total": -0.052782792200394946,
+      "State": -0.05734534851406592,
+      "Store": -0.03912139914157009,
+      "Category": -0.038537818051434525,
+      "Department": -0.00725925283144091,
+      "State × category": -0.03374937321703486,
+      "State × department": -0.01075133209663326,
+      "Store × category": -0.01779960857498253,
+      "Store × department": -0.0033707113024139534,
+      "Item": -0.001609925760682196,
+      "State × item": -0.002484979031694423,
+      "Store × item": 0.00013086193674527458
+    }
+  },
+  "promote": false,
+  "lock_sha256": "3a5e86964ec2014ab211e9bfd69b1b4d5b96cb77394d93d727d0782fe9102665"
+}

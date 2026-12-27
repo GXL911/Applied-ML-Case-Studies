@@ -1,0 +1,947 @@
+{
+  "sources": {
+    "archive_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+    "current_submission_sha256": "68723711f6d55710b8e72171618c8656a2b63d4e6be62482abd16ff814475223",
+    "code_sha256": "04dc3ea6c2c77f36889f46bd568d604b74db79a84a37df37294484b0d0345282",
+    "question_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a",
+    "model_source_sha256": {
+      "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+      "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee",
+      "run_round04.py": "80f6558abd2b5f20869957ea974925165f7832de0406914db89285f696610bd1",
+      "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+      "run_network_day.py": "0fa8a9fbce9285b1f8207f84678d04e81b7de4cb864431d18c20d1f08ebc0d24",
+      "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+    },
+    "weekly_question_sha256": "66270721d0b9f2bd06a98bf481ba32894d193a37b39d758426d297574d994863",
+    "weekly_code_sha256": "bf220d6aad343d3e20e80dcae6ea334e2f97ec56d4f29b3c2ec0365862029de7",
+    "comparison_protocol_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a"
+  },
+  "refs": {
+    "calendar_dev": {
+      "relative_path": "store-day-profiles/development_predictions.npz",
+      "sha256": "f7afa7f5f7fb8b338ddeebeba23c9d94d3f29e52b22bd0b255f4de01a67a345f"
+    },
+    "calendar_check": {
+      "relative_path": "store-day-profiles/confirmation_predictions.npz",
+      "sha256": "000c88df7ced528b3e0f1088e4ab08345517d0ed2426c815f16d0e5f0ebeae23"
+    },
+    "network_check": {
+      "relative_path": "network-day/confirmation_predictions.npz",
+      "sha256": "38195d147413b671fcb29f75d9306870047fdb068e09218f48d659d3996eac86"
+    },
+    "round04_check": {
+      "relative_path": "round04/confirmation_predictions.npz",
+      "sha256": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+    }
+  },
+  "selected": null,
+  "windows": [
+    {
+      "origin": 1185,
+      "dates": [
+        "2014-04-28",
+        "2014-05-25"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.634256279988655,
+          "by_level": {
+            "Total": 0.4681137853149887,
+            "State": 0.47162429880488715,
+            "Store": 0.5285013630427297,
+            "Category": 0.549068431044682,
+            "Department": 0.5927877682919409,
+            "State × category": 0.555337249427176,
+            "State × department": 0.6082584100995859,
+            "Store × category": 0.6167623055489747,
+            "Store × department": 0.6664803088776805,
+            "Item": 0.8886356864634621,
+            "State × item": 0.8515191178993676,
+            "Store × item": 0.8139866350483838
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.6270850894282025,
+          "by_level": {
+            "Total": 0.4480181531422899,
+            "State": 0.4676315467060852,
+            "Store": 0.5174767394582651,
+            "Category": 0.5299692037979182,
+            "Department": 0.5760288899637442,
+            "State × category": 0.5556200123284463,
+            "State × department": 0.6068707408441204,
+            "Store × category": 0.6101223843848235,
+            "Store × department": 0.660497830644989,
+            "Item": 0.8874382589469269,
+            "State × item": 0.8513418745483774,
+            "Store × item": 0.8140054383724452
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.6995437146768931,
+          "by_level": {
+            "Total": 0.5916873558811337,
+            "State": 0.5788078472013158,
+            "Store": 0.6095573808445175,
+            "Category": 0.652330150822964,
+            "Department": 0.6843312891559141,
+            "State × category": 0.641487760470794,
+            "State × department": 0.6808386817541461,
+            "Store × category": 0.6756632480001964,
+            "Store × department": 0.713602844827921,
+            "Item": 0.8945222550318713,
+            "State × item": 0.8551928050438179,
+            "Store × item": 0.8165029570881257
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.6927824897113427,
+          "by_level": {
+            "Total": 0.5770467848859969,
+            "State": 0.5653662016773224,
+            "Store": 0.6037414820399577,
+            "Category": 0.6405285545040071,
+            "Department": 0.6742985565889282,
+            "State × category": 0.6310553087898018,
+            "State × department": 0.6724282974904919,
+            "Store × category": 0.672819020750062,
+            "Store × department": 0.7115147050768426,
+            "Item": 0.8939094125206426,
+            "State × item": 0.8546451252140844,
+            "Store × item": 0.8160364269979752
+          }
+        }
+      },
+      "exclusions": [
+        {
+          "level": "State × item",
+          "key": [
+            "WI",
+            "FOODS_2_277"
+          ],
+          "first_positive_day": 1184,
+          "prior_28_revenue_weight": 2.600521270425342e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_023",
+            "CA_4"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 4.3342021173755706e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_094",
+            "CA_4"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 4.3342021173755706e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_130",
+            "CA_4"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.070006147727094e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_178",
+            "CA_3"
+          ],
+          "first_positive_day": 1184,
+          "prior_28_revenue_weight": 3.3860954041996642e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_277",
+            "WI_3"
+          ],
+          "first_positive_day": 1184,
+          "prior_28_revenue_weight": 2.600521270425342e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_286",
+            "WI_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 4.815027664771923e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_171",
+            "CA_1"
+          ],
+          "first_positive_day": 1184,
+          "prior_28_revenue_weight": 1.6795033204830336e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_661",
+            "CA_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 3.33191787773247e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_661",
+            "TX_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.11063929257749e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_1_211",
+            "WI_3"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.686275511291433e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_058",
+            "WI_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.693047702099832e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_108",
+            "TX_3"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.0056703350473005e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_231",
+            "TX_1"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.0090564304515e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_237",
+            "WI_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 7.96409639067761e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_407",
+            "CA_3"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 1.7743139918006242e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_2_396",
+            "WI_2"
+          ],
+          "first_positive_day": 1185,
+          "prior_28_revenue_weight": 3.0271692913545e-06
+        }
+      ]
+    },
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.545451552651039,
+          "by_level": {
+            "Total": 0.24548867822099385,
+            "State": 0.32930314713540587,
+            "Store": 0.45078199628593635,
+            "Category": 0.3753918192090378,
+            "Department": 0.42722167961676066,
+            "State × category": 0.4361110560946246,
+            "State × department": 0.491397585886334,
+            "Store × category": 0.5482080176971761,
+            "Store × department": 0.6032605260831126,
+            "Item": 0.9035750295885686,
+            "State × item": 0.8836232440500192,
+            "Store × item": 0.8510558519444976
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.54759321124906,
+          "by_level": {
+            "Total": 0.27465846936295424,
+            "State": 0.3400309979731333,
+            "Store": 0.425232870349379,
+            "Category": 0.39329036712631504,
+            "Department": 0.44084885174061894,
+            "State × category": 0.4435026692191672,
+            "State × department": 0.49744931178682095,
+            "Store × category": 0.5278207914775905,
+            "Store × department": 0.5883063708807698,
+            "Item": 0.9043121021893182,
+            "State × item": 0.8842687684051824,
+            "Store × item": 0.8513969644774704
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.5487426466618156,
+          "by_level": {
+            "Total": 0.2584077551829748,
+            "State": 0.3471468891848254,
+            "Store": 0.43610326086470186,
+            "Category": 0.38029030641766237,
+            "Department": 0.43379525355740645,
+            "State × category": 0.449383986470283,
+            "State × department": 0.5039928794178852,
+            "Store × category": 0.5378798836538546,
+            "Store × department": 0.5978438739990232,
+            "Item": 0.9039559866786336,
+            "State × item": 0.8844726690214537,
+            "Store × item": 0.851639015493084
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.5522921515168062,
+          "by_level": {
+            "Total": 0.2570860873334755,
+            "State": 0.3440951202992366,
+            "Store": 0.4584906862301061,
+            "Category": 0.37952112326540616,
+            "Department": 0.43385726337303987,
+            "State × category": 0.4474703695636252,
+            "State × department": 0.5017698470354274,
+            "Store × category": 0.5556349256989374,
+            "Store × department": 0.6102387566800074,
+            "Item": 0.9038733713592961,
+            "State × item": 0.8839910147325098,
+            "Store × item": 0.8514772526306076
+          }
+        }
+      },
+      "exclusions": [
+        {
+          "level": "Item",
+          "key": [
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "State × item",
+          "key": [
+            "WI",
+            "FOODS_1_200"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.029680646193671e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_163",
+            "CA_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.059361292387342e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_1_200",
+            "WI_3"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 1.3729075282582282e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_168",
+            "CA_1"
+          ],
+          "first_positive_day": 1212,
+          "prior_28_revenue_weight": 2.7878428379937493e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_2_214",
+            "CA_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 8.755787807769313e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_218",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 7.00463024621545e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_633",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 1.0086667554550248e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 6.794491338828986e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_038",
+            "WI_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.397245669414493e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOBBIES_2_040",
+            "TX_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.082037308334798e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_164",
+            "CA_2"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 2.0103288806638343e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_266",
+            "TX_1"
+          ],
+          "first_positive_day": 1213,
+          "prior_28_revenue_weight": 3.502315123107725e-07
+        }
+      ]
+    },
+    {
+      "origin": 1521,
+      "dates": [
+        "2015-03-30",
+        "2015-04-26"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.5930577697876075,
+          "by_level": {
+            "Total": 0.384667883072431,
+            "State": 0.4112366533557464,
+            "Store": 0.5141209453249502,
+            "Category": 0.43180704458794666,
+            "Department": 0.5077242384950572,
+            "State × category": 0.4913020784194732,
+            "State × department": 0.5670413950295788,
+            "Store × category": 0.5962297812256041,
+            "Store × department": 0.6648523739211937,
+            "Item": 0.8741909105670974,
+            "State × item": 0.8464671479718403,
+            "Store × item": 0.8270527854803709
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.6010295596385249,
+          "by_level": {
+            "Total": 0.39781712466892266,
+            "State": 0.4316290170775172,
+            "Store": 0.5207492467682618,
+            "Category": 0.44481381907781586,
+            "Department": 0.5190883508466982,
+            "State × category": 0.5064573341528682,
+            "State × department": 0.5785765323864166,
+            "Store × category": 0.5975549834247648,
+            "Store × department": 0.665085721097541,
+            "Item": 0.8750898418173955,
+            "State × item": 0.8474542009670499,
+            "Store × item": 0.8280385433770471
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.5899532210156461,
+          "by_level": {
+            "Total": 0.38353238871453277,
+            "State": 0.40989069448952586,
+            "Store": 0.5014190712863318,
+            "Category": 0.4303331441515681,
+            "Department": 0.5063604523499835,
+            "State × category": 0.4901524389568257,
+            "State × department": 0.5667937930089392,
+            "Store × category": 0.5859744797779459,
+            "Store × department": 0.6574167754230701,
+            "Item": 0.8746814031778777,
+            "State × item": 0.8463936246302339,
+            "Store × item": 0.8264903862209191
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.592412777684236,
+          "by_level": {
+            "Total": 0.383377494757857,
+            "State": 0.4097610011681345,
+            "Store": 0.5132714948430191,
+            "Category": 0.4302607895674463,
+            "Department": 0.5069599547333314,
+            "State × category": 0.4904588476140058,
+            "State × department": 0.5669355056468104,
+            "Store × category": 0.5956056392681849,
+            "Store × department": 0.6648271476271939,
+            "Item": 0.8746309167588023,
+            "State × item": 0.8463373991042352,
+            "Store × item": 0.826527141121811
+          }
+        }
+      },
+      "exclusions": [
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_172",
+            "CA_2"
+          ],
+          "first_positive_day": 1521,
+          "prior_28_revenue_weight": 1.1225241193383644e-06
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_517",
+            "CA_2"
+          ],
+          "first_positive_day": 1521,
+          "prior_28_revenue_weight": 9.081093999141824e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "FOODS_3_539",
+            "CA_4"
+          ],
+          "first_positive_day": 1521,
+          "prior_28_revenue_weight": 8.765778235282732e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_024",
+            "CA_3"
+          ],
+          "first_positive_day": 1521,
+          "prior_28_revenue_weight": 9.270283457457278e-07
+        },
+        {
+          "level": "Store × item",
+          "key": [
+            "HOUSEHOLD_1_496",
+            "WI_2"
+          ],
+          "first_positive_day": 1521,
+          "prior_28_revenue_weight": 2.5004540074025924e-06
+        }
+      ]
+    },
+    {
+      "origin": 1549,
+      "dates": [
+        "2015-04-27",
+        "2015-05-24"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.5749405936761792,
+          "by_level": {
+            "Total": 0.3632101035242249,
+            "State": 0.39059403716574204,
+            "Store": 0.4653655790549946,
+            "Category": 0.449551166382938,
+            "Department": 0.5282562791831162,
+            "State × category": 0.4892122558051636,
+            "State × department": 0.5600800205048845,
+            "Store × category": 0.5627995032627047,
+            "Store × department": 0.6257486596515653,
+            "Item": 0.8357400369005286,
+            "State × item": 0.8224849949817707,
+            "Store × item": 0.8062444876965182
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.5733430993669134,
+          "by_level": {
+            "Total": 0.3624944559873281,
+            "State": 0.39095608869666143,
+            "Store": 0.462541327193662,
+            "Category": 0.44438594192268177,
+            "Department": 0.5232928361856846,
+            "State × category": 0.4891545093965322,
+            "State × department": 0.5590366848212276,
+            "Store × category": 0.5590138280473563,
+            "Store × department": 0.6243753411169527,
+            "Item": 0.8372387202999283,
+            "State × item": 0.8224696355022325,
+            "Store × item": 0.8051578232327139
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.5768076587459819,
+          "by_level": {
+            "Total": 0.367350492278431,
+            "State": 0.39804540895958085,
+            "Store": 0.46115893046076323,
+            "Category": 0.4528204457765381,
+            "Department": 0.5315922536752128,
+            "State × category": 0.4953551103569891,
+            "State × department": 0.5651624330187749,
+            "Store × category": 0.5598533766523035,
+            "Store × department": 0.6252788083279947,
+            "Item": 0.8358854772423531,
+            "State × item": 0.8228494058389372,
+            "Store × item": 0.8063397623639036
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.578604740961656,
+          "by_level": {
+            "Total": 0.36877540628856603,
+            "State": 0.39695665461003826,
+            "Store": 0.46938154284347794,
+            "Category": 0.45474787777697667,
+            "Department": 0.5336629667413945,
+            "State × category": 0.494626579601537,
+            "State × department": 0.5647370397055621,
+            "Store × category": 0.566242487046663,
+            "Store × department": 0.6286727382108379,
+            "Item": 0.8361836417671673,
+            "State × item": 0.8228090752338728,
+            "Store × item": 0.8064608817137776
+          }
+        }
+      },
+      "exclusions": []
+    },
+    {
+      "origin": 1857,
+      "dates": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.773474803524108,
+          "by_level": {
+            "Total": 0.6055016089072461,
+            "State": 0.6542011204307165,
+            "Store": 0.7263703251656931,
+            "Category": 0.6933447005358249,
+            "Department": 0.76482492291897,
+            "State × category": 0.7377631990733385,
+            "State × department": 0.7928847160252764,
+            "Store × category": 0.8035984367273903,
+            "Store × department": 0.8486858862802548,
+            "Item": 0.9058667659045837,
+            "State × item": 0.8861076802780892,
+            "Store × item": 0.862548280041911
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.7752819026908121,
+          "by_level": {
+            "Total": 0.610834403472037,
+            "State": 0.6638672374711508,
+            "Store": 0.7282768002020071,
+            "Category": 0.6976719315471588,
+            "Department": 0.7617979428199286,
+            "State × category": 0.74213883829743,
+            "State × department": 0.7938184494199154,
+            "Store × category": 0.8026206957488384,
+            "Store × department": 0.8463866179769753,
+            "Item": 0.9062735589618843,
+            "State × item": 0.8866154187311381,
+            "Store × item": 0.8630809376412829
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.7607324265035156,
+          "by_level": {
+            "Total": 0.5790056381922569,
+            "State": 0.6314849338317199,
+            "Store": 0.7031118280783004,
+            "Category": 0.6789392545787938,
+            "Department": 0.7509267272509117,
+            "State × category": 0.7226714999946646,
+            "State × department": 0.7788628306901436,
+            "Store × category": 0.7886800184688715,
+            "Store × department": 0.8363358262906647,
+            "Item": 0.9070465596287428,
+            "State × item": 0.8873559519378554,
+            "Store × item": 0.8643680490992616
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.764490995660236,
+          "by_level": {
+            "Total": 0.5822412497397881,
+            "State": 0.6372626566484931,
+            "Store": 0.7121250176795194,
+            "Category": 0.6826031834540592,
+            "Department": 0.7523509125852595,
+            "State × category": 0.7291612811520932,
+            "State × department": 0.7842421167365189,
+            "Store × category": 0.7947040381103276,
+            "Store × department": 0.8407023029188085,
+            "Item": 0.9071945006661383,
+            "State × item": 0.8872437571052217,
+            "Store × item": 0.8640609311266048
+          }
+        }
+      },
+      "exclusions": []
+    },
+    {
+      "origin": 1885,
+      "dates": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.6441557126484219,
+          "by_level": {
+            "Total": 0.42294104836800944,
+            "State": 0.49901150375842007,
+            "Store": 0.5550906599940142,
+            "Category": 0.4982842690697755,
+            "Department": 0.6148776476213788,
+            "State × category": 0.5751609102691305,
+            "State × department": 0.6652770267863465,
+            "Store × category": 0.634585148570491,
+            "Store × department": 0.7044730094962172,
+            "Item": 0.860237780308866,
+            "State × item": 0.8552997893023264,
+            "Store × item": 0.8446297582360867
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.6408335189636863,
+          "by_level": {
+            "Total": 0.4321183142605575,
+            "State": 0.48548883637232576,
+            "Store": 0.5466693651952864,
+            "Category": 0.5037555563557958,
+            "Department": 0.6118485386909013,
+            "State × category": 0.5642065903240362,
+            "State × department": 0.6537659151811851,
+            "Store × category": 0.6316623745470834,
+            "Store × department": 0.7008151093081557,
+            "Item": 0.8600519475474803,
+            "State × item": 0.8545238551128064,
+            "Store × item": 0.8450958246686225
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.632919603974671,
+          "by_level": {
+            "Total": 0.4157890892519589,
+            "State": 0.47562551455660823,
+            "Store": 0.5282691625570635,
+            "Category": 0.4922385544754134,
+            "Department": 0.6106674232560616,
+            "State × category": 0.5562254092778138,
+            "State × department": 0.6515300227871411,
+            "Store × category": 0.6163031107536663,
+            "Store × department": 0.6917710897358627,
+            "Item": 0.859064080110013,
+            "State × item": 0.8536594068427245,
+            "Store × item": 0.8438923840917245
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.6405756998776125,
+          "by_level": {
+            "Total": 0.41423619719634,
+            "State": 0.4944542655606844,
+            "Store": 0.5495269529643513,
+            "Category": 0.49104015721964966,
+            "Department": 0.6111572372855232,
+            "State × category": 0.5714519050728103,
+            "State × department": 0.6634923517913264,
+            "Store × category": 0.6306744048655182,
+            "Store × department": 0.7022667167836336,
+            "Item": 0.8594537580860039,
+            "State × item": 0.8548555345584778,
+            "Store × item": 0.844298917147032
+          }
+        }
+      },
+      "exclusions": []
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "scores": {
+        "A": {
+          "wrmsse": 0.6315261393661834,
+          "by_level": {
+            "Total": 0.42702416257057,
+            "State": 0.46720150214983897,
+            "Store": 0.5336238225755946,
+            "Category": 0.5042689150877675,
+            "Department": 0.6028784503608674,
+            "State × category": 0.5575572261899846,
+            "State × department": 0.6424501406380223,
+            "Store × category": 0.6203018176477642,
+            "Store × department": 0.7019916161987052,
+            "Item": 0.839962615383897,
+            "State × item": 0.8400999497746687,
+            "Store × item": 0.8409534538165208
+          }
+        },
+        "seasonal_ratio": {
+          "wrmsse": 0.6487483763002934,
+          "by_level": {
+            "Total": 0.47551547942921557,
+            "State": 0.5003216147873335,
+            "Store": 0.5534968927353259,
+            "Category": 0.5344875075386962,
+            "Department": 0.6245431532304329,
+            "State × category": 0.5799913454958976,
+            "State × department": 0.6573664128508484,
+            "Store × category": 0.6310124726959981,
+            "Store × department": 0.7058804842139091,
+            "Item": 0.8411042856705061,
+            "State × item": 0.8406166254677772,
+            "Store × item": 0.8406442414875788
+          }
+        },
+        "store_week_ridge": {
+          "wrmsse": 0.6445482397620546,
+          "by_level": {
+            "Total": 0.44564668713109795,
+            "State": 0.49089240580359583,
+            "Store": 0.5549580341455671,
+            "Category": 0.5193226234282318,
+            "Department": 0.6184457729747878,
+            "State × category": 0.5761154202550363,
+            "State × department": 0.6593282485737315,
+            "Store × category": 0.6332930311947943,
+            "Store × department": 0.7119430645603226,
+            "Item": 0.8415572204154025,
+            "State × item": 0.8414651199445263,
+            "Store × item": 0.8416112487175613
+          }
+        },
+        "network_week_ridge": {
+          "wrmsse": 0.6422913840397731,
+          "by_level": {
+            "Total": 0.44769005990928423,
+            "State": 0.4845873072924398,
+            "Store": 0.5471957647866214,
+            "Category": 0.5208977564969578,
+            "Department": 0.618056587286196,
+            "State × category": 0.5713551134356635,
+            "State × department": 0.6543111298361004,
+            "Store × category": 0.6303138976311154,
+            "Store × department": 0.7098827332532365,
+            "Item": 0.8412447779443151,
+            "State × item": 0.8407837989455995,
+            "Store × item": 0.8411776816597486
+          }
+        }
+      },
+      "exclusions": []
+    }
+  ],
+  "selection": {
+    "seasonal_ratio": {
+      "year_gains": {
+        "2014": 0.002514765981215694,
+        "2015": -0.0031871477708257934,
+        "2016": -0.005235714138692837
+      },
+      "year_macro_gain": -0.001969365309434312,
+      "improved_years": 1,
+      "passes": false
+    },
+    "store_week_ridge": {
+      "year_gains": {
+        "2014": -0.03428926434950741,
+        "2015": 0.0006187418510793519,
+        "2016": 0.003652128432824068
+      },
+      "year_macro_gain": -0.01000613135520133,
+      "improved_years": 2,
+      "passes": false
+    },
+    "network_week_ridge": {
+      "year_gains": {
+        "2014": -0.0326834042942275,
+        "2015": -0.0015095775910526354,
+        "2016": 0.0005995253203638548
+      },
+      "year_macro_gain": -0.011197818854972093,
+      "improved_years": 1,
+      "passes": false
+    }
+  },
+  "predictions_sha256": "32fd93a5431293753bfae41de884691d23ca06271d60a3740c66d605492195ed",
+  "reference_cross_year_development_sha256": "a0cfb61e74c95c71ddec52b081e1dd7b7c5601548bca5dcc24f11e190ab61c8e",
+  "future_sales_perturbation_passed": true
+}

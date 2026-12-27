@@ -1,0 +1,45 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "local_run": "20261128T184828635851Z",
+  "local_run_sha256": "5c4af8728f4798f79308322fda06ece0946ee40bde591a360b2257fd8d467c76",
+  "retrieved_at_utc": "2026-11-28T18:50:03.121990+00:00",
+  "submission": {
+    "submission_id": 59065835,
+    "filename": "E030_approval_availability.csv",
+    "description": "HCDR P6 E030 approval availability 20261128T184828635851Z",
+    "submitted_at_utc": "2026-11-28T18:49:56.770000",
+    "public_auc": "0.79906",
+    "private_auc": "0.78941",
+    "rows": 48744,
+    "csv_sha256": "bbcbba2a047a0c5728d03dae9c43ece7a32a0761e515e9026e0712162d211cb5",
+    "csv_bytes": 1327986
+  },
+  "priors_sha256": {
+    "p6_kaggle_scores_20261128T093200839202Z.json": "58b20524fc81c244793b0dc2489b709af44803fbd8296f90f0a136d0e28f245e",
+    "p6_e021_kaggle_score_20261128T120854912502Z.json": "1406a95497b6daa32555c4a27c979836d089e88eb22ecfa775a283b792f19920"
+  },
+  "delta_vs_prior": {
+    "E015_recent": {
+      "public_auc": "0.00620",
+      "private_auc": "0.00320"
+    },
+    "W_INST_30": {
+      "public_auc": "0.00642",
+      "private_auc": "0.00131"
+    },
+    "K_INST_5": {
+      "public_auc": "0.00584",
+      "private_auc": "0.00162"
+    },
+    "K_INST_5_ORDER": {
+      "public_auc": "0.00681",
+      "private_auc": "0.00057"
+    },
+    "E021_active": {
+      "public_auc": "0.00225",
+      "private_auc": "0.00036"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+M5 固定门店总量的配对对照
+
+store_allocation_question.json 保存预先写好的五句话与判断门槛。
+本轮用第四轮直接模型作为基线。每天每店沿用基线总量，把第三轮
+递归预测只作为店内的商品比例。两套商品分配固定各半。
+
+用 Python 3.12 安装 requirements.txt。protocol.json 提供赛后
+数据归档的版本及 SHA-256，将归档保存到 data/m5.zip。
+从第三轮复现实验包的 evidence 目录取以下文件放到 round03。
+development.json、development_predictions.npz、confirmation.json、
+confirmation_prediction_lock.json、confirmation_predictions.npz。
+从第四轮复现实验包的 evidence 目录取 development.json、
+development_predictions.npz、confirmation.json 放到 round04。
+把已重放的 M5-baseline-submission.csv 放到 submission-a 目录，
+文件名使用 submission.csv，配套的 manifest.json 已在本包内。
+
+python run_store_allocation.py develop --out-dir replay
+python run_store_allocation.py confirm --out-dir replay
+
+evidence 中保存本轮结果与逐行预测。预测键举例 d_1549_fixed_total，
+两轴依次为未来 28 天和原销量面板的商品－门店顺序。

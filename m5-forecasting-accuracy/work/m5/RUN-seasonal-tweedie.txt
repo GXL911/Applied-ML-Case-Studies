@@ -1,0 +1,22 @@
+M5 损失函数与同期训练样本的配对实验
+
+沿用 M5 既有工作区、requirements.txt、固定的 data/m5.zip，以及
+RUN-tweedie.txt 生成的逐行预测。--outputs 指向第一轮回执和 CSV
+所在的目录。--out-dir 可指定本次运行的产物目录。
+
+python run_seasonal_tweedie.py window --origin 877 --outputs outputs
+python run_seasonal_tweedie.py window --origin 1605 --outputs outputs
+python run_seasonal_tweedie.py window --origin 1885 --outputs outputs
+python run_seasonal_tweedie.py decide --outputs outputs
+
+三个开发窗口可以并行运行。d1605 经过上一轮复盘，在本轮当开发窗使用。
+四格分别是最近样本 + Poisson、最近样本 + Tweedie、同期样本 + Poisson、
+同期样本 + Tweedie。每格含六个训练快照。同期版把最老两个快照替换为
+origin-392 和 origin-364，其他四个与最近样本版保持一致。
+
+晋级后才运行此前未评分的 d1241，先锁定逐行预测再读标签评分。
+
+python run_seasonal_tweedie.py confirm --outputs outputs
+
+各窗共享同一组评分序列和权重。早期窗口的正权重零 RMSSE 序列按既定
+规则在对应层排除，并对该层剩余的权重重新归一化。

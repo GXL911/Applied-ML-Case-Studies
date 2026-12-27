@@ -1,0 +1,398 @@
+{
+  "status": "PEER_TARGETED_REPLAY_COMPLETE",
+  "parent_report_sha256": "086f9a2916bc1f7f6c678b4382e5e8103acfb2ed62d4a5bec1ffa8023a15a1d7",
+  "target": "w_new_later_only",
+  "results": [
+    {
+      "case": {
+        "name": "w0_112",
+        "start": 6134332,
+        "end": 15811132,
+        "windows": 4,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8681322019843852,
+            "average_precision": 0.49458379895999177
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7983515371972251,
+            "average_precision": 0.13039254245824386
+          },
+          "selected": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7493721505739449,
+            "average_precision": 0.09267576472939479
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8713141561556432,
+            "average_precision": 0.4980636621500172
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.8020937848381151,
+            "average_precision": 0.12868108244608747
+          },
+          "selected": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.765669052433289,
+            "average_precision": 0.09202022842855626
+          }
+        },
+        "selective": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8689973816276677,
+            "average_precision": 0.49478286796037557
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.8002862127878602,
+            "average_precision": 0.13050657092068252
+          },
+          "selected": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.765669052433289,
+            "average_precision": 0.09202022842855626
+          }
+        }
+      },
+      "top_one_percent_w": {
+        "rows": 2670,
+        "positives": {
+          "e040": 707,
+          "e043": 702,
+          "selective": 699
+        }
+      },
+      "e043_delta_pair_contributions": {
+        "inside_w": 0.0013656674245212537,
+        "outside_w": 0.0003837024080946693,
+        "cross": 0.0014325843386420582
+      }
+    },
+    {
+      "case": {
+        "name": "wm1_140",
+        "start": 3715132,
+        "end": 15811132,
+        "windows": 5,
+        "train_rows": 47417,
+        "train_positives": 1312
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8510691761263415,
+            "average_precision": 0.463741912685642
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7630868192317097,
+            "average_precision": 0.10234462546570536
+          },
+          "selected": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7320210182370713,
+            "average_precision": 0.061515675341491535
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8500045046435547,
+            "average_precision": 0.46609782041555237
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7595240179600417,
+            "average_precision": 0.10730178330978125
+          },
+          "selected": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7371960722698407,
+            "average_precision": 0.06425752858880748
+          }
+        },
+        "selective": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8513520830060382,
+            "average_precision": 0.4639674689585042
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7636967100866616,
+            "average_precision": 0.10279125051630142
+          },
+          "selected": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7371960722698407,
+            "average_precision": 0.06425752858880748
+          }
+        }
+      },
+      "top_one_percent_w": {
+        "rows": 3358,
+        "positives": {
+          "e040": 722,
+          "e043": 741,
+          "selective": 729
+        }
+      },
+      "e043_delta_pair_contributions": {
+        "inside_w": -0.0012942741761388205,
+        "outside_w": 0.0001689277363681071,
+        "cross": 6.067495698414119e-05
+      }
+    },
+    {
+      "case": {
+        "name": "long84",
+        "start": 8553532,
+        "end": 15811132,
+        "windows": 3,
+        "train_rows": 250367,
+        "train_positives": 8151
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8899595904241298,
+            "average_precision": 0.5212515129731181
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8307247814112847,
+            "average_precision": 0.1610305343107643
+          },
+          "selected": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7782752801301445,
+            "average_precision": 0.09971590865778236
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8943351681506709,
+            "average_precision": 0.5226934435571536
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8413740860854784,
+            "average_precision": 0.15755621819377097
+          },
+          "selected": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7926509864736797,
+            "average_precision": 0.10194557187418755
+          }
+        },
+        "selective": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.890635489134962,
+            "average_precision": 0.5215377280209001
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8322328913003133,
+            "average_precision": 0.16144518198908
+          },
+          "selected": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7926509864736797,
+            "average_precision": 0.10194557187418755
+          }
+        }
+      },
+      "top_one_percent_w": {
+        "rows": 1933,
+        "positives": {
+          "e040": 550,
+          "e043": 529,
+          "selective": 549
+        }
+      },
+      "e043_delta_pair_contributions": {
+        "inside_w": 0.0038007639794151974,
+        "outside_w": -2.8934601768602682e-05,
+        "cross": 0.0006037483488945795
+      }
+    },
+    {
+      "case": {
+        "name": "w3",
+        "start": 13391932,
+        "stop": 15811132,
+        "end": 15811132,
+        "windows": 1,
+        "train_rows": 427647,
+        "train_positives": 15002
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.910606746939068,
+            "average_precision": 0.5400153136874496
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.872741259114337,
+            "average_precision": 0.22753697236845696
+          },
+          "selected": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7875986767352018,
+            "average_precision": 0.13603968660067817
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.9111779529728862,
+            "average_precision": 0.5417516273018839
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.8709749581027665,
+            "average_precision": 0.2386676224486599
+          },
+          "selected": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7925786154149917,
+            "average_precision": 0.12947694713336338
+          }
+        },
+        "selective": {
+          "all": {
+            "rows": 78544,
+            "positives": 2774,
+            "positive_rate": 0.03531778366266042,
+            "roc_auc": 0.9108440225175819,
+            "average_precision": 0.5397738574890092
+          },
+          "w": {
+            "rows": 60981,
+            "positives": 1167,
+            "positive_rate": 0.01913710827962808,
+            "roc_auc": 0.8733098884748949,
+            "average_precision": 0.2271523067080082
+          },
+          "selected": {
+            "rows": 6711,
+            "positives": 164,
+            "positive_rate": 0.024437490686931903,
+            "roc_auc": 0.7925786154149917,
+            "average_precision": 0.12947694713336338
+          }
+        }
+      },
+      "top_one_percent_w": {
+        "rows": 610,
+        "positives": {
+          "e040": 235,
+          "e043": 231,
+          "selective": 234
+        }
+      },
+      "e043_delta_pair_contributions": {
+        "inside_w": -0.0005865900285071345,
+        "outside_w": 0.00036257651438026454,
+        "cross": 0.0007952195479451103
+      },
+      "conditional_day_ci_95": {
+        "overall_auc": [
+          -0.00021307706102489943,
+          0.0007327512565531518
+        ],
+        "w_auc": [
+          -0.00046953080984269145,
+          0.0016529656124885156
+        ],
+        "w_ap": [
+          -0.0033487701679874213,
+          0.002138118611989146
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "origin": 1703,
+  "dates": [
+    "2015-09-28",
+    "2015-10-25"
+  ],
+  "scores": {
+    "A": {
+      "wrmsse": 0.6884761378872044,
+      "by_level": {
+        "Total": 0.49288166714208853,
+        "State": 0.5317489414328402,
+        "Store": 0.6139561020913945,
+        "Category": 0.5879756539111575,
+        "Department": 0.6676019205062406,
+        "State × category": 0.6164650948620141,
+        "State × department": 0.6847838177194184,
+        "Store × category": 0.7005827081973188,
+        "Store × department": 0.7583948304198554,
+        "Item": 0.8955368215326551,
+        "State × item": 0.8651499732490495,
+        "Store × item": 0.84663612358242
+      }
+    },
+    "B": {
+      "wrmsse": 0.6725969283313363,
+      "by_level": {
+        "Total": 0.4749074496516937,
+        "State": 0.508555412722236,
+        "Store": 0.584445203115856,
+        "Category": 0.5722451225759033,
+        "Department": 0.6497847296489295,
+        "State × category": 0.5971560411609516,
+        "State × department": 0.6654724200205167,
+        "Store × category": 0.6767848368465025,
+        "Store × department": 0.7378181970505324,
+        "Item": 0.8942614113970264,
+        "State × item": 0.8640002047435393,
+        "Store × item": 0.8457321110423498
+      }
+    }
+  },
+  "gain": 0.01587920955586808,
+  "excluded_undefined_scale": [
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_2_253",
+        "WI_3"
+      ],
+      "first_positive_day": 1702,
+      "prior_28_revenue_weight": 4.350973950296277e-06
+    }
+  ],
+  "promote": true,
+  "lock_sha256": "31597e9232f6e23256e6dd4f5c26f14de9627adae69984577d2ca1861ba71f17"
+}

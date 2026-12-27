@@ -1,0 +1,857 @@
+{
+  "contract": {
+    "observation": "已经重放的直接基线在过往测试中主要改善了上层，最近加入递归的商品分配虽改善最细层，总分仍未过线。",
+    "competing_explanations": "主要评分缺口可能来自门店每天的总量、店内部门占比，或者同一个门店部门里的商品占比。",
+    "baseline": "使用第四轮已冻结且已生成提交文件的直接模型，只读四个已看过的历史开发窗。",
+    "change": "用已有开发窗的真实值事后替换一个结构因素，随后用所有替换顺序复核三者的交互。",
+    "decision": "若同一因素在单独替换和对替换顺序取平均两种读法下都领先至少三个窗口，就认定它是这四个窗口的主要评分缺口。",
+    "development_origins": [
+      1549,
+      1857,
+      1885,
+      1913
+    ],
+    "factors": [
+      "store_total",
+      "department_share_within_store",
+      "item_share_within_store_department"
+    ],
+    "minimum_joint_leading_windows": 3,
+    "scope": "This is a hindsight-only decomposition of the scoring gap. Actual sales do not enter model training, a submitted forecast, a new confirmation window, or an estimate of obtainable improvement."
+  },
+  "contract_sha256": "e71ddc0e5373a6fc2617bc5b87324d493c70477809430cfa87a9b5ea5957cbc5",
+  "code_sha256": "e498c40bf399b1db75fabda7592f40749a0d96036c6782dbc1e7bbc4f9579739",
+  "archive_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+  "baseline_submission_sha256": "c6ce4ee90b73aee35c3421dca1650dc67f79616adb9793d0abe200c031b86a51",
+  "baseline_development_predictions_sha256": "80ca323ce0f3c22d3a2a10ed11631ae6b6a4a2b8cc6ba11ed6a0d0c195480012",
+  "baseline_development_sha256": "fddd4347ff9f8d66de7ce6ce7f0ed93f72ca1880cc0020c211b789c7cd6319e2",
+  "development_windows": [
+    {
+      "origin": 1549,
+      "dates": [
+        "2015-04-27",
+        "2015-05-24"
+      ],
+      "scores": {
+        "000": {
+          "wrmsse": 0.6001273656518622,
+          "by_level": {
+            "Total": 0.41472552499949883,
+            "State": 0.4165936895149376,
+            "Store": 0.5038688520631275,
+            "Category": 0.4932625970657246,
+            "Department": 0.5669878841933478,
+            "State × category": 0.5116432274294324,
+            "State × department": 0.5812926469223011,
+            "Store × category": 0.5917731830459392,
+            "Store × department": 0.651146765135499,
+            "Item": 0.8393245552141152,
+            "State × item": 0.8237965412046805,
+            "Store × item": 0.8071129210337423
+          }
+        },
+        "100": {
+          "wrmsse": 0.3843080785312014,
+          "by_level": {
+            "Total": 3.370353291078931e-15,
+            "State": 5.2945272960431646e-15,
+            "Store": 7.984809066160074e-15,
+            "Category": 0.26146319947569896,
+            "Department": 0.3747692134015464,
+            "State × category": 0.2976944489834119,
+            "State × department": 0.4129577725781547,
+            "Store × category": 0.35089599235942565,
+            "Store × department": 0.4756140467923234,
+            "Item": 0.8224429914429304,
+            "State × item": 0.8145850806481331,
+            "Store × item": 0.8012741966927756
+          }
+        },
+        "010": {
+          "wrmsse": 0.519982324173236,
+          "by_level": {
+            "Total": 0.4147255249995,
+            "State": 0.4165936895149375,
+            "Store": 0.5038688520631283,
+            "Category": 0.40409455747584144,
+            "Department": 0.3933562120550962,
+            "State × category": 0.39780447318607254,
+            "State × department": 0.38130972468118157,
+            "Store × category": 0.4582015212091122,
+            "Store × department": 0.42345269285559617,
+            "Item": 0.8285124516642159,
+            "State × item": 0.8158606607680973,
+            "Store × item": 0.802007529606053
+          }
+        },
+        "001": {
+          "wrmsse": 0.44467622992957007,
+          "by_level": {
+            "Total": 0.41472552499949983,
+            "State": 0.4165936895149372,
+            "Store": 0.5038688520631275,
+            "Category": 0.49326259706572634,
+            "Department": 0.5669878841933491,
+            "State × category": 0.5116432274294321,
+            "State × department": 0.5812926469223009,
+            "Store × category": 0.5917731830459388,
+            "Store × department": 0.6511467651354987,
+            "Item": 0.2352859570004792,
+            "State × item": 0.19823796288007015,
+            "Store × item": 0.17129646890448025
+          }
+        },
+        "110": {
+          "wrmsse": 0.20131577935984532,
+          "by_level": {
+            "Total": 9.654425833718927e-16,
+            "State": 1.2949920282430874e-15,
+            "Store": 2.1672286600226787e-15,
+            "Category": 1.2311568627722283e-15,
+            "Department": 1.4262519327669088e-15,
+            "State × category": 1.7299289955384775e-15,
+            "State × department": 2.0094840945465337e-15,
+            "Store × category": 2.743531150858694e-15,
+            "Store × department": 3.124978653421216e-15,
+            "Item": 0.8124102873978244,
+            "State × item": 0.8070595537417262,
+            "Store × item": 0.7963195111785762
+          }
+        },
+        "101": {
+          "wrmsse": 0.21580767085424357,
+          "by_level": {
+            "Total": 3.1079164090809866e-15,
+            "State": 5.326355724884729e-15,
+            "Store": 8.472910026072901e-15,
+            "Category": 0.26146319947569796,
+            "Department": 0.3747692134015457,
+            "State × category": 0.2976944489834117,
+            "State × department": 0.41295777257815414,
+            "Store × category": 0.3508959923594251,
+            "Store × department": 0.4756140467923231,
+            "Item": 0.1548972901998749,
+            "State × item": 0.13879404594462286,
+            "Store × item": 0.1226060405158505
+          }
+        },
+        "011": {
+          "wrmsse": 0.3501690525994627,
+          "by_level": {
+            "Total": 0.41472552499950693,
+            "State": 0.4165936895149403,
+            "Store": 0.5038688520631278,
+            "Category": 0.40409455747584266,
+            "Department": 0.393356212055096,
+            "State × category": 0.3978044731860728,
+            "State × department": 0.3813097246811814,
+            "Store × category": 0.4582015212091121,
+            "Store × department": 0.42345269285559617,
+            "Item": 0.16359306123180306,
+            "State × item": 0.13219595910974397,
+            "Store × item": 0.11283236281152871
+          }
+        },
+        "111": {
+          "wrmsse": 8.980551291530426e-17,
+          "by_level": {
+            "Total": 4.209364920830491e-17,
+            "State": 6.49542210867677e-17,
+            "Store": 9.98446577106175e-17,
+            "Category": 6.802273986675609e-17,
+            "Department": 8.600366764025157e-17,
+            "State × category": 9.997767647341224e-17,
+            "State × department": 1.2285632890237498e-16,
+            "Store × category": 1.4248371690478033e-16,
+            "Store × department": 1.695577028102973e-16,
+            "Item": 5.996960060551732e-17,
+            "State × item": 6.232290333940424e-17,
+            "Store × item": 5.957929043516694e-17
+          }
+        }
+      },
+      "single_factor_gain": {
+        "store_total": 0.21581928712066079,
+        "department_share_within_store": 0.08014504147862622,
+        "item_share_within_store_department": 0.15545113572229213
+      },
+      "mean_marginal_gain_across_all_orders": {
+        "store_total": 0.2799186305548273,
+        "department_share_within_store": 0.14490081686120046,
+        "item_share_within_store_department": 0.17530791823583428
+      },
+      "groups_for_item_share_repair": {
+        "price_gap": {
+          "series": 495,
+          "metric_weight": 0.0020932380869173985,
+          "baseline_contribution": 0.0015786745459491912,
+          "share_repair_contribution": 0.00024384563160672137,
+          "single_factor_gain": 0.0013348289143424697
+        },
+        "0": {
+          "series": 2930,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "1-7": {
+          "series": 9539,
+          "metric_weight": 0.08093217247007053,
+          "baseline_contribution": 0.05567737869940997,
+          "share_repair_contribution": 0.010193522960977643,
+          "single_factor_gain": 0.04548385573843232
+        },
+        "8-14": {
+          "series": 7656,
+          "metric_weight": 0.1829864698816302,
+          "baseline_contribution": 0.1343941828648201,
+          "share_repair_contribution": 0.023559515562965413,
+          "single_factor_gain": 0.1108346673018547
+        },
+        "15-21": {
+          "series": 5622,
+          "metric_weight": 0.24941808171200103,
+          "baseline_contribution": 0.19751099634080493,
+          "share_repair_contribution": 0.03614572739891628,
+          "single_factor_gain": 0.16136526894188863
+        },
+        "22-28": {
+          "series": 4248,
+          "metric_weight": 0.4845700378493808,
+          "baseline_contribution": 0.41795168858275844,
+          "share_repair_contribution": 0.10115385735001423,
+          "single_factor_gain": 0.31679783123274424
+        }
+      },
+      "archived_weight_max_error": null,
+      "observed_zero_store_days": 0,
+      "observed_zero_department_days": 0
+    },
+    {
+      "origin": 1857,
+      "dates": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "scores": {
+        "000": {
+          "wrmsse": 0.7290080710783564,
+          "by_level": {
+            "Total": 0.5070589890863989,
+            "State": 0.5693775371133777,
+            "Store": 0.6812236172357153,
+            "Category": 0.6160490333124788,
+            "Department": 0.7065840336365711,
+            "State × category": 0.675117587418372,
+            "State × department": 0.747359678835322,
+            "Store × category": 0.7738469753898072,
+            "Store × department": 0.831554255997139,
+            "Item": 0.8973984211912593,
+            "State × item": 0.8817724267328024,
+            "Store × item": 0.8607542969910323
+          }
+        },
+        "100": {
+          "wrmsse": 0.4567362807057089,
+          "by_level": {
+            "Total": 3.649258931877919e-15,
+            "State": 5.141694216517933e-15,
+            "Store": 8.466230358224682e-15,
+            "Category": 0.3861347368995729,
+            "Department": 0.5341039811849211,
+            "State × category": 0.4024000683532067,
+            "State × department": 0.5427038533786306,
+            "Store × category": 0.42612727188518595,
+            "Store × department": 0.5761590878690582,
+            "Item": 0.8845567953089761,
+            "State × item": 0.8731671886634749,
+            "Store × item": 0.8554823849254626
+          }
+        },
+        "010": {
+          "wrmsse": 0.6317264089145794,
+          "by_level": {
+            "Total": 0.5070589890864006,
+            "State": 0.5693775371133778,
+            "Store": 0.6812236172357157,
+            "Category": 0.48537534290222284,
+            "Department": 0.4791112059706454,
+            "State × category": 0.5349608089068242,
+            "State × department": 0.516930689912166,
+            "Store × category": 0.6189430690741734,
+            "Store × department": 0.5780507260960122,
+            "Item": 0.8808393002944334,
+            "State × item": 0.8728887318157027,
+            "Store × item": 0.8559568885672805
+          }
+        },
+        "001": {
+          "wrmsse": 0.574259265717911,
+          "by_level": {
+            "Total": 0.5070589890864065,
+            "State": 0.5693775371133757,
+            "Store": 0.681223617235716,
+            "Category": 0.6160490333124824,
+            "Department": 0.7065840336365717,
+            "State × category": 0.675117587418372,
+            "State × department": 0.747359678835322,
+            "Store × category": 0.7738469753898076,
+            "Store × department": 0.8315542559971391,
+            "Item": 0.3016611434894599,
+            "State × item": 0.26146142346378465,
+            "Store × item": 0.2198169136364942
+          }
+        },
+        "110": {
+          "wrmsse": 0.2151627299395111,
+          "by_level": {
+            "Total": 8.394501076495622e-16,
+            "State": 1.2437911466062029e-15,
+            "Store": 2.260190934897423e-15,
+            "Category": 1.0975456677757637e-15,
+            "Department": 1.354077376546479e-15,
+            "State × category": 1.6485303655012552e-15,
+            "State × department": 1.9669441419797924e-15,
+            "Store × category": 2.787292374577987e-15,
+            "Store × department": 3.226133212856372e-15,
+            "Item": 0.8669064098281747,
+            "State × item": 0.8642846149045865,
+            "Store × item": 0.8507617345413556
+          }
+        },
+        "101": {
+          "wrmsse": 0.28509199079571595,
+          "by_level": {
+            "Total": 3.356202660977673e-15,
+            "State": 5.245371287305158e-15,
+            "Store": 8.987825733023669e-15,
+            "Category": 0.3861347368995731,
+            "Department": 0.534103981184922,
+            "State × category": 0.402400068353208,
+            "State × department": 0.5427038533786314,
+            "Store × category": 0.4261272718851861,
+            "Store × department": 0.5761590878690585,
+            "Item": 0.21906054601544747,
+            "State × item": 0.1831994602777712,
+            "Store × item": 0.15121488368477595
+          }
+        },
+        "011": {
+          "wrmsse": 0.4586620988522059,
+          "by_level": {
+            "Total": 0.5070589890863896,
+            "State": 0.5693775371133867,
+            "Store": 0.6812236172357158,
+            "Category": 0.4853753429022218,
+            "Department": 0.47911120597064666,
+            "State × category": 0.5349608089068261,
+            "State × department": 0.5169306899121656,
+            "Store × category": 0.6189430690741736,
+            "Store × department": 0.5780507260960122,
+            "Item": 0.2017112734047091,
+            "State × item": 0.17901729374249675,
+            "Store × item": 0.1521846327817264
+          }
+        },
+        "111": {
+          "wrmsse": 9.97163271639137e-17,
+          "by_level": {
+            "Total": 6.247821937256679e-17,
+            "State": 7.331844716544637e-17,
+            "Store": 1.1391415562874983e-16,
+            "Category": 7.520563184580011e-17,
+            "Department": 9.568548055934944e-17,
+            "State × category": 1.0154863050183187e-16,
+            "State × department": 1.311500249705168e-16,
+            "Store × category": 1.5197847190729386e-16,
+            "Store × department": 1.8717907196833616e-16,
+            "Item": 6.707228387219192e-17,
+            "State × item": 6.956880332148157e-17,
+            "Store × item": 6.749670485339994e-17
+          }
+        }
+      },
+      "single_factor_gain": {
+        "store_total": 0.27227179037264754,
+        "department_share_within_store": 0.09728166216377698,
+        "item_share_within_store_department": 0.15474880536044544
+      },
+      "mean_marginal_gain_across_all_orders": {
+        "store_total": 0.3612664553911616,
+        "department_share_within_store": 0.18698633725848138,
+        "item_share_within_store_department": 0.18075527842871322
+      },
+      "groups_for_item_share_repair": {
+        "price_gap": {
+          "series": 8,
+          "metric_weight": 0.00016242859127303807,
+          "baseline_contribution": 0.00011242974133940831,
+          "share_repair_contribution": 2.6229475381934944e-05,
+          "single_factor_gain": 8.620026595747336e-05
+        },
+        "0": {
+          "series": 2481,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "1-7": {
+          "series": 9121,
+          "metric_weight": 0.06829606091642217,
+          "baseline_contribution": 0.048704600960956544,
+          "share_repair_contribution": 0.009443728718043148,
+          "single_factor_gain": 0.03926087224291339
+        },
+        "8-14": {
+          "series": 7799,
+          "metric_weight": 0.16176976863645642,
+          "baseline_contribution": 0.12452875250921186,
+          "share_repair_contribution": 0.02475916477435216,
+          "single_factor_gain": 0.0997695877348597
+        },
+        "15-21": {
+          "series": 5917,
+          "metric_weight": 0.22726601494576348,
+          "baseline_contribution": 0.18596538186611095,
+          "share_repair_contribution": 0.0403024381085536,
+          "single_factor_gain": 0.14566294375755737
+        },
+        "22-28": {
+          "series": 5164,
+          "metric_weight": 0.5425057269100849,
+          "baseline_contribution": 0.5014431319134136,
+          "share_repair_contribution": 0.1452853525601634,
+          "single_factor_gain": 0.3561577793532502
+        }
+      },
+      "archived_weight_max_error": null,
+      "observed_zero_store_days": 0,
+      "observed_zero_department_days": 0
+    },
+    {
+      "origin": 1885,
+      "dates": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "scores": {
+        "000": {
+          "wrmsse": 0.6545314140745537,
+          "by_level": {
+            "Total": 0.41900456337476333,
+            "State": 0.5184432832376422,
+            "Store": 0.5831166418059127,
+            "Category": 0.4917634271377413,
+            "Department": 0.6187254377519674,
+            "State × category": 0.5869673629012374,
+            "State × department": 0.684056214912753,
+            "Store × category": 0.6592323396594819,
+            "Store × department": 0.7302047333419666,
+            "Item": 0.8611943687410845,
+            "State × item": 0.8567523136838922,
+            "Store × item": 0.8449162823462024
+          }
+        },
+        "100": {
+          "wrmsse": 0.4057516177105191,
+          "by_level": {
+            "Total": 3.4112122338956528e-15,
+            "State": 4.564161779219993e-15,
+            "Store": 7.525382572249098e-15,
+            "Category": 0.2693517718416118,
+            "Department": 0.4402866548709509,
+            "State × category": 0.3035842133801147,
+            "State × department": 0.4614107532876232,
+            "Store × category": 0.3592885274325401,
+            "Store × department": 0.5103007162215057,
+            "Item": 0.8430348912451158,
+            "State × item": 0.8432436874056152,
+            "Store × item": 0.8385181968411358
+          }
+        },
+        "010": {
+          "wrmsse": 0.5705573231678817,
+          "by_level": {
+            "Total": 0.4190045633747634,
+            "State": 0.5184432832376427,
+            "Store": 0.5831166418059135,
+            "Category": 0.40568152255142476,
+            "Department": 0.40005280995854,
+            "State × category": 0.490897374644319,
+            "State × department": 0.4731743963333072,
+            "Store × category": 0.5296379067751343,
+            "Store × department": 0.49371045822223425,
+            "Item": 0.8457536587805707,
+            "State × item": 0.8473908523684714,
+            "Store × item": 0.8398244099622584
+          }
+        },
+        "001": {
+          "wrmsse": 0.49740481679458143,
+          "by_level": {
+            "Total": 0.41900456337476244,
+            "State": 0.5184432832376409,
+            "Store": 0.5831166418059134,
+            "Category": 0.4917634271377407,
+            "Department": 0.6187254377519656,
+            "State × category": 0.5869673629012369,
+            "State × department": 0.684056214912753,
+            "Store × category": 0.6592323396594819,
+            "Store × department": 0.7302047333419668,
+            "Item": 0.2556153027855657,
+            "State × item": 0.2308864082768228,
+            "Store × item": 0.19084208634912636
+          }
+        },
+        "110": {
+          "wrmsse": 0.20781569643842623,
+          "by_level": {
+            "Total": 1.0484821032671994e-15,
+            "State": 1.442303022821424e-15,
+            "Store": 2.4034928125479326e-15,
+            "Category": 1.3872601541956009e-15,
+            "Department": 1.656199790736595e-15,
+            "State × category": 1.984476939841307e-15,
+            "State × department": 2.267874077313301e-15,
+            "Store × category": 3.067251043214879e-15,
+            "Store × department": 3.4834648351021637e-15,
+            "Item": 0.8269749277039666,
+            "State × item": 0.8335365805461945,
+            "Store × item": 0.833276849010935
+          }
+        },
+        "101": {
+          "wrmsse": 0.23407928490325292,
+          "by_level": {
+            "Total": 3.8670948399380265e-15,
+            "State": 4.937360188300181e-15,
+            "Store": 8.189138096179564e-15,
+            "Category": 0.26935177184161185,
+            "Department": 0.440286654870951,
+            "State × category": 0.3035842133801145,
+            "State × department": 0.46141075328762293,
+            "Store × category": 0.3592885274325402,
+            "Store × department": 0.5103007162215057,
+            "Item": 0.17881460933182305,
+            "State × item": 0.1549224265786141,
+            "Store × item": 0.1309917458942344
+          }
+        },
+        "011": {
+          "wrmsse": 0.3979420681734524,
+          "by_level": {
+            "Total": 0.4190045633747723,
+            "State": 0.5184432832376481,
+            "Store": 0.5831166418059143,
+            "Category": 0.4056815225514262,
+            "Department": 0.4000528099585402,
+            "State × category": 0.4908973746443213,
+            "State × department": 0.4731743963333075,
+            "Store × category": 0.5296379067751347,
+            "Store × department": 0.49371045822223447,
+            "Item": 0.17071620737210116,
+            "State × item": 0.16064020234070797,
+            "Store × item": 0.13022945146531995
+          }
+        },
+        "111": {
+          "wrmsse": 1.1172931017061057e-16,
+          "by_level": {
+            "Total": 7.487638340411921e-17,
+            "State": 9.181386937987626e-17,
+            "Store": 1.3448307319622867e-16,
+            "Category": 8.655025640580326e-17,
+            "Department": 1.0487780192923955e-16,
+            "State × category": 1.2039705371234817e-16,
+            "State × department": 1.454932768961472e-16,
+            "Store × category": 1.7035447083990785e-16,
+            "Store × department": 1.9957455885693429e-16,
+            "Item": 6.924526328298195e-17,
+            "State × item": 7.310169257816274e-17,
+            "Store × item": 6.99840215655777e-17
+          }
+        }
+      },
+      "single_factor_gain": {
+        "store_total": 0.24877979636403463,
+        "department_share_within_store": 0.08397409090667207,
+        "item_share_within_store_department": 0.1571265972799723
+      },
+      "mean_marginal_gain_across_all_orders": {
+        "store_total": 0.3199184812826263,
+        "department_share_within_store": 0.15558423691884526,
+        "item_share_within_store_department": 0.17902869587308204
+      },
+      "groups_for_item_share_repair": {
+        "price_gap": {
+          "series": 0,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "0": {
+          "series": 2149,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "1-7": {
+          "series": 9016,
+          "metric_weight": 0.06892682306950815,
+          "baseline_contribution": 0.050447237900612896,
+          "share_repair_contribution": 0.008715152808129551,
+          "single_factor_gain": 0.04173208509248334
+        },
+        "8-14": {
+          "series": 8079,
+          "metric_weight": 0.17074868929573658,
+          "baseline_contribution": 0.13348743653737247,
+          "share_repair_contribution": 0.023492698624251608,
+          "single_factor_gain": 0.10999473791312085
+        },
+        "15-21": {
+          "series": 6049,
+          "metric_weight": 0.2300719694361972,
+          "baseline_contribution": 0.18917963975128588,
+          "share_repair_contribution": 0.03628853808751965,
+          "single_factor_gain": 0.15289110166376618
+        },
+        "22-28": {
+          "series": 5197,
+          "metric_weight": 0.530252518198558,
+          "baseline_contribution": 0.47180196815693126,
+          "share_repair_contribution": 0.12234569682922551,
+          "single_factor_gain": 0.34945627132770574
+        }
+      },
+      "archived_weight_max_error": null,
+      "observed_zero_store_days": 0,
+      "observed_zero_department_days": 0
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "scores": {
+        "000": {
+          "wrmsse": 0.676358084662822,
+          "by_level": {
+            "Total": 0.49086238856436365,
+            "State": 0.5311356854083568,
+            "Store": 0.6145748401354382,
+            "Category": 0.5607048857934371,
+            "Department": 0.653178401820718,
+            "State × category": 0.6113543233015881,
+            "State × department": 0.6894625725505567,
+            "Store × category": 0.6828890845075607,
+            "Store × department": 0.75325295075938,
+            "Item": 0.8440098694338893,
+            "State × item": 0.8425111243266467,
+            "Store × item": 0.8423608893519279
+          }
+        },
+        "100": {
+          "wrmsse": 0.41331295680651037,
+          "by_level": {
+            "Total": 3.312639454123742e-15,
+            "State": 4.450328931226084e-15,
+            "Store": 8.398251969051452e-15,
+            "Category": 0.3152964516199823,
+            "Department": 0.4509188531056976,
+            "State × category": 0.329579689170261,
+            "State × department": 0.47114842566099846,
+            "Store × category": 0.36848731152934444,
+            "Store × department": 0.5224971874621921,
+            "Item": 0.8301139005745699,
+            "State × item": 0.8333531864947122,
+            "Store × item": 0.8383604760603502
+          }
+        },
+        "010": {
+          "wrmsse": 0.5940042874278965,
+          "by_level": {
+            "Total": 0.49086238856436654,
+            "State": 0.5311356854083567,
+            "Store": 0.6145748401354388,
+            "Category": 0.46977346913163137,
+            "Department": 0.46086763844536294,
+            "State × category": 0.49998055417428394,
+            "State × department": 0.4806788893941428,
+            "Store × category": 0.5549929017799147,
+            "Store × department": 0.51414093130598,
+            "Item": 0.8362313069777806,
+            "State × item": 0.8370184724442317,
+            "Store × item": 0.837794371373267
+          }
+        },
+        "001": {
+          "wrmsse": 0.5227297400070807,
+          "by_level": {
+            "Total": 0.49086238856437187,
+            "State": 0.5311356854083549,
+            "Store": 0.6145748401354378,
+            "Category": 0.5607048857934382,
+            "Department": 0.6531784018207186,
+            "State × category": 0.6113543233015866,
+            "State × department": 0.6894625725505567,
+            "Store × category": 0.6828890845075603,
+            "Store × department": 0.75325295075938,
+            "Item": 0.2661876404445505,
+            "State × item": 0.2278604433082347,
+            "Store × item": 0.1912936634907791
+          }
+        },
+        "110": {
+          "wrmsse": 0.20740340177137292,
+          "by_level": {
+            "Total": 7.638105068787806e-16,
+            "State": 1.2815934386770495e-15,
+            "Store": 2.293850279477144e-15,
+            "Category": 1.0456498632710878e-15,
+            "Department": 1.3234444975800252e-15,
+            "State × category": 1.6454458695470924e-15,
+            "State × department": 2.0342712864220066e-15,
+            "Store × category": 2.8865216401256134e-15,
+            "Store × department": 3.336237388214075e-15,
+            "Item": 0.8243666049950238,
+            "State × item": 0.8296580463055054,
+            "Store × item": 0.8348161699559293
+          }
+        },
+        "101": {
+          "wrmsse": 0.24332623912364362,
+          "by_level": {
+            "Total": 3.753911065313994e-15,
+            "State": 4.86757887050193e-15,
+            "Store": 8.87699118018916e-15,
+            "Category": 0.3152964516199822,
+            "Department": 0.4509188531056982,
+            "State × category": 0.32957968917026115,
+            "State × department": 0.47114842566099824,
+            "Store × category": 0.36848731152934444,
+            "Store × department": 0.5224971874621923,
+            "Item": 0.17779767991082718,
+            "State × item": 0.15339586195929222,
+            "Store × item": 0.13079340906511022
+          }
+        },
+        "011": {
+          "wrmsse": 0.42437195327649535,
+          "by_level": {
+            "Total": 0.4908623885643475,
+            "State": 0.531135685408355,
+            "Store": 0.6145748401354398,
+            "Category": 0.4697734691316291,
+            "Department": 0.46086763844536305,
+            "State × category": 0.49998055417428544,
+            "State × department": 0.4806788893941434,
+            "Store × category": 0.5549929017799147,
+            "Store × department": 0.5141409313059802,
+            "Item": 0.18751969967421533,
+            "State × item": 0.15832342642344155,
+            "Store × item": 0.12961301488082902
+          }
+        },
+        "111": {
+          "wrmsse": 1.0242426426242892e-16,
+          "by_level": {
+            "Total": 4.489713931465419e-17,
+            "State": 6.747241606582586e-17,
+            "Store": 1.165706147093849e-16,
+            "Category": 6.081773246688564e-17,
+            "Department": 9.553315257776844e-17,
+            "State × category": 1.0184205475978978e-16,
+            "State × department": 1.4582702722626064e-16,
+            "Store × category": 1.6794533140825982e-16,
+            "Store × department": 2.1582320275933217e-16,
+            "Item": 6.79705651655953e-17,
+            "State × item": 7.261376833589519e-17,
+            "Store × item": 7.177816635949521e-17
+          }
+        }
+      },
+      "single_factor_gain": {
+        "store_total": 0.2630451278563116,
+        "department_share_within_store": 0.08235379723492553,
+        "item_share_within_store_department": 0.15362834465574127
+      },
+      "mean_marginal_gain_across_all_orders": {
+        "store_total": 0.34013975813426245,
+        "department_share_within_store": 0.1592712357471435,
+        "item_share_within_store_department": 0.176947090781416
+      },
+      "groups_for_item_share_repair": {
+        "price_gap": {
+          "series": 0,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "0": {
+          "series": 1587,
+          "metric_weight": 0.0,
+          "baseline_contribution": 0.0,
+          "share_repair_contribution": 0.0,
+          "single_factor_gain": 0.0
+        },
+        "1-7": {
+          "series": 9106,
+          "metric_weight": 0.07036645958349841,
+          "baseline_contribution": 0.05241907774161758,
+          "share_repair_contribution": 0.008629542801987248,
+          "single_factor_gain": 0.04378953493963034
+        },
+        "8-14": {
+          "series": 8251,
+          "metric_weight": 0.16773644051597789,
+          "baseline_contribution": 0.12954783796717587,
+          "share_repair_contribution": 0.02234224953198721,
+          "single_factor_gain": 0.10720558843518865
+        },
+        "15-21": {
+          "series": 6289,
+          "metric_weight": 0.2298894766274635,
+          "baseline_contribution": 0.1876401962853202,
+          "share_repair_contribution": 0.03537480472850041,
+          "single_factor_gain": 0.15226539155681976
+        },
+        "22-28": {
+          "series": 5257,
+          "metric_weight": 0.5320076232730603,
+          "baseline_contribution": 0.4727537773578142,
+          "share_repair_contribution": 0.12494706642830423,
+          "single_factor_gain": 0.34780671092951
+        }
+      },
+      "archived_weight_max_error": 4.998996686435622e-13,
+      "observed_zero_store_days": 0,
+      "observed_zero_department_days": 0
+    }
+  ],
+  "mean_baseline": 0.6650062338668986,
+  "development_means": {
+    "single_factor_gain": {
+      "store_total": 0.24997900042841364,
+      "department_share_within_store": 0.0859386479460002,
+      "item_share_within_store_department": 0.15523872075461279
+    },
+    "mean_marginal_gain_across_all_orders": {
+      "store_total": 0.3253108313407194,
+      "department_share_within_store": 0.16168565669641766,
+      "item_share_within_store_department": 0.1780097458297614
+    }
+  },
+  "joint_leading_windows": {
+    "store_total": 4,
+    "department_share_within_store": 0,
+    "item_share_within_store_department": 0
+  },
+  "supported_main_scoring_gap": "store_total"
+}

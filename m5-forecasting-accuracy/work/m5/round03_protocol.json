@@ -1,0 +1,22 @@
+{
+  "development_origins": [1857, 1885, 1913],
+  "confirmation_origin": 1549,
+  "confirmation_dates": ["2015-04-27", "2015-05-24"],
+  "baseline": "A is the frozen global LightGBM and cached predictions from round two.",
+  "recipes": {
+    "R": "Update last_1, last_7, sales_mean_7 and sales_mean_28 as each target day approaches. Use observed sales only through the evaluation origin and feed the model's own floating-point predictions afterward.",
+    "S": "Add the mean daily sales of the same item at other stores for the preceding 7 and 28 days at the fixed origin.",
+    "A+R": "Equal arithmetic mean of A and R point predictions."
+  },
+  "basis": {
+    "R": "The current model uses the same origin's short sales history throughout 28 forecast days. Rolling forward may better represent recent sales and may propagate its own errors.",
+    "S": "Same-item residuals across stores were positively correlated in all three development windows relative to a department-matched item shuffle."
+  },
+  "control": "Preserve target rows, LightGBM parameters and rounds. R preserves horizon, price and calendar columns and leaves other sales columns at the fixed origin. S reads only sales through the fixed origin. Score the original M5 archive final window only as the prior-round reference.",
+  "selection": {
+    "minimum_mean_wrmsse_gain": 0.005,
+    "minimum_winning_windows": 2,
+    "tie_order": ["R", "A+R", "S"],
+    "minimum_confirmation_gain_exclusive": 0.0
+  }
+}

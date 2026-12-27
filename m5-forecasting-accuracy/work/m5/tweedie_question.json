@@ -1,0 +1,11 @@
+{
+  "observation": "按门店 × 部门分组在 2014 和 2016 的试跑均退步。",
+  "competing_explanations": "中间层误差可能对损失函数敏感，也可能主要来自销量或日节奏的特征不足。",
+  "baseline": "复用 Kaggle 私榜 0.63721 的全局直接 Poisson LightGBM 在相同历史窗的预测。",
+  "change": "将训练目标换为 Tweedie，固定 variance power 为 1.1，沿用训练行、特征、超参数与 100 轮预算。",
+  "decision": "两窗平均改善至少 0.005，且单窗最多退步 0.005，才补齐七个开发窗；沿用跨年晋级规则和独立确认窗。",
+  "variance_power": 1.1,
+  "pilot_origins": [1213, 1885],
+  "minimum_pilot_gain": 0.005,
+  "maximum_pilot_window_loss": 0.005
+}

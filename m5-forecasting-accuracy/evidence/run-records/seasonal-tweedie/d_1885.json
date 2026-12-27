@@ -1,0 +1,187 @@
+{
+  "scores": {
+    "recent_poisson": {
+      "wrmsse": 0.6771304553758003,
+      "by_level": {
+        "Total": 0.48201628404932945,
+        "State": 0.5425965382807346,
+        "Store": 0.593972719701918,
+        "Category": 0.54518056792041,
+        "Department": 0.6681720063207202,
+        "State × category": 0.6080224685480077,
+        "State × department": 0.7078193436326184,
+        "Store × category": 0.669933020955072,
+        "Store × department": 0.7454418190473994,
+        "Item": 0.8623595458547688,
+        "State × item": 0.8549167979618403,
+        "Store × item": 0.8451343522367859
+      }
+    },
+    "recent_tweedie": {
+      "wrmsse": 0.6267491120545926,
+      "by_level": {
+        "Total": 0.41776482731525894,
+        "State": 0.4748541807763923,
+        "Store": 0.5259296797936256,
+        "Category": 0.4885550544601277,
+        "Department": 0.6018694497490695,
+        "State × category": 0.5495566065587161,
+        "State × department": 0.6425400896387974,
+        "Store × category": 0.6101752314662138,
+        "Store × department": 0.6858801685634759,
+        "Item": 0.8466430388566093,
+        "State × item": 0.8431464586710294,
+        "Store × item": 0.8340745588057946
+      }
+    },
+    "seasonal_poisson": {
+      "wrmsse": 0.6545314140745537,
+      "by_level": {
+        "Total": 0.4190045633747632,
+        "State": 0.5184432832376422,
+        "Store": 0.5831166418059128,
+        "Category": 0.4917634271377413,
+        "Department": 0.6187254377519674,
+        "State × category": 0.5869673629012373,
+        "State × department": 0.684056214912753,
+        "Store × category": 0.6592323396594819,
+        "Store × department": 0.7302047333419667,
+        "Item": 0.8611943687410845,
+        "State × item": 0.8567523136838923,
+        "Store × item": 0.8449162823462025
+      }
+    },
+    "seasonal_tweedie": {
+      "wrmsse": 0.587524372008159,
+      "by_level": {
+        "Total": 0.3133905824210632,
+        "State": 0.41620184463007914,
+        "Store": 0.49423116456440525,
+        "Category": 0.41710432883672943,
+        "Department": 0.5281547180222611,
+        "State × category": 0.5090986296674076,
+        "State × department": 0.596059488388743,
+        "Store × category": 0.5918010425941509,
+        "Store × department": 0.6592280413220533,
+        "Item": 0.8440792679032748,
+        "State × item": 0.844254585474474,
+        "Store × item": 0.8366887702732674
+      }
+    }
+  },
+  "exclusions": [],
+  "gain_vs_poisson_arms": {
+    "recent_poisson": 0.08960608336764131,
+    "seasonal_poisson": 0.06700704206639474
+  },
+  "gain_from_seasonal_inputs_for_tweedie": 0.039224740046433615,
+  "tweedie_interaction": 0.016625698745187045,
+  "origin": 1885,
+  "dates": [
+    "2016-03-28",
+    "2016-04-24"
+  ],
+  "stamps": {
+    "environment": {
+      "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+      "code_sha256": {
+        "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+        "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+        "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+      },
+      "versions": {
+        "python": "3.12.3",
+        "lightgbm": "4.6.0",
+        "numpy": "2.4.4",
+        "pandas": "3.1.1",
+        "scipy": "1.17.1"
+      },
+      "features": [
+        "item",
+        "department",
+        "category",
+        "store",
+        "state",
+        "weekday",
+        "month",
+        "event_1",
+        "event_2",
+        "snap",
+        "horizon",
+        "price",
+        "price_over_last_28_days",
+        "last_1",
+        "last_7",
+        "last_14",
+        "last_28",
+        "sales_mean_7",
+        "sales_mean_28",
+        "sales_mean_84",
+        "sales_std_28",
+        "nonzero_fraction_28",
+        "same_weekday_mean_4",
+        "sales_52_weeks_ago"
+      ]
+    },
+    "source_predictions": {
+      "round02/baseline_predictions.npz": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+      "round03/confirmation_predictions.npz": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4",
+      "round04/confirmation_predictions.npz": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+    },
+    "official_baseline": {
+      "candidate": "direct",
+      "submission_ref": "59120733",
+      "file_name": "M5-round01-direct-submission.csv",
+      "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+      "status": "SubmissionStatus.COMPLETE",
+      "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+      "kaggle_public_wrmsse": "0.70733",
+      "kaggle_private_wrmsse": "0.63721",
+      "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+      "historical_local_public_wrmsse": 0.7073765508645079,
+      "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+      "public_wrmsse_difference_vs_round01": "0.00000",
+      "private_wrmsse_difference_vs_round01": "0.00000"
+    },
+    "code_sha256": "a478c23b82a559f4d8091cfa655806e99296eb4ed51bae898f7dcb322db92233",
+    "question_sha256": "40aeb7c740b2bcbec6ab0a231dbe0806208efd015a09cdc2e204ff7a44d0e074",
+    "split_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a",
+    "trial_files": {
+      "run_tweedie_trial.py": "09128e610785f96affa9f1269d1f8998c762eec910a0d066ea33bec38bf58840",
+      "tweedie_question.json": "e179506620cd26771c916b4f01ac4ecdf1fc48cbc65958ad615a088db6f25910",
+      "run_cross_year_screen.py": "04dc3ea6c2c77f36889f46bd568d604b74db79a84a37df37294484b0d0345282",
+      "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+      "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+    },
+    "factorial_files": {
+      "run_seasonal_tweedie.py": "c0eea3474d2cb265b0ce575967cd4a0b59ffc6ff84887834ba4c71e9eea51784",
+      "seasonal_tweedie_question.json": "1eca9ba48763f07b755a2ea5442b45e85f90e661e36b807933098527cd64bf04",
+      "run_round04.py": "80f6558abd2b5f20869957ea974925165f7832de0406914db89285f696610bd1",
+      "round04_protocol.json": "8775718ec4389fbda69cd8a6dfbd8fc92064bd5c2b3d7396c79ff8046b2ad8b9"
+    }
+  },
+  "predictions_sha256": "7faec0e2c2eba846e01e7d8596a9603f2c98fac61ed507026c3a8b43a8f65437",
+  "fresh_fit_timing": {
+    "seasonal_tweedie": {
+      "fit_seconds": 14.990048299999984,
+      "predict_seconds": 0.6911903000000166,
+      "trees": 100
+    }
+  },
+  "recent_origins": [
+    1717,
+    1745,
+    1773,
+    1801,
+    1829,
+    1857
+  ],
+  "seasonal_origins": [
+    1493,
+    1521,
+    1773,
+    1801,
+    1829,
+    1857
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "observation": "在四个已用窗口，代入真实门店周总量平均改善 0.04505 WRMSSE，代入真实门店日总量改善 0.24998。",
+  "competing_explanations": "周内销量分布可能由近期星期节律、上一年同期的日期分布或日历事件与 SNAP 共同决定。",
+  "baseline": "第四轮已经重放的同期直接模型，在四个已用窗口做同一批配对检验。",
+  "change": "三种候选各自只改每家店的周内日销量比例，沿用基线的周总量和每一天的店内商品占比。",
+  "decision": "平均总 WRMSSE 改善至少 0.005、赢至少三窗且 2015 年压力窗退步不超过 0.005 的候选中，只锁定平均改善最大者到预留历史确认窗。",
+  "development_origins": [1549, 1857, 1885, 1913],
+  "stress_origin": 1549,
+  "confirmation_origin": 1521,
+  "confirmation_dates": ["2015-03-30", "2015-04-26"],
+  "tie_order": ["recent_weekday", "year_ago", "calendar_ridge"],
+  "calendar_model": "Ridge on normalized log of store-day units, using recent/annual normalized profiles and weekday, store-by-weekday, store-by-SNAP, month, event name and event type indicators. Fit at the six round-four training origins.",
+  "ridge_alpha": 10.0,
+  "minimum_mean_gain": 0.005,
+  "minimum_window_wins": 3,
+  "maximum_stress_loss": 0.005,
+  "minimum_confirmation_gain_exclusive": 0.0
+}

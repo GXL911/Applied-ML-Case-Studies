@@ -1,0 +1,27 @@
+{
+  "status": "READY_FOR_KAGGLE",
+  "candidate": "e042",
+  "run_directory": "artifacts/experiments/kaggle-e042-20261130T173706506620Z",
+  "csv_sha256": "d5db9e76b09402729cad5e47a2f9e2624ee9188f64588f0b868e783bda8b0d66",
+  "driver_sha256": "66471dbb37ac3d56926cc91bbe5322b0998e8e631a6ed573eb95a9f35068cef4",
+  "local_audit_sha256": "c8df4a065e713334f76ccc8b408777a84ba58a587041ae3ac7234d9d56f220aa",
+  "parent_scores_sha256": "43cf4a7f3a2b5e3b7c5588eb0d5b045bcc092ea95a64e8f75737ddc1346a9f93",
+  "sample_sha256": "50d7e0d6fcfc6e498efc297001f252101512ccdcb34aefbde6db98f8242a3626",
+  "weights": {
+    "e040": 0.75,
+    "e039": 0.25
+  },
+  "parents": {
+    "e040": {
+      "ref": 59168114,
+      "file": "artifacts/experiments/kaggle-adaptive-20261130T171608124084Z/e040.csv",
+      "csv_sha256": "a7f857ac4a0b467337845340b6953517a4d6841c58657c174c7f4abd807589b4"
+    },
+    "e039": {
+      "ref": 59168097,
+      "file": "artifacts/experiments/kaggle-adaptive-20261130T171608124084Z/e039.csv",
+      "csv_sha256": "c86edebdd3c3d873d0350488d68b3d05d44eeb214f17fba50892c7c94cef3bec"
+    }
+  },
+  "rows": 506691
+}

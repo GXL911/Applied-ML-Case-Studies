@@ -1,0 +1,53 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "local_run": "20261128T093200839202Z",
+  "retrieved_at_utc": "2026-11-28T09:36:08.834426+00:00",
+  "submissions": {
+    "E015_recent": {
+      "submission_id": 59046287,
+      "filename": "E015_recent.csv",
+      "submitted_at": "2026-11-28T09:34:06.627000",
+      "status": "COMPLETE",
+      "public_auc": "0.79286",
+      "private_auc": "0.78621",
+      "error": null,
+      "csv_sha256": "12035eb499e8e450ef2f811bdddfc4c6381c5546d9325ec64006f2d53fca0100",
+      "csv_bytes": 1327865
+    },
+    "W_INST_30": {
+      "submission_id": 59046315,
+      "filename": "W_INST_30.csv",
+      "submitted_at": "2026-11-28T09:35:00.863000",
+      "status": "COMPLETE",
+      "public_auc": "0.79264",
+      "private_auc": "0.78810",
+      "error": null,
+      "csv_sha256": "b24e1984075056079d5e4e610016da7137069614c5728cb57f571fabfe352649",
+      "csv_bytes": 1328014
+    },
+    "K_INST_5": {
+      "submission_id": 59046325,
+      "filename": "K_INST_5.csv",
+      "submitted_at": "2026-11-28T09:35:11.427000",
+      "status": "COMPLETE",
+      "public_auc": "0.79322",
+      "private_auc": "0.78779",
+      "error": null,
+      "csv_sha256": "16faac4854d8e5e3631d3a491b6877060fe95c11adfbc1d07b2bf651d4db69d3",
+      "csv_bytes": 1327873
+    },
+    "K_INST_5_ORDER": {
+      "submission_id": 59046335,
+      "filename": "K_INST_5_ORDER.csv",
+      "submitted_at": "2026-11-28T09:35:32.137000",
+      "status": "COMPLETE",
+      "public_auc": "0.79225",
+      "private_auc": "0.78884",
+      "error": null,
+      "csv_sha256": "b15342d129120b2b5ebdb0c87be3a83da48e4a19f76d18e830ac0c617fe90fdd",
+      "csv_bytes": 1327655
+    }
+  }
+}

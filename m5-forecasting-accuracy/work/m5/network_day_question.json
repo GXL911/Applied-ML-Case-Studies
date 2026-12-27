@@ -1,0 +1,17 @@
+{
+  "observation": "当前日历版在历史确认窗把门店层改善了 0.01224，却使全网层退步了 0.01285，12 层总分只改善 0.00159。",
+  "competing_explanations": "门店日历模型可能缺少历史覆盖，独立门店预测也可能把共同的全网日节奏排错。",
+  "baseline": "当前已重放的门店日历提交版，在四个已用开发窗的原始预测。",
+  "change": "保持每店周总量和每天店内商品占比，比对长历史门店日历、全网日历约束、以及两者固定各半。",
+  "decision": "平均总 WRMSSE 改善至少 0.005、至少赢三窗、2015 压力窗最多退步 0.005 时，选择开发平均改善最大的一版。预留的 2014 确认窗也至少改善 0.005 才升级提交。",
+  "development_origins": [1549, 1857, 1885, 1913],
+  "stress_origin": 1549,
+  "confirmation_origin": 1185,
+  "confirmation_dates": ["2014-04-28", "2014-05-25"],
+  "confirmation_scoring": "Apply the existing positive-weight undefined-scale exclusion rule from pre-origin history to both forecasts.",
+  "minimum_mean_gain": 0.005,
+  "minimum_winning_windows": 3,
+  "maximum_stress_loss": 0.005,
+  "minimum_confirmation_gain": 0.005,
+  "order": ["long_calendar", "national_anchor", "equal_mix"]
+}

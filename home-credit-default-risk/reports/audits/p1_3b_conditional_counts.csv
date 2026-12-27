@@ -1,0 +1,176 @@
+table,group_field,group_value,metric,rows,flagged_rows,flagged_pct
+application_train.csv,NAME_INCOME_TYPE,Businessman,employment_sentinel,10,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Businessman,org_xna,10,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Businessman,ext_source_1_null,10,6,60.0
+application_train.csv,NAME_INCOME_TYPE,Commercial associate,employment_sentinel,71617,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Commercial associate,org_xna,71617,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Commercial associate,ext_source_1_null,71617,35700,49.84849965790245
+application_train.csv,NAME_INCOME_TYPE,Maternity leave,employment_sentinel,5,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Maternity leave,org_xna,5,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Maternity leave,ext_source_1_null,5,1,20.0
+application_train.csv,NAME_INCOME_TYPE,Pensioner,employment_sentinel,55362,55352,99.98193706874751
+application_train.csv,NAME_INCOME_TYPE,Pensioner,org_xna,55362,55352,99.98193706874751
+application_train.csv,NAME_INCOME_TYPE,Pensioner,ext_source_1_null,55362,42512,76.78913334055851
+application_train.csv,NAME_INCOME_TYPE,State servant,employment_sentinel,21703,0,0.0
+application_train.csv,NAME_INCOME_TYPE,State servant,org_xna,21703,0,0.0
+application_train.csv,NAME_INCOME_TYPE,State servant,ext_source_1_null,21703,10680,49.20978666543796
+application_train.csv,NAME_INCOME_TYPE,Student,employment_sentinel,18,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Student,org_xna,18,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Student,ext_source_1_null,18,9,50.0
+application_train.csv,NAME_INCOME_TYPE,Unemployed,employment_sentinel,22,22,100.0
+application_train.csv,NAME_INCOME_TYPE,Unemployed,org_xna,22,22,100.0
+application_train.csv,NAME_INCOME_TYPE,Unemployed,ext_source_1_null,22,15,68.18181818181819
+application_train.csv,NAME_INCOME_TYPE,Working,employment_sentinel,158774,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Working,org_xna,158774,0,0.0
+application_train.csv,NAME_INCOME_TYPE,Working,ext_source_1_null,158774,84455,53.19195838109514
+application_train.csv,FLAG_OWN_CAR,N,car_age_null,202924,202924,100.0
+application_train.csv,FLAG_OWN_CAR,Y,car_age_null,104587,5,0.004780708883513248
+application_test.csv,NAME_INCOME_TYPE,Businessman,employment_sentinel,1,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Businessman,org_xna,1,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Businessman,ext_source_1_null,1,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Commercial associate,employment_sentinel,11402,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Commercial associate,org_xna,11402,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Commercial associate,ext_source_1_null,11402,4039,35.42360989300123
+application_test.csv,NAME_INCOME_TYPE,Pensioner,employment_sentinel,9273,9273,100.0
+application_test.csv,NAME_INCOME_TYPE,Pensioner,org_xna,9273,9273,100.0
+application_test.csv,NAME_INCOME_TYPE,Pensioner,ext_source_1_null,9273,6095,65.72845896689313
+application_test.csv,NAME_INCOME_TYPE,State servant,employment_sentinel,3532,0,0.0
+application_test.csv,NAME_INCOME_TYPE,State servant,org_xna,3532,0,0.0
+application_test.csv,NAME_INCOME_TYPE,State servant,ext_source_1_null,3532,1166,33.01245753114383
+application_test.csv,NAME_INCOME_TYPE,Student,employment_sentinel,2,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Student,org_xna,2,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Student,ext_source_1_null,2,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Unemployed,employment_sentinel,1,1,100.0
+application_test.csv,NAME_INCOME_TYPE,Unemployed,org_xna,1,1,100.0
+application_test.csv,NAME_INCOME_TYPE,Unemployed,ext_source_1_null,1,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Working,employment_sentinel,24533,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Working,org_xna,24533,0,0.0
+application_test.csv,NAME_INCOME_TYPE,Working,ext_source_1_null,24533,9232,37.63094607263686
+application_test.csv,FLAG_OWN_CAR,N,car_age_null,32311,32311,100.0
+application_test.csv,FLAG_OWN_CAR,Y,car_age_null,16433,1,0.006085316132173066
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_DAYS_FIRST_DRAWING,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_DAYS_FIRST_DUE,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_DAYS_LAST_DUE_1ST_VERSION,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_DAYS_LAST_DUE,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_DAYS_TERMINATION,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,null_NFLAG_INSURED_ON_APPROVAL,1036781,39632,3.8226009157189416
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,sentinel_DAYS_FIRST_DRAWING,1036781,934444,90.12935229330013
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,sentinel_DAYS_FIRST_DUE,1036781,40645,3.9203071815552177
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,sentinel_DAYS_LAST_DUE_1ST_VERSION,1036781,93864,9.053406650006124
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,sentinel_DAYS_LAST_DUE,1036781,211221,20.372769176904285
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,sentinel_DAYS_TERMINATION,1036781,225913,21.789847614877203
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,interest_null,1036781,1030830,99.4260118578562
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,down_payment_null,1036781,374400,36.111772881640384
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,reject_xap,1036781,1036773,99.99922838092134
+previous_application.csv,NAME_CONTRACT_STATUS,Approved,reject_xna,1036781,8,0.0007716190786675296
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_DAYS_FIRST_DRAWING,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_DAYS_FIRST_DUE,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_DAYS_LAST_DUE_1ST_VERSION,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_DAYS_LAST_DUE,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_DAYS_TERMINATION,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,null_NFLAG_INSURED_ON_APPROVAL,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,sentinel_DAYS_FIRST_DRAWING,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,sentinel_DAYS_FIRST_DUE,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,sentinel_DAYS_LAST_DUE_1ST_VERSION,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,sentinel_DAYS_LAST_DUE,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,sentinel_DAYS_TERMINATION,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,interest_null,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,down_payment_null,316319,315676,99.7967241929824
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,reject_xap,316319,316319,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Canceled,reject_xna,316319,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_DAYS_FIRST_DRAWING,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_DAYS_FIRST_DUE,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_DAYS_LAST_DUE_1ST_VERSION,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_DAYS_LAST_DUE,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_DAYS_TERMINATION,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,null_NFLAG_INSURED_ON_APPROVAL,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,sentinel_DAYS_FIRST_DRAWING,290678,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,sentinel_DAYS_FIRST_DUE,290678,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,sentinel_DAYS_LAST_DUE_1ST_VERSION,290678,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,sentinel_DAYS_LAST_DUE,290678,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,sentinel_DAYS_TERMINATION,290678,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,interest_null,290678,290678,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,down_payment_null,290678,203326,69.94887814007252
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,reject_xap,290678,1,0.000344023283495827
+previous_application.csv,NAME_CONTRACT_STATUS,Refused,reject_xna,290678,5236,1.8013059123841502
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_DAYS_FIRST_DRAWING,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_DAYS_FIRST_DUE,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_DAYS_LAST_DUE_1ST_VERSION,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_DAYS_LAST_DUE,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_DAYS_TERMINATION,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,null_NFLAG_INSURED_ON_APPROVAL,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,sentinel_DAYS_FIRST_DRAWING,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,sentinel_DAYS_FIRST_DUE,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,sentinel_DAYS_LAST_DUE_1ST_VERSION,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,sentinel_DAYS_LAST_DUE,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,sentinel_DAYS_TERMINATION,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,interest_null,26436,26436,100.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,down_payment_null,26436,2442,9.237403540626419
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,reject_xap,26436,0,0.0
+previous_application.csv,NAME_CONTRACT_STATUS,Unused offer,reject_xna,26436,0,0.0
+bureau.csv,CREDIT_ACTIVE,Active,null_AMT_ANNUITY,630607,431549,68.43390574478241
+bureau.csv,CREDIT_ACTIVE,Active,null_AMT_CREDIT_MAX_OVERDUE,630607,412174,65.36146918762398
+bureau.csv,CREDIT_ACTIVE,Active,null_DAYS_ENDDATE_FACT,630607,628638,99.68776115710736
+bureau.csv,CREDIT_ACTIVE,Active,null_AMT_CREDIT_SUM_DEBT,630607,73547,11.662889882288018
+bureau.csv,CREDIT_ACTIVE,Active,null_AMT_CREDIT_SUM_LIMIT,630607,173318,27.484312733604288
+bureau.csv,CREDIT_ACTIVE,Bad debt,null_AMT_ANNUITY,21,20,95.23809523809524
+bureau.csv,CREDIT_ACTIVE,Bad debt,null_AMT_CREDIT_MAX_OVERDUE,21,6,28.571428571428573
+bureau.csv,CREDIT_ACTIVE,Bad debt,null_DAYS_ENDDATE_FACT,21,11,52.38095238095238
+bureau.csv,CREDIT_ACTIVE,Bad debt,null_AMT_CREDIT_SUM_DEBT,21,6,28.571428571428573
+bureau.csv,CREDIT_ACTIVE,Bad debt,null_AMT_CREDIT_SUM_LIMIT,21,9,42.857142857142854
+bureau.csv,CREDIT_ACTIVE,Closed,null_AMT_ANNUITY,1079273,790651,73.25773923743112
+bureau.csv,CREDIT_ACTIVE,Closed,null_AMT_CREDIT_MAX_OVERDUE,1079273,707301,65.53494806226043
+bureau.csv,CREDIT_ACTIVE,Closed,null_DAYS_ENDDATE_FACT,1079273,125,0.011581870388678304
+bureau.csv,CREDIT_ACTIVE,Closed,null_AMT_CREDIT_SUM_DEBT,1079273,180543,16.728205004665178
+bureau.csv,CREDIT_ACTIVE,Closed,null_AMT_CREDIT_SUM_LIMIT,1079273,413524,38.31505096486246
+bureau.csv,CREDIT_ACTIVE,Sold,null_AMT_ANNUITY,6527,4571,70.03217404626935
+bureau.csv,CREDIT_ACTIVE,Sold,null_AMT_CREDIT_MAX_OVERDUE,6527,5007,76.71211889076146
+bureau.csv,CREDIT_ACTIVE,Sold,null_DAYS_ENDDATE_FACT,6527,4879,74.75103416577295
+bureau.csv,CREDIT_ACTIVE,Sold,null_AMT_CREDIT_SUM_DEBT,6527,3573,54.74184158112456
+bureau.csv,CREDIT_ACTIVE,Sold,null_AMT_CREDIT_SUM_LIMIT,6527,4929,75.51708288647158
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Active,drawing_atm_null,3698436,721708,19.513870187289978
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Active,payment_null,3698436,741380,20.04577069874942
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Active,limit_zero,3698436,700153,18.931056262701315
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Active,balance_negative,3698436,2344,0.06337814146304005
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Approved,drawing_atm_null,5,5,100.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Approved,payment_null,5,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Approved,limit_zero,5,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Approved,balance_negative,5,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Completed,drawing_atm_null,128918,22805,17.689539086861416
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Completed,payment_null,128918,22540,17.483982066119548
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Completed,limit_zero,128918,52837,40.98496718844537
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Completed,balance_negative,128918,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Demand,drawing_atm_null,1365,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Demand,payment_null,1365,100,7.326007326007326
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Demand,limit_zero,1365,275,20.146520146520146
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Demand,balance_negative,1365,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Refused,drawing_atm_null,17,17,100.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Refused,payment_null,17,1,5.882352941176471
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Refused,limit_zero,17,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Refused,balance_negative,17,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Sent proposal,drawing_atm_null,513,439,85.57504873294347
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Sent proposal,payment_null,513,45,8.771929824561404
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Sent proposal,limit_zero,513,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Sent proposal,balance_negative,513,0,0.0
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Signed,drawing_atm_null,11058,4842,43.78730330982094
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Signed,payment_null,11058,3922,35.4675348164225
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Signed,limit_zero,11058,558,5.046120455778622
+credit_card_balance.csv,NAME_CONTRACT_STATUS,Signed,balance_negative,11058,1,0.009043226623259178
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Active,installment_null,9151119,26,0.00028411825919868376
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Active,future_installment_null,9151119,26,0.00028411825919868376
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Amortized debt,installment_null,636,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Amortized debt,future_installment_null,636,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Approved,installment_null,4917,2804,57.02664226154159
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Approved,future_installment_null,4917,2794,56.82326621923937
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Canceled,installment_null,15,12,80.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Canceled,future_installment_null,15,12,80.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Completed,installment_null,744883,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Completed,future_installment_null,744883,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Demand,installment_null,7065,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Demand,future_installment_null,7065,0,0.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Returned to the store,installment_null,5461,2961,54.22083867423549
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Returned to the store,future_installment_null,5461,2962,54.239150338765796
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Signed,installment_null,87260,20266,23.224845289938116
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,Signed,future_installment_null,87260,20291,23.25349530139812
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,XNA,installment_null,2,2,100.0
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,XNA,future_installment_null,2,2,100.0

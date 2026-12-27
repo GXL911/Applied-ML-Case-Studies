@@ -1,0 +1,1409 @@
+{
+  "question": {
+    "observation": "第一轮直接模型与冠军的赛后同窗分差约 64% 来自中间六层；已用开发窗曾显示门店日总量是误差的一大来源。",
+    "competing_explanations": "按门店部门训练可能捕捉不同销售规律，也可能因为每组样本变少而失去共享信息。",
+    "baseline": "以官方私榜 0.63721 的第一轮全局直接模型为 A。",
+    "change": "固定训练行、时间边界、特征、Poisson 损失和每模型 100 轮，把 B 按门店部门各自训练，再加固定各半的 A+B。",
+    "decision": "先跑 2014 和 2016 各一窗。候选平均总分至少改善 0.005、中间六层平均改善、任一窗总分至多退步 0.005，才扩展到跨年初筛。最终确认仍需改善 0.005。",
+    "pilot_origins": [
+      1213,
+      1885
+    ],
+    "minimum_pilot_gain": 0.005,
+    "maximum_pilot_window_loss": 0.005,
+    "group_threads": 2,
+    "comparison_protocol": "cross_year_question.json",
+    "order": [
+      "store_department",
+      "equal_mix"
+    ],
+    "interpretation": "The per-model budget is fixed. Separate department fits also change the total available tree capacity. The treatment tests partitioning as a forecasting recipe, not capacity in isolation."
+  },
+  "pilot": {
+    "origins": [
+      1213,
+      1885
+    ],
+    "stamps": {
+      "environment": {
+        "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+        "code_sha256": {
+          "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+          "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+          "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+        },
+        "versions": {
+          "python": "3.12.3",
+          "lightgbm": "4.6.0",
+          "numpy": "2.4.4",
+          "pandas": "3.1.1",
+          "scipy": "1.17.1"
+        },
+        "features": [
+          "item",
+          "department",
+          "category",
+          "store",
+          "state",
+          "weekday",
+          "month",
+          "event_1",
+          "event_2",
+          "snap",
+          "horizon",
+          "price",
+          "price_over_last_28_days",
+          "last_1",
+          "last_7",
+          "last_14",
+          "last_28",
+          "sales_mean_7",
+          "sales_mean_28",
+          "sales_mean_84",
+          "sales_std_28",
+          "nonzero_fraction_28",
+          "same_weekday_mean_4",
+          "sales_52_weeks_ago"
+        ]
+      },
+      "source_predictions": {
+        "round02/baseline_predictions.npz": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+        "round03/confirmation_predictions.npz": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4",
+        "round04/confirmation_predictions.npz": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+      },
+      "official_baseline": {
+        "candidate": "direct",
+        "submission_ref": "59120733",
+        "file_name": "M5-round01-direct-submission.csv",
+        "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+        "status": "SubmissionStatus.COMPLETE",
+        "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+        "kaggle_public_wrmsse": "0.70733",
+        "kaggle_private_wrmsse": "0.63721",
+        "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+        "historical_local_public_wrmsse": 0.7073765508645079,
+        "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+        "public_wrmsse_difference_vs_round01": "0.00000",
+        "private_wrmsse_difference_vs_round01": "0.00000"
+      },
+      "code_sha256": "a478c23b82a559f4d8091cfa655806e99296eb4ed51bae898f7dcb322db92233",
+      "question_sha256": "40aeb7c740b2bcbec6ab0a231dbe0806208efd015a09cdc2e204ff7a44d0e074",
+      "split_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a"
+    },
+    "windows": [
+      {
+        "origin": 1213,
+        "dates": [
+          "2014-05-26",
+          "2014-06-22"
+        ],
+        "scores": {
+          "A": {
+            "wrmsse": 0.6000947202149697,
+            "by_level": {
+              "Total": 0.35028699999362584,
+              "State": 0.40537485067380735,
+              "Store": 0.5638813712835864,
+              "Category": 0.44014931073810615,
+              "Department": 0.49913533854349024,
+              "State × category": 0.4879341927137139,
+              "State × department": 0.5375789169344815,
+              "Store × category": 0.6221502473686354,
+              "Store × department": 0.6647849973656025,
+              "Item": 0.9050362467878426,
+              "State × item": 0.8776330572680721,
+              "Store × item": 0.8471911129086722
+            }
+          },
+          "store_department": {
+            "wrmsse": 0.6601206044759979,
+            "by_level": {
+              "Total": 0.5393296567975397,
+              "State": 0.5456228996004029,
+              "Store": 0.6118407258893299,
+              "Category": 0.5620171534953846,
+              "Department": 0.5619336006362041,
+              "State × category": 0.5758535154779084,
+              "State × department": 0.5815907889332806,
+              "Store × category": 0.6502605563767745,
+              "Store × department": 0.6679272360818208,
+              "Item": 0.9065905211700358,
+              "State × item": 0.8749173648523656,
+              "Store × item": 0.8435632344009273
+            }
+          },
+          "equal_mix": {
+            "wrmsse": 0.6089800281223802,
+            "by_level": {
+              "Total": 0.435904511827783,
+              "State": 0.4596651637664153,
+              "Store": 0.5582039696333487,
+              "Category": 0.47758898825026397,
+              "Department": 0.49991867744072005,
+              "State × category": 0.5073048759051713,
+              "State × department": 0.52911540012815,
+              "Store × category": 0.6044206149588967,
+              "Store × department": 0.6354381722999666,
+              "Item": 0.8965569490537181,
+              "State × item": 0.86721023361611,
+              "Store × item": 0.8364327805880181
+            }
+          }
+        },
+        "exclusions": [
+          {
+            "level": "Item",
+            "key": [
+              "FOODS_1_200"
+            ],
+            "first_positive_day": 1212,
+            "prior_28_revenue_weight": 1.3729075282582282e-06
+          },
+          {
+            "level": "State × item",
+            "key": [
+              "WI",
+              "FOODS_1_200"
+            ],
+            "first_positive_day": 1212,
+            "prior_28_revenue_weight": 1.3729075282582282e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_1_163",
+              "CA_1"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 1.029680646193671e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_1_163",
+              "CA_3"
+            ],
+            "first_positive_day": 1212,
+            "prior_28_revenue_weight": 2.059361292387342e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_1_200",
+              "WI_3"
+            ],
+            "first_positive_day": 1212,
+            "prior_28_revenue_weight": 1.3729075282582282e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_2_168",
+              "CA_1"
+            ],
+            "first_positive_day": 1212,
+            "prior_28_revenue_weight": 2.7878428379937493e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_2_214",
+              "CA_1"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 8.755787807769313e-07
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_3_218",
+              "CA_2"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 7.00463024621545e-07
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "FOODS_3_633",
+              "TX_1"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 1.0086667554550248e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "HOBBIES_2_038",
+              "TX_2"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 6.794491338828986e-07
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "HOBBIES_2_038",
+              "WI_2"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 3.397245669414493e-07
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "HOBBIES_2_040",
+              "TX_2"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 3.082037308334798e-07
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "HOUSEHOLD_1_164",
+              "CA_2"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 2.0103288806638343e-06
+          },
+          {
+            "level": "Store × item",
+            "key": [
+              "HOUSEHOLD_1_266",
+              "TX_1"
+            ],
+            "first_positive_day": 1213,
+            "prior_28_revenue_weight": 3.502315123107725e-07
+          }
+        ],
+        "training_origins": [
+          1045,
+          1073,
+          1101,
+          1129,
+          1157,
+          1185
+        ],
+        "groups": [
+          {
+            "store": "CA_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          }
+        ],
+        "grouped_runtime_seconds": 75.93948590000036,
+        "baseline_from_cache": true
+      },
+      {
+        "origin": 1885,
+        "dates": [
+          "2016-03-28",
+          "2016-04-24"
+        ],
+        "scores": {
+          "A": {
+            "wrmsse": 0.6771304553758003,
+            "by_level": {
+              "Total": 0.48201628404932945,
+              "State": 0.5425965382807346,
+              "Store": 0.593972719701918,
+              "Category": 0.54518056792041,
+              "Department": 0.6681720063207202,
+              "State × category": 0.6080224685480077,
+              "State × department": 0.7078193436326184,
+              "Store × category": 0.669933020955072,
+              "Store × department": 0.7454418190473994,
+              "Item": 0.8623595458547688,
+              "State × item": 0.8549167979618403,
+              "Store × item": 0.8451343522367859
+            }
+          },
+          "store_department": {
+            "wrmsse": 0.7258797305627497,
+            "by_level": {
+              "Total": 0.6573688325697744,
+              "State": 0.6366047032826977,
+              "Store": 0.6610738384646309,
+              "Category": 0.6747124940025928,
+              "Department": 0.7123007511072007,
+              "State × category": 0.6701559678393949,
+              "State × department": 0.7068971846531057,
+              "Store × category": 0.7051334965616385,
+              "Store × department": 0.7384749652731151,
+              "Item": 0.8575603377927202,
+              "State × item": 0.8497899790364838,
+              "Store × item": 0.8404842161696398
+            }
+          },
+          "equal_mix": {
+            "wrmsse": 0.6815567721408348,
+            "by_level": {
+              "Total": 0.5595456075259713,
+              "State": 0.5695083483512348,
+              "Store": 0.5994464451085182,
+              "Category": 0.594293591288549,
+              "Department": 0.6618160851925691,
+              "State × category": 0.616858373917234,
+              "State × department": 0.67789250639486,
+              "Store × category": 0.6597552054822297,
+              "Store × department": 0.7127198430782427,
+              "Item": 0.8493933933625419,
+              "State × item": 0.8432018923454786,
+              "Store × item": 0.8342499736425859
+            }
+          }
+        },
+        "exclusions": [],
+        "training_origins": [
+          1717,
+          1745,
+          1773,
+          1801,
+          1829,
+          1857
+        ],
+        "groups": [
+          {
+            "store": "CA_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "CA_4",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "TX_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_1",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_2",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_1",
+            "series": 216,
+            "training_rows": 36288,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_2",
+            "series": 398,
+            "training_rows": 66864,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "FOODS_3",
+            "series": 823,
+            "training_rows": 138264,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOBBIES_1",
+            "series": 416,
+            "training_rows": 69888,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOBBIES_2",
+            "series": 149,
+            "training_rows": 25032,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOUSEHOLD_1",
+            "series": 532,
+            "training_rows": 89376,
+            "trees": 100
+          },
+          {
+            "store": "WI_3",
+            "department": "HOUSEHOLD_2",
+            "series": 515,
+            "training_rows": 86520,
+            "trees": 100
+          }
+        ],
+        "grouped_runtime_seconds": 74.9814869999991,
+        "baseline_from_cache": true
+      }
+    ],
+    "summary": {
+      "store_department": {
+        "gains": [
+          -0.06002588426102817,
+          -0.04874927518694938
+        ],
+        "mean_gain": -0.05438757972398878,
+        "middle_gains": [
+          -0.057974974556223906,
+          -0.04385093883547
+        ],
+        "middle_mean_gain": -0.05091295669584695,
+        "advance": false
+      },
+      "equal_mix": {
+        "gains": [
+          -0.008885307907410489,
+          -0.004426316765034466
+        ],
+        "mean_gain": -0.0066558123362224775,
+        "middle_gains": [
+          -0.0003422875531897962,
+          0.0035389368450905643
+        ],
+        "middle_mean_gain": 0.001598324645950384,
+        "advance": false
+      }
+    },
+    "advance": []
+  },
+  "diagnostics": {
+    "1213": {
+      "score_changes_by_band": {
+        "store_department": {
+          "top": -0.03143750502802108,
+          "middle": -0.028987487278111953,
+          "item": 0.00039910804510484565
+        },
+        "equal_mix": {
+          "top": -0.011185868606377289,
+          "middle": -0.0001711437765948981,
+          "item": 0.00247170447556172
+        }
+      }
+    },
+    "1885": {
+      "score_changes_by_band": {
+        "store_department": {
+          "top": -0.028038486023760075,
+          "middle": -0.021925469417735,
+          "item": 0.0012146802545459356
+        },
+        "equal_mix": {
+          "top": -0.009159571579478512,
+          "middle": 0.0017694684225452821,
+          "item": 0.002963786391899046
+        }
+      }
+    }
+  },
+  "retained_official_reference": "59120733",
+  "fresh_confirmation_status": "reserved"
+}

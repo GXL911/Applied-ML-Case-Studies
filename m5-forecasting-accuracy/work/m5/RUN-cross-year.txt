@@ -1,0 +1,17 @@
+M5 跨年初筛
+
+cross_year_question.json 保存窗口、候选和判断规则。
+先在每年内部平均窗口改善，再把 2014、2015、2016 三年等权。
+开发预测复用已有提交模型在各历史窗的缓存。第四轮 2014 确认窗
+从其冻结的直接预测补算当前日历调整。
+
+使用现有 M5 工作目录和 Python 3.12。protocol.json 说明如何获取
+data/m5.zip。需要已有的 store-day-profiles、network-day、round04
+三个运行目录及 calendar-submission-a 中的 submission.csv 和
+manifest.json。结果文件 refs 字段列出用到的预测档案和指纹。
+
+python run_cross_year_screen.py develop
+python run_cross_year_screen.py confirm
+
+开发阶段重用商品模型。2015 年 6 月 22 日至 7 月 19 日留作新确认，
+候选通过跨年门槛后才评分。先锁定该窗的预测，再读取该窗的真实销量。

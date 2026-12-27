@@ -1,0 +1,49 @@
+{
+  "file_name": "M5-store-closure-guard-submission.csv",
+  "shape": [
+    60980,
+    29
+  ],
+  "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+  "archive_member_sha256": {
+    "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+    "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+    "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+    "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+    "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+  },
+  "incumbent_sha256": "ce2ab6d296c4cc2829126412f0be49155ca909f52656ab06ccd86364f5f53ec3",
+  "submission_sha256": "e567a67846f03b00b3eedc2286062e05fb56d67f1af2d93abb08870158c04690",
+  "selection_sha256": "e6069d1c7aeb45e502193e79faac284d4a43216475176624766380992ab25e40",
+  "results_sha256": "dc835e64829bf7c15e4a6fbb5c5515b8e2c479b2c7191717167f68abbe2c89e9",
+  "builder_sha256": "f316d2f46d976f7490c2f5f14dbccf4f8dbcd7e1db7b277c7c0512637c110914",
+  "blocks": {
+    "validation": {
+      "sales_cutoff": "d_1913",
+      "forecast_dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "closure_days": [],
+      "aggregate_timing": {
+        "rows": 25480,
+        "trees": 160,
+        "seconds": 0.3212585000001127
+      }
+    },
+    "evaluation": {
+      "sales_cutoff": "d_1941",
+      "forecast_dates": [
+        "2016-05-23",
+        "2016-06-19"
+      ],
+      "closure_days": [],
+      "aggregate_timing": {
+        "rows": 25480,
+        "trees": 160,
+        "seconds": 0.30721620000258554
+      }
+    }
+  },
+  "template_order_match": true
+}

@@ -1,0 +1,289 @@
+{
+  "method": "Post-hoc magnitude adjustments use observed store totals for each indicated block and retain the existing predicted proportions within the block. All scores use the same four previously observed development windows.",
+  "analysis_sha256": "e359d11b4edeb8bd34a6e7e7437fa44731a497db474c23ffd366b523868778e3",
+  "primary_audit_sha256": "503a6ba34e6f151576bcb2d47f89a7734066cd407f16f8dd1f298d454fc8ce06",
+  "baseline_development_predictions_sha256": "80ca323ce0f3c22d3a2a10ed11631ae6b6a4a2b8cc6ba11ed6a0d0c195480012",
+  "windows": [
+    {
+      "origin": 1549,
+      "dates": [
+        "2015-04-27",
+        "2015-05-24"
+      ],
+      "corrections": {
+        "entire_28_days": {
+          "scores": {
+            "wrmsse": 0.5951033730061692,
+            "by_level": {
+              "Total": 0.4141688325240877,
+              "State": 0.41502798208168773,
+              "Store": 0.48374974737417353,
+              "Category": 0.49060128762611666,
+              "Department": 0.5638742722863309,
+              "State × category": 0.5092886046706208,
+              "State × department": 0.5783501446230521,
+              "Store × category": 0.5768571296690777,
+              "Store × department": 0.6402074666631924,
+              "Item": 0.8391599716290721,
+              "State × item": 0.8235075237147355,
+              "Store × item": 0.8064475132118831
+            }
+          },
+          "gain": 0.005023992645692976
+        },
+        "each_7_day_week": {
+          "scores": {
+            "wrmsse": 0.5762955713036285,
+            "by_level": {
+              "Total": 0.38816455814839057,
+              "State": 0.3815717206756972,
+              "Store": 0.4487982221561322,
+              "Category": 0.46995458014983926,
+              "Department": 0.5462851567140511,
+              "State × category": 0.48419033698322256,
+              "State × department": 0.5581730840059085,
+              "Store × category": 0.5528731082940632,
+              "Store × department": 0.6219825634642678,
+              "Item": 0.8363845554685155,
+              "State × item": 0.8217770316603639,
+              "Store × item": 0.80539193792309
+            }
+          },
+          "gain": 0.02383179434823368
+        },
+        "each_day": {
+          "scores": {
+            "wrmsse": 0.3843080785312014,
+            "by_level": {
+              "Total": 3.3714518163248087e-15,
+              "State": 5.30406837287166e-15,
+              "Store": 7.983361212243435e-15,
+              "Category": 0.2614631994756989,
+              "Department": 0.3747692134015464,
+              "State × category": 0.2976944489834118,
+              "State × department": 0.4129577725781547,
+              "Store × category": 0.35089599235942565,
+              "Store × department": 0.47561404679232344,
+              "Item": 0.8224429914429304,
+              "State × item": 0.8145850806481331,
+              "Store × item": 0.8012741966927756
+            }
+          },
+          "gain": 0.21581928712066079
+        }
+      }
+    },
+    {
+      "origin": 1857,
+      "dates": [
+        "2016-02-29",
+        "2016-03-27"
+      ],
+      "corrections": {
+        "entire_28_days": {
+          "scores": {
+            "wrmsse": 0.7075414666172835,
+            "by_level": {
+              "Total": 0.4587105887267441,
+              "State": 0.5309335545732601,
+              "Store": 0.6333961944978916,
+              "Category": 0.5945741742771499,
+              "Department": 0.6908793853376697,
+              "State × category": 0.6527671965951882,
+              "State × department": 0.72918994287412,
+              "Store × category": 0.7450247338655679,
+              "Store × department": 0.809404278219581,
+              "Item": 0.8989701466213038,
+              "State × item": 0.8835615647992756,
+              "Store × item": 0.8630858390196475
+            }
+          },
+          "gain": 0.021466604461072958
+        },
+        "each_7_day_week": {
+          "scores": {
+            "wrmsse": 0.6878768003939335,
+            "by_level": {
+              "Total": 0.45346499110308264,
+              "State": 0.4881006598131201,
+              "Store": 0.5775133934481186,
+              "Category": 0.5923661711435015,
+              "Department": 0.6864011837032203,
+              "State × category": 0.6240674891911084,
+              "State × department": 0.7079882918107708,
+              "Store × category": 0.7048733047024056,
+              "Store × department": 0.7783372977218358,
+              "Item": 0.898051067447274,
+              "State × item": 0.8818991607541298,
+              "Store × item": 0.8614585938886343
+            }
+          },
+          "gain": 0.041131270684422905
+        },
+        "each_day": {
+          "scores": {
+            "wrmsse": 0.4567362807057089,
+            "by_level": {
+              "Total": 3.6147335408017505e-15,
+              "State": 5.120852448750007e-15,
+              "Store": 8.437850903854928e-15,
+              "Category": 0.3861347368995729,
+              "Department": 0.5341039811849211,
+              "State × category": 0.40240006835320663,
+              "State × department": 0.5427038533786307,
+              "Store × category": 0.426127271885186,
+              "Store × department": 0.5761590878690582,
+              "Item": 0.8845567953089761,
+              "State × item": 0.8731671886634749,
+              "Store × item": 0.8554823849254626
+            }
+          },
+          "gain": 0.27227179037264754
+        }
+      }
+    },
+    {
+      "origin": 1885,
+      "dates": [
+        "2016-03-28",
+        "2016-04-24"
+      ],
+      "corrections": {
+        "entire_28_days": {
+          "scores": {
+            "wrmsse": 0.6286289645266449,
+            "by_level": {
+              "Total": 0.4173277280908002,
+              "State": 0.4592892427585853,
+              "Store": 0.5077234422971049,
+              "Category": 0.49046724889965126,
+              "Department": 0.6177704969724711,
+              "State × category": 0.5436737427889758,
+              "State × department": 0.6507615429759374,
+              "Store × category": 0.6067949801899791,
+              "Store × department": 0.6934509495575131,
+              "Item": 0.8597193682785726,
+              "State × item": 0.8535088913698529,
+              "Store × item": 0.8430599401402927
+            }
+          },
+          "gain": 0.02590244954790888
+        },
+        "each_7_day_week": {
+          "scores": {
+            "wrmsse": 0.6171104305109708,
+            "by_level": {
+              "Total": 0.40713621521837,
+              "State": 0.44196405613600787,
+              "Store": 0.47759479427113416,
+              "Category": 0.48045528942388777,
+              "Department": 0.6107232492344662,
+              "State × category": 0.5286512899715918,
+              "State × department": 0.6404134187432787,
+              "Store × category": 0.5860091816711755,
+              "Store × department": 0.6795295377886783,
+              "Item": 0.8579156139058502,
+              "State × item": 0.8523902268020276,
+              "Store × item": 0.8425422929651827
+            }
+          },
+          "gain": 0.03742098356358292
+        },
+        "each_day": {
+          "scores": {
+            "wrmsse": 0.405751617710519,
+            "by_level": {
+              "Total": 3.355947142250089e-15,
+              "State": 4.5495615274476794e-15,
+              "Store": 7.515131143138067e-15,
+              "Category": 0.2693517718416118,
+              "Department": 0.4402866548709509,
+              "State × category": 0.3035842133801147,
+              "State × department": 0.4614107532876232,
+              "Store × category": 0.3592885274325401,
+              "Store × department": 0.5103007162215056,
+              "Item": 0.8430348912451158,
+              "State × item": 0.8432436874056152,
+              "Store × item": 0.8385181968411358
+            }
+          },
+          "gain": 0.24877979636403474
+        }
+      }
+    },
+    {
+      "origin": 1913,
+      "dates": [
+        "2016-04-25",
+        "2016-05-22"
+      ],
+      "corrections": {
+        "entire_28_days": {
+          "scores": {
+            "wrmsse": 0.6560223573080833,
+            "by_level": {
+              "Total": 0.4432888298414698,
+              "State": 0.4927269127845869,
+              "Store": 0.5679433017412435,
+              "Category": 0.5359296606224665,
+              "Department": 0.6484104381946828,
+              "State × category": 0.5870306300634028,
+              "State × department": 0.6814434257661364,
+              "Store × category": 0.6493598660071382,
+              "Store × department": 0.7327940326627181,
+              "Item": 0.846207761183318,
+              "State × item": 0.8436122271830815,
+              "Store × item": 0.8435212016467559
+            }
+          },
+          "gain": 0.020335727354738653
+        },
+        "each_7_day_week": {
+          "scores": {
+            "wrmsse": 0.5985276123301869,
+            "by_level": {
+              "Total": 0.3466394235904375,
+              "State": 0.3971434156249614,
+              "Store": 0.4777022558079831,
+              "Category": 0.4659831750654418,
+              "Department": 0.580296494264841,
+              "State × category": 0.5133216516264438,
+              "State × department": 0.6152203842795364,
+              "Store × category": 0.5832124081771576,
+              "Store × department": 0.6787135306539391,
+              "Item": 0.8411635760878721,
+              "State × item": 0.8406264890680462,
+              "Store × item": 0.8423085437155832
+            }
+          },
+          "gain": 0.07783047233263507
+        },
+        "each_day": {
+          "scores": {
+            "wrmsse": 0.41331295680651037,
+            "by_level": {
+              "Total": 3.335619021854902e-15,
+              "State": 4.437878463631183e-15,
+              "Store": 8.407516497411602e-15,
+              "Category": 0.3152964516199823,
+              "Department": 0.4509188531056976,
+              "State × category": 0.329579689170261,
+              "State × department": 0.4711484256609984,
+              "Store × category": 0.36848731152934444,
+              "Store × department": 0.5224971874621921,
+              "Item": 0.8301139005745699,
+              "State × item": 0.8333531864947122,
+              "Store × item": 0.8383604760603502
+            }
+          },
+          "gain": 0.2630451278563116
+        }
+      }
+    }
+  ],
+  "mean_gain": {
+    "entire_28_days": 0.018182193502353367,
+    "each_7_day_week": 0.045053630232218644,
+    "each_day": 0.24997900042841367
+  }
+}

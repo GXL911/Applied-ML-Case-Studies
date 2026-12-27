@@ -1,0 +1,89 @@
+project_id: "HCDR-01"
+data_source:
+  platform: "Kaggle"
+  competition: "home-credit-default-risk"
+  url: "https://www.kaggle.com/competitions/home-credit-default-risk/data"
+  retrieved_at_utc: null
+  retrieval_method: null
+  terms_reviewed: false
+  notes: null
+
+environment:
+  operating_system: null
+  python_version: null
+  extraction_tool: null
+
+files:
+  - name: "application_train.csv"
+    relative_path: "data/raw/original/application_train.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "application_test.csv"
+    relative_path: "data/raw/original/application_test.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "bureau.csv"
+    relative_path: "data/raw/original/bureau.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "bureau_balance.csv"
+    relative_path: "data/raw/original/bureau_balance.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "previous_application.csv"
+    relative_path: "data/raw/original/previous_application.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "POS_CASH_balance.csv"
+    relative_path: "data/raw/original/POS_CASH_balance.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "credit_card_balance.csv"
+    relative_path: "data/raw/original/credit_card_balance.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "installments_payments.csv"
+    relative_path: "data/raw/original/installments_payments.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "HomeCredit_columns_description.csv"
+    relative_path: "data/raw/original/HomeCredit_columns_description.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+  - name: "sample_submission.csv"
+    relative_path: "data/raw/original/sample_submission.csv"
+    size_bytes: null
+    sha256: null
+    rows: null
+    columns: null
+    audit_status: "NOT_AUDITED"
+
+data_version: null
+audit_report_path: null

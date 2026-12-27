@@ -1,0 +1,19 @@
+M5 第三轮回测
+
+A 是已有的全局直接预测。R 逐日更新最近销量与均值。S 给直接模型加入
+同一商品在其他门店的历史日均销量。A+R 使用固定各半的逐行平均值。
+
+protocol.json 记录赛后数据归档的下载地址和 SHA-256。将归档保存为
+data/m5.zip，使用 Python 3.12 安装 requirements.txt。
+round02/ 的两份文件是已复算的直接预测和对应的校验记录。
+
+python -m pip install -r requirements.txt
+python run_round03.py develop --run-dir replay
+python run_round03.py confirm --run-dir replay
+
+证据中的开发预测键采用 d_<起点>_R 或 d_<起点>_S。数组两轴分别是
+预测第 1 至 28 天，以及销量表原顺序的商品－门店。A 的预测来自
+round02/baseline_predictions.npz，混合的预测可用 A、R 直接重算。
+
+开发结果包括 12 层分数、按预测周计算的分数和逐日滚动小例子。
+confirm 阶段查验已锁定的开发结果，达到开发门槛后才使用确认窗评分。

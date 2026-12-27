@@ -1,0 +1,99 @@
+{
+  "status": "scored",
+  "origin": 1521,
+  "dates": [
+    "2015-03-30",
+    "2015-04-26"
+  ],
+  "candidate": "calendar_ridge",
+  "scores": {
+    "A": {
+      "wrmsse": 0.594651268184682,
+      "by_level": {
+        "Total": 0.3718154209499986,
+        "State": 0.4113443521896677,
+        "Store": 0.5263635065778263,
+        "Category": 0.4253413143557127,
+        "Department": 0.5107956979019154,
+        "State × category": 0.4904656155180571,
+        "State × department": 0.5731259918657721,
+        "Store × category": 0.6050433351088769,
+        "Store × department": 0.676372487076117,
+        "Item": 0.8719388815055397,
+        "State × item": 0.8461176829109008,
+        "Store × item": 0.8270909322557988
+      }
+    },
+    "calendar_ridge": {
+      "wrmsse": 0.5930577697876075,
+      "by_level": {
+        "Total": 0.384667883072431,
+        "State": 0.4112366533557464,
+        "Store": 0.5141209453249502,
+        "Category": 0.43180704458794666,
+        "Department": 0.5077242384950572,
+        "State × category": 0.4913020784194732,
+        "State × department": 0.5670413950295788,
+        "Store × category": 0.5962297812256041,
+        "Store × department": 0.6648523739211937,
+        "Item": 0.8741909105670974,
+        "State × item": 0.8464671479718403,
+        "Store × item": 0.8270527854803709
+      }
+    }
+  },
+  "gain": 0.0015934983970744554,
+  "promote": true,
+  "prediction_lock_sha256": "cc2415fc27161f00ef72e60007e2100b74cfa4da8f4e1f97689c671c1b2a4c24",
+  "scoring_exclusions": [
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_3_172",
+        "CA_2"
+      ],
+      "first_positive_day": 1521,
+      "prior_28_revenue_weight": 1.1225241193383644e-06
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_3_517",
+        "CA_2"
+      ],
+      "first_positive_day": 1521,
+      "prior_28_revenue_weight": 9.081093999141824e-07
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "FOODS_3_539",
+        "CA_4"
+      ],
+      "first_positive_day": 1521,
+      "prior_28_revenue_weight": 8.765778235282732e-07
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "HOUSEHOLD_1_024",
+        "CA_3"
+      ],
+      "first_positive_day": 1521,
+      "prior_28_revenue_weight": 9.270283457457278e-07
+    },
+    {
+      "level": "Store × item",
+      "key": [
+        "HOUSEHOLD_1_496",
+        "WI_2"
+      ],
+      "first_positive_day": 1521,
+      "prior_28_revenue_weight": 2.5004540074025924e-06
+    }
+  ],
+  "weekly_total_checks": {
+    "max_absolute_store_week_total_change": 1.4915713109076023e-10,
+    "fallback_weeks": 0
+  }
+}

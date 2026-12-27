@@ -1,0 +1,14 @@
+{
+  "observation": "第一轮直接模型与冠军的赛后同窗分差约 64% 来自中间六层；已用开发窗曾显示门店日总量是误差的一大来源。",
+  "competing_explanations": "按门店部门训练可能捕捉不同销售规律，也可能因为每组样本变少而失去共享信息。",
+  "baseline": "以官方私榜 0.63721 的第一轮全局直接模型为 A。",
+  "change": "固定训练行、时间边界、特征、Poisson 损失和每模型 100 轮，把 B 按门店部门各自训练，再加固定各半的 A+B。",
+  "decision": "先跑 2014 和 2016 各一窗。候选平均总分至少改善 0.005、中间六层平均改善、任一窗总分至多退步 0.005，才扩展到跨年初筛。最终确认仍需改善 0.005。",
+  "pilot_origins": [1213, 1885],
+  "minimum_pilot_gain": 0.005,
+  "maximum_pilot_window_loss": 0.005,
+  "group_threads": 2,
+  "comparison_protocol": "cross_year_question.json",
+  "order": ["store_department", "equal_mix"],
+  "interpretation": "The per-model budget is fixed. Separate department fits also change the total available tree capacity. The treatment tests partitioning as a forecasting recipe, not capacity in isolation."
+}

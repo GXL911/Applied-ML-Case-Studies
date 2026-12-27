@@ -1,0 +1,12 @@
+{
+  "baseline_private_wrmsse": "0.60269",
+  "baseline_submission_ref": "59166327",
+  "snapshots": 13,
+  "primary_origins": [1213, 1577],
+  "stress_origins": [1605, 1675],
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "confirmation_origin": 1759,
+  "confirmation_dates": ["2015-11-23", "2015-12-20"],
+  "minimum_confirmation_gain": 0.005
+}

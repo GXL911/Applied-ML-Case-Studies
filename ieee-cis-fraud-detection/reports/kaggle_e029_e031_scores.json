@@ -1,0 +1,58 @@
+{
+  "competition": "ieee-fraud-detection",
+  "score_type": "Kaggle late-submission ROC-AUC",
+  "control_submission_ref": 59141464,
+  "control_score_receipt_sha256": "c041e1c436967f6364d47c10324bb804e1b89d3d3776e04e793539503a1a49aa",
+  "train_rows": 590540,
+  "test_rows": 506691,
+  "submissions": {
+    "e029": {
+      "ref": 59158033,
+      "fileName": "e029.csv",
+      "date": "2026-11-30T12:40:40.780000",
+      "description": "IEEE-CIS E029 unsupported peer mask 20261130T120755527662Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.931335",
+      "privateScore": "0.903559",
+      "run_directory": "artifacts/experiments/kaggle-e029-20261130T120755527662Z",
+      "build_report_sha256": "348455fd80dd74f307469a426b288e21d9e38c5164550dda88a806b7e33ef5fc",
+      "csv_sha256": "35ddc70c8b3889136189d9a8eb1b897e357b2d09f90b41fd862fba45cc68d7ae",
+      "model_sha256": "0e743bcda5c01f0c3091e8052aacfa53597fb131b02f6713ea989bd7613cd6cd",
+      "changed_rows": 64148,
+      "outside_mask_changed": 0
+    },
+    "e031": {
+      "ref": 59163972,
+      "fileName": "e031.csv",
+      "date": "2026-11-30T15:18:35.740000",
+      "description": "IEEE-CIS E031 training card1 frequency 20261130T151703563385Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.938567",
+      "privateScore": "0.909364",
+      "run_directory": "artifacts/experiments/kaggle-e031-20261130T151703563385Z",
+      "build_report_sha256": "608f45ffabda906fa900677c18409b602ddd31547cdf316be7f6fbc2ff85be4c",
+      "manifest_sha256": "adde352930c4f16edb8ff947754e2a3922ee32494b6fb0831843512503d63e6f",
+      "csv_sha256": "b06a529758c515f196269ce934eff2512f2ef3da0614394911114697dd49d773",
+      "model_sha256": "c47c63e2972e30199d013a7eeb855d8d5d1b415238b5642f96aeb01987b44035",
+      "model_features": 396
+    }
+  },
+  "deltas": {
+    "e029_minus_e014": {
+      "publicScore": "0.000445",
+      "privateScore": "0.002237"
+    },
+    "e031_minus_e014": {
+      "publicScore": "0.007677",
+      "privateScore": "0.008042"
+    },
+    "e031_minus_e029": {
+      "publicScore": "0.007232",
+      "privateScore": "0.005805"
+    },
+    "e031_minus_e022": {
+      "publicScore": "0.009299",
+      "privateScore": "0.007162"
+    }
+  }
+}

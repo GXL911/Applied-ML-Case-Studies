@@ -1,0 +1,949 @@
+{
+  "status": "DEVELOPMENT_COMPARISON_COMPLETE",
+  "inputs": {
+    "freeze": {
+      "version": "HCDR-VAL-v1.0",
+      "data_version": "8d51d902f6cc3c0dd6e3b48378b7adc6afa8d3abfa98b17bd273d12ac3f9b654",
+      "gate_sha256": "54378fa31edbd8635c133841e7da8186e6eea170a150964b4ee08a38938c98dd",
+      "seed": 2026,
+      "development_rows": 246008,
+      "holdout_rows": 61503,
+      "development_positive": 19860,
+      "folds": [
+        {
+          "fold": 0,
+          "rows": 49202,
+          "positive": 3972
+        },
+        {
+          "fold": 1,
+          "rows": 49202,
+          "positive": 3972
+        },
+        {
+          "fold": 2,
+          "rows": 49202,
+          "positive": 3972
+        },
+        {
+          "fold": 3,
+          "rows": 49201,
+          "positive": 3972
+        },
+        {
+          "fold": 4,
+          "rows": 49201,
+          "positive": 3972
+        }
+      ],
+      "hashes": {
+        "fold_assignments.parquet": "256b32981582892885ea82d405ee4fa80d0f221b21db6b3e445f92ac59805683",
+        "split_manifest.parquet": "0113b2ecf2703fe19ef65f92c039b3b13121521df4f4c660401d6c68400225f6",
+        "locked_holdout_ids.parquet": "18e8a78f5446688334cca6e5063f3facad78fd257a258e854af96337c2b8b284"
+      },
+      "created_at": "2026-11-25T12:12:42.293275+00:00",
+      "git_commit": "9d4cc14d7e0cbfa2eee0b578de201ebf1dddae40",
+      "scope": "within-labelled-distribution; not test-domain performance"
+    },
+    "paths": {
+      "base": "artifacts\\experiments\\installment-recency-20261128T092011144559Z\\features.parquet",
+      "active": "artifacts\\experiments\\bottlenecks-20261128T113618435038Z\\active_features.parquet",
+      "approval": "artifacts\\experiments\\previous-approval-20261128T174700778925Z\\latest_approval.parquet"
+    },
+    "base_fields": [
+      "CNT_CHILDREN",
+      "AMT_INCOME_TOTAL",
+      "AMT_CREDIT",
+      "AMT_ANNUITY",
+      "AMT_GOODS_PRICE",
+      "REGION_POPULATION_RELATIVE",
+      "DAYS_BIRTH",
+      "DAYS_EMPLOYED",
+      "DAYS_REGISTRATION",
+      "DAYS_ID_PUBLISH",
+      "OWN_CAR_AGE",
+      "FLAG_MOBIL",
+      "FLAG_EMP_PHONE",
+      "FLAG_WORK_PHONE",
+      "FLAG_CONT_MOBILE",
+      "FLAG_PHONE",
+      "FLAG_EMAIL",
+      "CNT_FAM_MEMBERS",
+      "REGION_RATING_CLIENT",
+      "REGION_RATING_CLIENT_W_CITY",
+      "HOUR_APPR_PROCESS_START",
+      "REG_REGION_NOT_LIVE_REGION",
+      "REG_REGION_NOT_WORK_REGION",
+      "LIVE_REGION_NOT_WORK_REGION",
+      "REG_CITY_NOT_LIVE_CITY",
+      "REG_CITY_NOT_WORK_CITY",
+      "LIVE_CITY_NOT_WORK_CITY",
+      "EXT_SOURCE_1",
+      "EXT_SOURCE_2",
+      "EXT_SOURCE_3",
+      "APARTMENTS_AVG",
+      "BASEMENTAREA_AVG",
+      "YEARS_BEGINEXPLUATATION_AVG",
+      "YEARS_BUILD_AVG",
+      "COMMONAREA_AVG",
+      "ELEVATORS_AVG",
+      "ENTRANCES_AVG",
+      "FLOORSMAX_AVG",
+      "FLOORSMIN_AVG",
+      "LANDAREA_AVG",
+      "LIVINGAPARTMENTS_AVG",
+      "LIVINGAREA_AVG",
+      "NONLIVINGAPARTMENTS_AVG",
+      "NONLIVINGAREA_AVG",
+      "APARTMENTS_MODE",
+      "BASEMENTAREA_MODE",
+      "YEARS_BEGINEXPLUATATION_MODE",
+      "YEARS_BUILD_MODE",
+      "COMMONAREA_MODE",
+      "ELEVATORS_MODE",
+      "ENTRANCES_MODE",
+      "FLOORSMAX_MODE",
+      "FLOORSMIN_MODE",
+      "LANDAREA_MODE",
+      "LIVINGAPARTMENTS_MODE",
+      "LIVINGAREA_MODE",
+      "NONLIVINGAPARTMENTS_MODE",
+      "NONLIVINGAREA_MODE",
+      "APARTMENTS_MEDI",
+      "BASEMENTAREA_MEDI",
+      "YEARS_BEGINEXPLUATATION_MEDI",
+      "YEARS_BUILD_MEDI",
+      "COMMONAREA_MEDI",
+      "ELEVATORS_MEDI",
+      "ENTRANCES_MEDI",
+      "FLOORSMAX_MEDI",
+      "FLOORSMIN_MEDI",
+      "LANDAREA_MEDI",
+      "LIVINGAPARTMENTS_MEDI",
+      "LIVINGAREA_MEDI",
+      "NONLIVINGAPARTMENTS_MEDI",
+      "NONLIVINGAREA_MEDI",
+      "TOTALAREA_MODE",
+      "OBS_30_CNT_SOCIAL_CIRCLE",
+      "DEF_30_CNT_SOCIAL_CIRCLE",
+      "OBS_60_CNT_SOCIAL_CIRCLE",
+      "DEF_60_CNT_SOCIAL_CIRCLE",
+      "DAYS_LAST_PHONE_CHANGE",
+      "FLAG_DOCUMENT_2",
+      "FLAG_DOCUMENT_3",
+      "FLAG_DOCUMENT_4",
+      "FLAG_DOCUMENT_5",
+      "FLAG_DOCUMENT_6",
+      "FLAG_DOCUMENT_7",
+      "FLAG_DOCUMENT_8",
+      "FLAG_DOCUMENT_9",
+      "FLAG_DOCUMENT_10",
+      "FLAG_DOCUMENT_11",
+      "FLAG_DOCUMENT_12",
+      "FLAG_DOCUMENT_13",
+      "FLAG_DOCUMENT_14",
+      "FLAG_DOCUMENT_15",
+      "FLAG_DOCUMENT_16",
+      "FLAG_DOCUMENT_17",
+      "FLAG_DOCUMENT_18",
+      "FLAG_DOCUMENT_19",
+      "FLAG_DOCUMENT_20",
+      "FLAG_DOCUMENT_21",
+      "AMT_REQ_CREDIT_BUREAU_HOUR",
+      "AMT_REQ_CREDIT_BUREAU_DAY",
+      "AMT_REQ_CREDIT_BUREAU_WEEK",
+      "AMT_REQ_CREDIT_BUREAU_MON",
+      "AMT_REQ_CREDIT_BUREAU_QRT",
+      "AMT_REQ_CREDIT_BUREAU_YEAR",
+      "NAME_CONTRACT_TYPE",
+      "CODE_GENDER",
+      "FLAG_OWN_CAR",
+      "FLAG_OWN_REALTY",
+      "NAME_TYPE_SUITE",
+      "NAME_INCOME_TYPE",
+      "NAME_EDUCATION_TYPE",
+      "NAME_FAMILY_STATUS",
+      "NAME_HOUSING_TYPE",
+      "OCCUPATION_TYPE",
+      "WEEKDAY_APPR_PROCESS_START",
+      "ORGANIZATION_TYPE",
+      "FONDKAPREMONT_MODE",
+      "HOUSETYPE_MODE",
+      "WALLSMATERIAL_MODE",
+      "EMERGENCYSTATE_MODE",
+      "APP_CREDIT_INCOME",
+      "APP_ANNUITY_INCOME",
+      "APP_ANNUITY_CREDIT",
+      "APP_GOODS_CREDIT",
+      "APP_CREDIT_ANNUITY",
+      "APP_INCOME_FAMILY",
+      "APP_CHILDREN_FAMILY",
+      "APP_EMPLOYED_AGE",
+      "BUR_ROWS",
+      "BUR_ENTITIES",
+      "BUR_DAYS_CREDIT_MEAN",
+      "BUR_DAYS_CREDIT_MAX",
+      "BUR_DAYS_CREDIT_N",
+      "BUR_AMT_CREDIT_SUM_MEAN",
+      "BUR_AMT_CREDIT_SUM_MAX",
+      "BUR_AMT_CREDIT_SUM_N",
+      "BUR_AMT_CREDIT_SUM_DEBT_MEAN",
+      "BUR_AMT_CREDIT_SUM_DEBT_MAX",
+      "BUR_AMT_CREDIT_SUM_DEBT_N",
+      "BUR_AMT_CREDIT_SUM_OVERDUE_MEAN",
+      "BUR_AMT_CREDIT_SUM_OVERDUE_MAX",
+      "BUR_AMT_CREDIT_SUM_OVERDUE_N",
+      "BUR_CREDIT_DAY_OVERDUE_MEAN",
+      "BUR_CREDIT_DAY_OVERDUE_MAX",
+      "BUR_CREDIT_DAY_OVERDUE_N",
+      "BUR_ACTIVE_RATE",
+      "BUR_CLOSED_RATE",
+      "BUR_OVERDUE_RATE",
+      "BUR_AVAILABLE",
+      "BB_ROWS",
+      "BB_ENTITIES",
+      "BB_MONTHS_BALANCE_MEAN",
+      "BB_MONTHS_BALANCE_MAX",
+      "BB_MONTHS_BALANCE_N",
+      "BB_DELINQUENT_NUMERIC_STATUS_RATE",
+      "BB_CLOSED_RATE",
+      "BB_UNKNOWN_X_RATE",
+      "BB_NUMERIC_STATUS_N",
+      "BB_AVAILABLE",
+      "PREV_ROWS",
+      "PREV_ENTITIES",
+      "PREV_DAYS_DECISION_MEAN",
+      "PREV_DAYS_DECISION_MAX",
+      "PREV_DAYS_DECISION_N",
+      "PREV_AMT_APPLICATION_MEAN",
+      "PREV_AMT_APPLICATION_MAX",
+      "PREV_AMT_APPLICATION_N",
+      "PREV_AMT_CREDIT_MEAN",
+      "PREV_AMT_CREDIT_MAX",
+      "PREV_AMT_CREDIT_N",
+      "PREV_AMT_ANNUITY_MEAN",
+      "PREV_AMT_ANNUITY_MAX",
+      "PREV_AMT_ANNUITY_N",
+      "PREV_AMT_DOWN_PAYMENT_MEAN",
+      "PREV_AMT_DOWN_PAYMENT_MAX",
+      "PREV_AMT_DOWN_PAYMENT_N",
+      "PREV_APPROVED_RATE",
+      "PREV_REFUSED_RATE",
+      "PREV_CANCELED_RATE",
+      "PREV_UNUSED_OFFER_RATE",
+      "PREV_AVAILABLE",
+      "POS_ROWS",
+      "POS_ENTITIES",
+      "POS_MONTHS_BALANCE_MEAN",
+      "POS_MONTHS_BALANCE_MAX",
+      "POS_MONTHS_BALANCE_N",
+      "POS_SK_DPD_MEAN",
+      "POS_SK_DPD_MAX",
+      "POS_SK_DPD_N",
+      "POS_SK_DPD_DEF_MEAN",
+      "POS_SK_DPD_DEF_MAX",
+      "POS_SK_DPD_DEF_N",
+      "POS_CNT_INSTALMENT_MEAN",
+      "POS_CNT_INSTALMENT_MAX",
+      "POS_CNT_INSTALMENT_N",
+      "POS_CNT_INSTALMENT_FUTURE_MEAN",
+      "POS_CNT_INSTALMENT_FUTURE_MAX",
+      "POS_CNT_INSTALMENT_FUTURE_N",
+      "POS_DPD_POSITIVE_RATE",
+      "POS_AVAILABLE",
+      "CARD_ROWS",
+      "CARD_ENTITIES",
+      "CARD_MONTHS_BALANCE_MEAN",
+      "CARD_MONTHS_BALANCE_MAX",
+      "CARD_MONTHS_BALANCE_N",
+      "CARD_SK_DPD_MEAN",
+      "CARD_SK_DPD_MAX",
+      "CARD_SK_DPD_N",
+      "CARD_SK_DPD_DEF_MEAN",
+      "CARD_SK_DPD_DEF_MAX",
+      "CARD_SK_DPD_DEF_N",
+      "CARD_AMT_BALANCE_MEAN",
+      "CARD_AMT_BALANCE_MAX",
+      "CARD_AMT_BALANCE_N",
+      "CARD_AMT_CREDIT_LIMIT_ACTUAL_MEAN",
+      "CARD_AMT_CREDIT_LIMIT_ACTUAL_MAX",
+      "CARD_AMT_CREDIT_LIMIT_ACTUAL_N",
+      "CARD_AMT_TOTAL_RECEIVABLE_MEAN",
+      "CARD_AMT_TOTAL_RECEIVABLE_MAX",
+      "CARD_AMT_TOTAL_RECEIVABLE_N",
+      "CARD_DPD_POSITIVE_RATE",
+      "CARD_AVAILABLE",
+      "INST_ROWS",
+      "INST_ENTITIES",
+      "INST_DAYS_ENTRY_PAYMENT_MEAN",
+      "INST_DAYS_ENTRY_PAYMENT_MAX",
+      "INST_DAYS_ENTRY_PAYMENT_N",
+      "INST_PAYMENT_LAG_MEAN",
+      "INST_PAYMENT_LAG_MAX",
+      "INST_PAYMENT_LAG_N",
+      "INST_LATE_RECORD_RATE",
+      "INST_EARLY_RECORD_RATE",
+      "INST_AVAILABLE",
+      "W_BB_3_ROWS",
+      "W_BB_3_ENTITIES",
+      "W_BB_3_SIGNAL_MEAN",
+      "W_BB_3_SIGNAL_MAX",
+      "W_BB_3_SIGNAL_N",
+      "W_BB_3_POS_RATE",
+      "W_BB_3_AVAILABLE",
+      "W_BB_12_ROWS",
+      "W_BB_12_ENTITIES",
+      "W_BB_12_SIGNAL_MEAN",
+      "W_BB_12_SIGNAL_MAX",
+      "W_BB_12_SIGNAL_N",
+      "W_BB_12_POS_RATE",
+      "W_BB_12_AVAILABLE",
+      "W_POS_3_ROWS",
+      "W_POS_3_ENTITIES",
+      "W_POS_3_SIGNAL_MEAN",
+      "W_POS_3_SIGNAL_MAX",
+      "W_POS_3_SIGNAL_N",
+      "W_POS_3_POS_RATE",
+      "W_POS_3_AVAILABLE",
+      "W_POS_12_ROWS",
+      "W_POS_12_ENTITIES",
+      "W_POS_12_SIGNAL_MEAN",
+      "W_POS_12_SIGNAL_MAX",
+      "W_POS_12_SIGNAL_N",
+      "W_POS_12_POS_RATE",
+      "W_POS_12_AVAILABLE",
+      "W_CARD_3_ROWS",
+      "W_CARD_3_ENTITIES",
+      "W_CARD_3_SIGNAL_MEAN",
+      "W_CARD_3_SIGNAL_MAX",
+      "W_CARD_3_SIGNAL_N",
+      "W_CARD_3_POS_RATE",
+      "W_CARD_3_AVAILABLE",
+      "W_CARD_12_ROWS",
+      "W_CARD_12_ENTITIES",
+      "W_CARD_12_SIGNAL_MEAN",
+      "W_CARD_12_SIGNAL_MAX",
+      "W_CARD_12_SIGNAL_N",
+      "W_CARD_12_POS_RATE",
+      "W_CARD_12_AVAILABLE",
+      "W_INST_90_ROWS",
+      "W_INST_90_ENTITIES",
+      "W_INST_90_SIGNAL_MEAN",
+      "W_INST_90_SIGNAL_MAX",
+      "W_INST_90_SIGNAL_N",
+      "W_INST_90_POS_RATE",
+      "W_INST_90_AVAILABLE",
+      "W_INST_365_ROWS",
+      "W_INST_365_ENTITIES",
+      "W_INST_365_SIGNAL_MEAN",
+      "W_INST_365_SIGNAL_MAX",
+      "W_INST_365_SIGNAL_N",
+      "W_INST_365_POS_RATE",
+      "W_INST_365_AVAILABLE"
+    ],
+    "numeric_end": 104,
+    "categorical_end": 120,
+    "e030_report_sha256": "7bdec3131db976ad7a113b3b8fe28bccbd509d168cc7facdd8d56be56765eef3",
+    "model_config": {
+      "objective": "binary",
+      "metric": "auc",
+      "n_estimators": 1200,
+      "learning_rate": 0.03,
+      "num_leaves": 31,
+      "max_depth": -1,
+      "min_child_samples": 50,
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "random_state": 2026,
+      "n_jobs": 4,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    "pos_features_sha256": "1ff14f3cf13a7751b5af98a66e082a23501e94293a855105ea7efea9fd7fca3f",
+    "protocol_sha256": "6f34712575d749e0ffdf971906d0880c93516cd9f10b72766ee7bec8e102e22d",
+    "implementation_sha256": "a0fa049f180bb520c532b6aa28b56f514624443a65925c8a641f3e2c62a40c1d",
+    "arm_fields": {
+      "E038_pos_last_active": [
+        "POS_LAST_ACTIVE_COUNT",
+        "POS_LAST_ACTIVE_AGE"
+      ],
+      "E039_pos_remaining": [
+        "POS_LAST_ACTIVE_COUNT",
+        "POS_LAST_ACTIVE_AGE",
+        "POS_LAST_ACTIVE_REMAINING_SUM",
+        "POS_LAST_ACTIVE_REMAINING_MAX"
+      ],
+      "E040_pos_remaining_dpd": [
+        "POS_LAST_ACTIVE_COUNT",
+        "POS_LAST_ACTIVE_AGE",
+        "POS_LAST_ACTIVE_REMAINING_SUM",
+        "POS_LAST_ACTIVE_REMAINING_MAX",
+        "POS_LAST_ACTIVE_DPD_ANY"
+      ]
+    }
+  },
+  "inputs_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+  "oof_path": "artifacts\\experiments\\pos-obligations-20261128T193511692950Z\\oof.parquet",
+  "oof_sha256": "21bf0c34f458d72e3377b9dd190cbefb97f2b4a153e679c0236e235f14154948",
+  "fits": [
+    {
+      "experiment": "E038_pos_last_active",
+      "fold": 0,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7884888838272951,
+      "seconds": 51.226633799999036,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "4db94209fc5ce232247de62a36a585d9f38ff771614c2c9624f9c8dae8bab00d"
+    },
+    {
+      "experiment": "E039_pos_remaining",
+      "fold": 0,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7902296007938836,
+      "seconds": 52.996926099998745,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "4ef841d43393811bae90e37c3e83410244c261cac16810c3dd92ff5aef19b4f3"
+    },
+    {
+      "experiment": "E040_pos_remaining_dpd",
+      "fold": 0,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.78998926044104,
+      "seconds": 53.26081300000078,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "93e10819f648621a29b68695f7fef433c18acdf6215ab38f07b4ddd7ba1d73d0"
+    },
+    {
+      "experiment": "E038_pos_last_active",
+      "fold": 1,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7885664275174954,
+      "seconds": 50.336964300000545,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "0cc9882973e012a282a8d06dbb315b2f58837e36536a0558b65df815aea47745"
+    },
+    {
+      "experiment": "E039_pos_remaining",
+      "fold": 1,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7908288652893937,
+      "seconds": 52.36102589999973,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "60f97147f61ad87b4273f45770226eeeff844b0ee4a6064e7328ecb0db2c0ee0"
+    },
+    {
+      "experiment": "E040_pos_remaining_dpd",
+      "fold": 1,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7909874649853863,
+      "seconds": 52.60338059999958,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "3509372f4df7a728cb37983ae183f3baca4d02b0fda12c343879ff6cb0b2ead7"
+    },
+    {
+      "experiment": "E038_pos_last_active",
+      "fold": 2,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7818660704524865,
+      "seconds": 51.0738051999997,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "caa72d3503d342b0b1d50e83cfecf0b0b8c68605e758a367789a4f2f1eee2726"
+    },
+    {
+      "experiment": "E039_pos_remaining",
+      "fold": 2,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7831825486786903,
+      "seconds": 52.93072250000114,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "3396a96a82ff6b60058b843d9f763fddf52883db2a9232ea55d2f1263bd159ac"
+    },
+    {
+      "experiment": "E040_pos_remaining_dpd",
+      "fold": 2,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.783729128440316,
+      "seconds": 53.38981960000092,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "fe239f4a9a93ebda7ad7b224b583f68a65b050198a6284a3f140d4e322426583"
+    },
+    {
+      "experiment": "E038_pos_last_active",
+      "fold": 3,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7861295178700882,
+      "seconds": 51.12146439999924,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "7fcdc62f3f6c948be2ccbfb702cc6b3e4e4161b5310d511e4008cb2bf439763c"
+    },
+    {
+      "experiment": "E039_pos_remaining",
+      "fold": 3,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7883371433058894,
+      "seconds": 52.71060050000051,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "8ddd8e88bd36661ef9287f6deaf45dbe2f1ddb6adcba64ed15ec695043ac3688"
+    },
+    {
+      "experiment": "E040_pos_remaining_dpd",
+      "fold": 3,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.786757273275795,
+      "seconds": 52.951359599999705,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "fce1ba00f89c161e2fea35d947a72b9a5637e7b7c7e008c019aa1b54a15b7607"
+    },
+    {
+      "experiment": "E038_pos_last_active",
+      "fold": 4,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7880397755212218,
+      "seconds": 51.121293799998966,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "e7fe3d22a52c1bb04d433efed82dfc4a6b5807a9cb0c74e9605664157602a997"
+    },
+    {
+      "experiment": "E039_pos_remaining",
+      "fold": 4,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7906664111024847,
+      "seconds": 52.50210630000038,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "fff0d80d048c8ba829f0ebfd5d5d671cca56374f0e1dc98b7bd3d0712c21cfd3"
+    },
+    {
+      "experiment": "E040_pos_remaining_dpd",
+      "fold": 4,
+      "features_sha256": "83930095839b22bf7876a23664801aec7ee7e3fc8715656f740d2ce721388dbe",
+      "auc": 0.7904388514378335,
+      "seconds": 52.778439399999115,
+      "requested_device": "CPU",
+      "trees": 1200,
+      "checkpoint_sha256": "55a9427441085fb944b011f516ddcdf27fb5ef378e2a2038e0d8473b35c7d834"
+    }
+  ],
+  "coverage": {
+    "development": {
+      "rows": 246008,
+      "active_snapshot": 93061,
+      "multiple_active_loans": 11374,
+      "active_dpd": 826
+    },
+    "test": {
+      "rows": 48744,
+      "active_snapshot": 18955,
+      "multiple_active_loans": 2154,
+      "active_dpd": 205
+    }
+  },
+  "results": {
+    "all": {
+      "rows": 246008,
+      "positives": 19860,
+      "paired": {
+        "E038_pos_last_active_minus_E030_approval_availability": {
+          "delta_auc": -0.0008787303526117674,
+          "standard_error": 0.00037457022806347307,
+          "ci_95": [
+            -0.0016128745092971288,
+            -0.0001445861959264059
+          ],
+          "z_score": -2.3459695586453857,
+          "p_value_two_sided": 0.018977657367172922,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+          "holm_p": 0.056932972101518764
+        },
+        "E039_pos_remaining_minus_E038_pos_last_active": {
+          "delta_auc": 0.0020310717303166914,
+          "standard_error": 0.0003986241995908457,
+          "ci_95": [
+            0.0012497826557525279,
+            0.002812360804880855
+          ],
+          "z_score": 5.095204286145739,
+          "p_value_two_sided": 3.483653989298308e-07,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+          "holm_p": 1.741826994649154e-06
+        },
+        "E040_pos_remaining_dpd_minus_E039_pos_remaining": {
+          "delta_auc": -0.0002679026546634766,
+          "standard_error": 0.00037291705357568014,
+          "ci_95": [
+            -0.0009988066488926034,
+            0.0004630013395656502
+          ],
+          "z_score": -0.7183974347504819,
+          "p_value_two_sided": 0.4725122680713034,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+          "holm_p": 0.4725122680713034
+        },
+        "E039_pos_remaining_minus_E030_approval_availability": {
+          "delta_auc": 0.001152341377704924,
+          "standard_error": 0.00040096278043900497,
+          "ci_95": [
+            0.000366468768903433,
+            0.001938213986506415
+          ],
+          "z_score": 2.873936020802858,
+          "p_value_two_sided": 0.004053910756023278,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+          "holm_p": 0.01621564302409311
+        },
+        "E040_pos_remaining_dpd_minus_E030_approval_availability": {
+          "delta_auc": 0.0008844387230414474,
+          "standard_error": 0.00040337220834562866,
+          "ci_95": [
+            9.38437223196283e-05,
+            0.0016750337237632666
+          ],
+          "z_score": 2.19261194683898,
+          "p_value_two_sided": 0.028335349636528204,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions",
+          "holm_p": 0.056932972101518764
+        }
+      }
+    },
+    "eligible_pos": {
+      "rows": 93061,
+      "positives": 7082,
+      "paired": {
+        "E038_pos_last_active_minus_E030_approval_availability": {
+          "delta_auc": -0.0020519465819003324,
+          "standard_error": 0.0006401085821381099,
+          "ci_95": [
+            -0.0033065363490860267,
+            -0.0007973568147146381
+          ],
+          "z_score": -3.2056226695888985,
+          "p_value_two_sided": 0.0013477058836546514,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E038_pos_last_active": {
+          "delta_auc": 0.0037367626061621806,
+          "standard_error": 0.0007395552071809599,
+          "ci_95": [
+            0.0022872610355084413,
+            0.00518626417681592
+          ],
+          "z_score": 5.052716240625213,
+          "p_value_two_sided": 4.355707762892498e-07,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E039_pos_remaining": {
+          "delta_auc": 8.143657916070968e-05,
+          "standard_error": 0.000633414310185235,
+          "ci_95": [
+            -0.0011600326560946333,
+            0.0013229058144160527
+          ],
+          "z_score": 0.12856763393440612,
+          "p_value_two_sided": 0.8976997780850948,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E030_approval_availability": {
+          "delta_auc": 0.0016848160242618482,
+          "standard_error": 0.0007237285352498014,
+          "ci_95": [
+            0.00026633416058831046,
+            0.003103297887935386
+          ],
+          "z_score": 2.3279668303811163,
+          "p_value_two_sided": 0.01991386503342614,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E030_approval_availability": {
+          "delta_auc": 0.0017662526034225579,
+          "standard_error": 0.0007333967114003578,
+          "ci_95": [
+            0.00032882146269774056,
+            0.0032036837441473754
+          ],
+          "z_score": 2.4083181393737787,
+          "p_value_two_sided": 0.016026208632995233,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        }
+      }
+    },
+    "pos_dpd": {
+      "rows": 826,
+      "positives": 178,
+      "paired": {
+        "E038_pos_last_active_minus_E030_approval_availability": {
+          "delta_auc": 0.0057827021778332766,
+          "standard_error": 0.005174008302482276,
+          "ci_95": [
+            -0.004358167750743207,
+            0.01592357210640976
+          ],
+          "z_score": 1.1176445494026312,
+          "p_value_two_sided": 0.26371883401436713,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E038_pos_last_active": {
+          "delta_auc": -0.013117283950617065,
+          "standard_error": 0.005830922992487548,
+          "ci_95": [
+            -0.024545683012519175,
+            -0.001688884888714954
+          ],
+          "z_score": -2.2496067890996208,
+          "p_value_two_sided": 0.024473917108550493,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E039_pos_remaining": {
+          "delta_auc": 0.012657788875017228,
+          "standard_error": 0.005315895182143852,
+          "ci_95": [
+            0.0022388257724252868,
+            0.02307675197760917
+          ],
+          "z_score": 2.381120853837539,
+          "p_value_two_sided": 0.017260048316099584,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E030_approval_availability": {
+          "delta_auc": -0.007334581772783788,
+          "standard_error": 0.005803328987450102,
+          "ci_95": [
+            -0.018708897578623287,
+            0.004039734033055711
+          ],
+          "z_score": -1.2638576562943569,
+          "p_value_two_sided": 0.20628112238877216,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E030_approval_availability": {
+          "delta_auc": 0.00532320710223344,
+          "standard_error": 0.0058734625455092535,
+          "ci_95": [
+            -0.006188567951509644,
+            0.016834982155976525
+          ],
+          "z_score": 0.9063149821740961,
+          "p_value_two_sided": 0.3647691577404889,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        }
+      }
+    },
+    "multiple_active_pos": {
+      "rows": 11374,
+      "positives": 870,
+      "paired": {
+        "E038_pos_last_active_minus_E030_approval_availability": {
+          "delta_auc": 0.0029813491959276295,
+          "standard_error": 0.001903433332510631,
+          "ci_95": [
+            -0.0007493115827662605,
+            0.0067120099746215195
+          ],
+          "z_score": 1.5663008233628157,
+          "p_value_two_sided": 0.11727820834826799,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E038_pos_last_active": {
+          "delta_auc": -0.00142594829774767,
+          "standard_error": 0.0021557413471422456,
+          "ci_95": [
+            -0.00565112369813033,
+            0.0027992271026349895
+          ],
+          "z_score": -0.6614653931641548,
+          "p_value_two_sided": 0.508313901033367,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E039_pos_remaining": {
+          "delta_auc": 0.0009499391583720485,
+          "standard_error": 0.0018047338092621813,
+          "ci_95": [
+            -0.0025872741094636062,
+            0.004487152426207703
+          ],
+          "z_score": 0.526359706620893,
+          "p_value_two_sided": 0.5986383059883384,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E039_pos_remaining_minus_E030_approval_availability": {
+          "delta_auc": 0.0015554008981799594,
+          "standard_error": 0.0021510258574426065,
+          "ci_95": [
+            -0.0026605323122219377,
+            0.0057713341085818565
+          ],
+          "z_score": 0.7230972574310212,
+          "p_value_two_sided": 0.46962013413152215,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        },
+        "E040_pos_remaining_dpd_minus_E030_approval_availability": {
+          "delta_auc": 0.002505340056552008,
+          "standard_error": 0.0021528871804337188,
+          "ci_95": [
+            -0.001714241279876066,
+            0.006724921392980082
+          ],
+          "z_score": 1.163711725965726,
+          "p_value_two_sided": 0.2445408557998675,
+          "method": "paired DeLong; asymptotic; conditional on frozen OOF predictions"
+        }
+      }
+    }
+  },
+  "stress": {
+    "development": {
+      "E030_approval_availability": {
+        "auc": 0.7874796551077309,
+        "fold_auc": [
+          0.7890428444613065,
+          0.7900571076910471,
+          0.7821146043529557,
+          0.7862122344527727,
+          0.7900743863659738
+        ],
+        "auc_delta_vs_e030": 0.0
+      },
+      "E038_pos_last_active": {
+        "auc": 0.786600924755119,
+        "fold_auc": [
+          0.7884888838272951,
+          0.7885664275174954,
+          0.7818660704524865,
+          0.7861295178700882,
+          0.7880397755212218
+        ],
+        "auc_delta_vs_e030": -0.0008787303526118784
+      },
+      "E039_pos_remaining": {
+        "auc": 0.7886319964854357,
+        "fold_auc": [
+          0.7902296007938836,
+          0.7908288652893937,
+          0.7831825486786903,
+          0.7883371433058894,
+          0.7906664111024847
+        ],
+        "auc_delta_vs_e030": 0.001152341377704813
+      },
+      "E040_pos_remaining_dpd": {
+        "auc": 0.7883640938307723,
+        "fold_auc": [
+          0.78998926044104,
+          0.7909874649853863,
+          0.783729128440316,
+          0.786757273275795,
+          0.7904388514378335
+        ],
+        "auc_delta_vs_e030": 0.0008844387230414474
+      }
+    },
+    "match_bb": {
+      "E030_approval_availability": {
+        "auc": 0.7828629999761246,
+        "fold_auc": [
+          0.7860099230972546,
+          0.7805797353438678,
+          0.7792872903893293,
+          0.7790471470058897,
+          0.7894294420851228
+        ],
+        "auc_delta_vs_e030": 0.0
+      },
+      "E038_pos_last_active": {
+        "auc": 0.781530422036715,
+        "fold_auc": [
+          0.7870736334812547,
+          0.7782235085092902,
+          0.777261552706568,
+          0.7777499230829092,
+          0.7872413290147919
+        ],
+        "auc_delta_vs_e030": -0.0013325779394096626
+      },
+      "E039_pos_remaining": {
+        "auc": 0.7846696219787845,
+        "fold_auc": [
+          0.7903352191118493,
+          0.7820185636813204,
+          0.7810051524991818,
+          0.7797200237538899,
+          0.7902206362150253
+        ],
+        "auc_delta_vs_e030": 0.0018066220026599078
+      },
+      "E040_pos_remaining_dpd": {
+        "auc": 0.7837957803653507,
+        "fold_auc": [
+          0.7880442007887432,
+          0.7812170547541765,
+          0.7807604182689091,
+          0.7792269383732755,
+          0.7897524769784974
+        ],
+        "auc_delta_vs_e030": 0.0009327803892260622
+      }
+    },
+    "match_bb_ext1_product": {
+      "E030_approval_availability": {
+        "auc": 0.7818490486793529,
+        "fold_auc": [
+          0.7872455505796817,
+          0.7792115861041943,
+          0.7782959193711718,
+          0.777577328284226,
+          0.7868334355083235
+        ],
+        "auc_delta_vs_e030": 0.0
+      },
+      "E038_pos_last_active": {
+        "auc": 0.7806331849587109,
+        "fold_auc": [
+          0.7885486935768231,
+          0.7771026615993853,
+          0.776634032864092,
+          0.7760176193553054,
+          0.7846843243161273
+        ],
+        "auc_delta_vs_e030": -0.0012158637206419742
+      },
+      "E039_pos_remaining": {
+        "auc": 0.7838172605040521,
+        "fold_auc": [
+          0.7918774053553956,
+          0.7804788097871568,
+          0.7804923406844332,
+          0.7779992457641414,
+          0.7881215970929387
+        ],
+        "auc_delta_vs_e030": 0.0019682118246991953
+      },
+      "E040_pos_remaining_dpd": {
+        "auc": 0.7829756991890235,
+        "fold_auc": [
+          0.7894204161775928,
+          0.78006308152219,
+          0.7800790161813582,
+          0.7775908181945742,
+          0.7876292991742224
+        ],
+        "auc_delta_vs_e030": 0.0011266505096706458
+      }
+    }
+  },
+  "seconds": 167.21652650000033
+}

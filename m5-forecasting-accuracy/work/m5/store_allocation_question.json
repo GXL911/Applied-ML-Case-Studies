@@ -1,0 +1,18 @@
+{
+  "observation": "第三轮的递归融合在 2015 年确认窗改善了商品－门店层，但大幅高估上层销量；第四轮直接模型改善了上层，最细层略有退步。",
+  "competing_explanations": "递归预测可能包含有用的店内商品比例，也可能主要改变了销量水平，锁住门店总量后收益会消失。",
+  "baseline": "使用已生成官方格式提交稿的第四轮同期全局直接模型，在四个已用开发窗做配对比较。",
+  "change": "把第三轮递归预测在每个预测日、每家店内按比例缩放到基线总量，再按固定 50:50 与基线平均。",
+  "decision": "若四窗平均总 WRMSSE 改善至少 0.005、赢至少三窗、2015 年压力窗最多退步 0.005，就尝试一次预留历史确认；单独记录商品－门店层改善是否持续。",
+  "development_origins": [1549, 1857, 1885, 1913],
+  "stress_origin": 1549,
+  "confirmation_origin": 1521,
+  "confirmation_dates": ["2015-03-30", "2015-04-26"],
+  "minimum_mean_gain": 0.005,
+  "minimum_window_wins": 3,
+  "maximum_stress_loss": 0.005,
+  "minimum_confirmation_gain_exclusive": 0.0,
+  "recursive_share": 0.5,
+  "target_layer": "Store × item",
+  "scope": "This compares two complete forecasts of item shares. The recursive and seasonal direct models keep their existing, different training window choices. The comparison does not isolate the effect of recursion from all other differences."
+}

@@ -1,0 +1,9 @@
+{
+  "origin": 1213,
+  "feature": "store_weekday_change",
+  "nonmissing_rows": 5122320,
+  "min": -0.465934157371521,
+  "max": 0.46076494455337524,
+  "distinct_values": 420,
+  "lightgbm_feature_bins": 63
+}

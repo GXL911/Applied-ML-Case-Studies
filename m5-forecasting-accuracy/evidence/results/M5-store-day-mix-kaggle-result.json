@@ -1,0 +1,80 @@
+{
+  "competition": "m5-forecasting-accuracy",
+  "submission_type": "late submission",
+  "receipt_source": "Kaggle competitions submissions API",
+  "submission": {
+    "ref": "59153609",
+    "fileName": "M5-store-day-mix-submission.csv",
+    "date": "2026-11-30 10:35:05.157000",
+    "description": "M5 late replay | 100 tree store-day totals and 200 tree item shares | sha 5b209cc78a",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.69550",
+    "privateScore": "0.62908"
+  },
+  "round_one_baseline": {
+    "ref": "59120733",
+    "fileName": "M5-round01-direct-submission.csv",
+    "date": "2026-11-29 20:10:06.233000",
+    "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.70733",
+    "privateScore": "0.63721"
+  },
+  "improvement_vs_round_one": {
+    "publicScore": "0.01183",
+    "privateScore": "0.00813"
+  },
+  "lowest_private_wrmsse_ref": "59153609",
+  "reviewed_receipts": {
+    "59120733": {
+      "ref": "59120733",
+      "fileName": "M5-round01-direct-submission.csv",
+      "date": "2026-11-29 20:10:06.233000",
+      "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.70733",
+      "privateScore": "0.63721"
+    },
+    "59120729": {
+      "ref": "59120729",
+      "fileName": "M5-baseline-submission.csv",
+      "date": "2026-11-29 20:09:58.217000",
+      "description": "M5 late replay | seasonal-window direct | sha c6ce4ee90b",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.67632",
+      "privateScore": "0.64464"
+    },
+    "59120726": {
+      "ref": "59120726",
+      "fileName": "M5-calendar-submission.csv",
+      "date": "2026-11-29 20:09:50.223000",
+      "description": "M5 late replay | calendar-adjusted direct | sha 68723711f6",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.63150",
+      "privateScore": "0.65466"
+    },
+    "59140061": {
+      "ref": "59140061",
+      "fileName": "M5-one-snapshot-submission.csv",
+      "date": "2026-11-30 05:01:16.950000",
+      "description": "M5 late replay | one seasonal training snapshot | sha 3df3c286be",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.69888",
+      "privateScore": "0.65644"
+    },
+    "59153609": {
+      "ref": "59153609",
+      "fileName": "M5-store-day-mix-submission.csv",
+      "date": "2026-11-30 10:35:05.157000",
+      "description": "M5 late replay | 100 tree store-day totals and 200 tree item shares | sha 5b209cc78a",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.69550",
+      "privateScore": "0.62908"
+    }
+  },
+  "submission_sha256": "5b209cc78a591c377bed395464f00a05633ed51c7d436dede3904be00a2bd77a",
+  "local_confirmation_wrmsse": {
+    "A": 0.667083191724866,
+    "mix": 0.643690496744412
+  }
+}

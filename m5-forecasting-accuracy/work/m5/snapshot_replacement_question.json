@@ -1,0 +1,17 @@
+{
+  "observation": "两块去年同期样本在若干历史窗改善 Poisson，但其 Kaggle 私榜为 0.64464，高于近期基线的 0.63721。",
+  "competing_explanations": "一块直接同期快照可能已提供所需季节信息；第二块也可能有价值，或者保留最新的六个快照在部分季节对当前需求更重要。",
+  "baseline": "第一轮全局直接 Poisson；固定六块、5,122,320 行、原始 24 个特征和 100 轮。",
+  "change": "替换 1 块只把最老的 origin-168 换成 origin-364；替换 2 块沿用第四轮的 origin-392 与 origin-364。",
+  "decision": "分别在夏季与晚春筛选。相对 0 块须平均改善至少 0.005、至少赢 2 窗且最差退步不超过 0.005。达标方案相差不超过 0.005 时取替换较少者。确认窗须改善 0 块至少 0.005，且离最佳对照不超过 0.005。",
+  "groups": {
+    "summer": {"development_origins": [877, 1241, 1605], "confirmation_origin": 1269},
+    "late_spring": {"development_origins": [1213, 1549, 1913], "confirmation_origin": 849}
+  },
+  "minimum_mean_gain": 0.005,
+  "minimum_improved_windows": 2,
+  "maximum_window_loss": 0.005,
+  "tie_margin": 0.005,
+  "minimum_confirmation_gain": 0.005,
+  "confirmation_tolerance_to_best": 0.005
+}

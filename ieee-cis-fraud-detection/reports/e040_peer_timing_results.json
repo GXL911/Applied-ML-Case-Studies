@@ -1,0 +1,3831 @@
+{
+  "status": "E040_PEER_TIMING_COMPLETE",
+  "run_directory": "artifacts/experiments/e040-peer-timing-20261130T175204653714Z",
+  "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+  "screen": [
+    {
+      "case": {
+        "name": "w0_112",
+        "start": 6134332,
+        "end": 15811132,
+        "windows": 4,
+        "train_rows": 166270,
+        "train_positives": 4600
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8681322019843852,
+            "average_precision": 0.49458379895999177
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7983515371972251,
+            "average_precision": 0.13039254245824386
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.8955485658272091,
+            "average_precision": 0.4239251542387813
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7515315595769304,
+            "average_precision": 0.10920359907672109
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7706685908579382,
+            "average_precision": 0.0778044543015129
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9115541904478925,
+            "average_precision": 0.7337655167922855
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7826037054146526,
+            "average_precision": 0.1099958426862973
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7493721505739449,
+            "average_precision": 0.09267576472939479
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.7410904198398217,
+            "average_precision": 0.11654470354871267
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.7097700670259505,
+            "average_precision": 0.1272902381094434
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8713141561556432,
+            "average_precision": 0.4980636621500172
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.8020937848381151,
+            "average_precision": 0.12868108244608747
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.8916187435036499,
+            "average_precision": 0.39172251995582846
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7581283145768186,
+            "average_precision": 0.11027412642616467
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7691784066643165,
+            "average_precision": 0.07404569088077158
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9152658828747386,
+            "average_precision": 0.7401381556517445
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7957095910372983,
+            "average_precision": 0.11559494958890401
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.765669052433289,
+            "average_precision": 0.09202022842855626
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.740842698926448,
+            "average_precision": 0.11581123810274113
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.7165559356443401,
+            "average_precision": 0.1251210309098787
+          }
+        },
+        "e044": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.8688448636767283,
+            "average_precision": 0.49790014214885675
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7973633943161752,
+            "average_precision": 0.12694390908992187
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.8980728324193723,
+            "average_precision": 0.4159384569247662
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7484460575073728,
+            "average_precision": 0.10610170008169685
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7702260041547256,
+            "average_precision": 0.07351210031948524
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.9144489325107161,
+            "average_precision": 0.7416432970151272
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7817214066003402,
+            "average_precision": 0.1071713821152576
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7576426397419753,
+            "average_precision": 0.09501835980562931
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.734732021141318,
+            "average_precision": 0.11197717963521177
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.7091763841119002,
+            "average_precision": 0.12273446487173453
+          }
+        },
+        "e045": {
+          "all": {
+            "rows": 334131,
+            "positives": 12249,
+            "positive_rate": 0.03665927435646498,
+            "roc_auc": 0.869601879251757,
+            "average_precision": 0.49585223778987
+          },
+          "w": {
+            "rows": 266966,
+            "positives": 5503,
+            "positive_rate": 0.020613111782024678,
+            "roc_auc": 0.7993986456597403,
+            "average_precision": 0.12921067841760983
+          },
+          "w_seen": {
+            "rows": 72106,
+            "positives": 885,
+            "positive_rate": 0.012273597204116162,
+            "roc_auc": 0.8986937849299669,
+            "average_precision": 0.40899620695083355
+          },
+          "w_new_with_peer": {
+            "rows": 144223,
+            "positives": 4144,
+            "positive_rate": 0.028733281099408554,
+            "roc_auc": 0.7525670584092082,
+            "average_precision": 0.10885378541144701
+          },
+          "w_without_history": {
+            "rows": 50637,
+            "positives": 474,
+            "positive_rate": 0.009360744119912317,
+            "roc_auc": 0.7634132979650894,
+            "average_precision": 0.0764112026758525
+          },
+          "other_products": {
+            "rows": 67165,
+            "positives": 6746,
+            "positive_rate": 0.10043921685401623,
+            "roc_auc": 0.914126158139841,
+            "average_precision": 0.7374322335645073
+          },
+          "w_new_prior_only": {
+            "rows": 35131,
+            "positives": 775,
+            "positive_rate": 0.02206028863397,
+            "roc_auc": 0.7845590947160472,
+            "average_precision": 0.11135880834044588
+          },
+          "w_new_later_only": {
+            "rows": 34832,
+            "positives": 743,
+            "positive_rate": 0.02133096003674782,
+            "roc_auc": 0.7639258520774158,
+            "average_precision": 0.09217593993973441
+          },
+          "w_new_both": {
+            "rows": 74260,
+            "positives": 2626,
+            "positive_rate": 0.03536224077565311,
+            "roc_auc": 0.7384437999876712,
+            "average_precision": 0.11526891045800562
+          },
+          "w_new_later_within_hour": {
+            "rows": 25617,
+            "positives": 1214,
+            "positive_rate": 0.04739040480930632,
+            "roc_auc": 0.701439670940072,
+            "average_precision": 0.12023744021864882
+          }
+        }
+      },
+      "deltas": {
+        "e043": {
+          "all": {
+            "roc_auc": 0.0031819541712579946,
+            "average_precision": 0.0034798631900254118
+          },
+          "w": {
+            "roc_auc": 0.0037422476408900396,
+            "average_precision": -0.001711460012156385
+          },
+          "w_seen": {
+            "roc_auc": -0.003929822323559207,
+            "average_precision": -0.032202634282952836
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.00659675499988821,
+            "average_precision": 0.0010705273494435869
+          },
+          "w_without_history": {
+            "roc_auc": -0.0014901841936216798,
+            "average_precision": -0.003758763420741315
+          },
+          "other_products": {
+            "roc_auc": 0.0037116924268461027,
+            "average_precision": 0.0063726388594589345
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.013105885622645697,
+            "average_precision": 0.005599106902606718
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.01629690185934407,
+            "average_precision": -0.0006555363008385329
+          },
+          "w_new_both": {
+            "roc_auc": -0.0002477209133736613,
+            "average_precision": -0.0007334654459715401
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": 0.00678586861838959,
+            "average_precision": -0.0021692071995647044
+          }
+        },
+        "e044": {
+          "all": {
+            "roc_auc": 0.0007126616923430751,
+            "average_precision": 0.0033163431888649786
+          },
+          "w": {
+            "roc_auc": -0.0009881428810498694,
+            "average_precision": -0.0034486333683219905
+          },
+          "w_seen": {
+            "roc_auc": 0.0025242665921632046,
+            "average_precision": -0.007986697314015079
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.0030855020695575996,
+            "average_precision": -0.0031018989950242354
+          },
+          "w_without_history": {
+            "roc_auc": -0.0004425867032125108,
+            "average_precision": -0.004292353982027652
+          },
+          "other_products": {
+            "roc_auc": 0.0028947420628235854,
+            "average_precision": 0.00787778022284169
+          },
+          "w_new_prior_only": {
+            "roc_auc": -0.0008822988143124544,
+            "average_precision": -0.0028244605710396886
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.008270489168030415,
+            "average_precision": 0.0023425950762345216
+          },
+          "w_new_both": {
+            "roc_auc": -0.006358398698503742,
+            "average_precision": -0.004567523913500904
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.0005936829140502642,
+            "average_precision": -0.0045557732377088656
+          }
+        },
+        "e045": {
+          "all": {
+            "roc_auc": 0.001469677267371794,
+            "average_precision": 0.0012684388298782046
+          },
+          "w": {
+            "roc_auc": 0.0010471084625152116,
+            "average_precision": -0.0011818640406340286
+          },
+          "w_seen": {
+            "roc_auc": 0.003145219102757779,
+            "average_precision": -0.014928947287947747
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.0010354988322778258,
+            "average_precision": -0.0003498136652740763
+          },
+          "w_without_history": {
+            "roc_auc": -0.007255292892848764,
+            "average_precision": -0.0013932516256603966
+          },
+          "other_products": {
+            "roc_auc": 0.0025719676919484513,
+            "average_precision": 0.0036667167722217453
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.0019553893013946055,
+            "average_precision": 0.0013629656541485902
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.014553701503470906,
+            "average_precision": -0.0004998247896603747
+          },
+          "w_new_both": {
+            "roc_auc": -0.0026466198521505335,
+            "average_precision": -0.0012757930907070503
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.008330396085878489,
+            "average_precision": -0.0070527978907945765
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": -0.0024249385962292758,
+            "average_precision": -0.00552776754901213
+          },
+          "w": {
+            "roc_auc": -0.0017069962973249586,
+            "average_precision": 0.003978229339844347
+          },
+          "w_seen": {
+            "roc_auc": 0.004550774834153781,
+            "average_precision": 0.025260384309020167
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.002475754098052785,
+            "average_precision": 0.0016815579803065722
+          },
+          "w_without_history": {
+            "roc_auc": -0.005322521996014573,
+            "average_precision": 0.006657865777108571
+          },
+          "other_products": {
+            "roc_auc": -0.004034466797721237,
+            "average_precision": -0.01058370231007888
+          },
+          "w_new_prior_only": {
+            "roc_auc": -0.010268197506938637,
+            "average_precision": -0.0014116806774184393
+          },
+          "w_new_later_only": {
+            "roc_auc": -0.01001368952390358,
+            "average_precision": -0.0021868835650563634
+          },
+          "w_new_both": {
+            "roc_auc": 0.00395949975972687,
+            "average_precision": 0.004025196268765394
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.014522581790217814,
+            "average_precision": -0.00032781745352100655
+          }
+        }
+      },
+      "support": {
+        "all": {
+          "next_available": 176637,
+          "chain_flag_observed": 295191,
+          "has_chain_peer": 157325
+        },
+        "w": {
+          "next_available": 164293,
+          "chain_flag_observed": 265766,
+          "has_chain_peer": 155879
+        },
+        "w_seen": {
+          "next_available": 55201,
+          "chain_flag_observed": 72106,
+          "has_chain_peer": 62759
+        },
+        "w_new_with_peer": {
+          "next_available": 109092,
+          "chain_flag_observed": 144223,
+          "has_chain_peer": 93120
+        },
+        "w_without_history": {
+          "next_available": 0,
+          "chain_flag_observed": 49437,
+          "has_chain_peer": 0
+        },
+        "other_products": {
+          "next_available": 12344,
+          "chain_flag_observed": 29425,
+          "has_chain_peer": 1446
+        },
+        "w_new_prior_only": {
+          "next_available": 0,
+          "chain_flag_observed": 35131,
+          "has_chain_peer": 21926
+        },
+        "w_new_later_only": {
+          "next_available": 34832,
+          "chain_flag_observed": 34832,
+          "has_chain_peer": 25460
+        },
+        "w_new_both": {
+          "next_available": 74260,
+          "chain_flag_observed": 74260,
+          "has_chain_peer": 45734
+        },
+        "w_new_later_within_hour": {
+          "next_available": 25617,
+          "chain_flag_observed": 25617,
+          "has_chain_peer": 14432
+        }
+      },
+      "conditional_day_ci_95": {
+        "e043": {
+          "overall_auc": [
+            0.0014795299352129171,
+            0.005223658793859431
+          ],
+          "w_auc": [
+            0.0005041943871378462,
+            0.007369839640323914
+          ],
+          "w_ap": [
+            -0.005896254701349216,
+            0.002433736921564642
+          ]
+        },
+        "e044": {
+          "overall_auc": [
+            -0.0012231977106253566,
+            0.0027475106756062514
+          ],
+          "w_auc": [
+            -0.004701523462669987,
+            0.0032180942431623443
+          ],
+          "w_ap": [
+            -0.007208628078258098,
+            0.00035063969079462954
+          ]
+        },
+        "e045": {
+          "overall_auc": [
+            -0.0003266785650388265,
+            0.003446434294244205
+          ],
+          "w_auc": [
+            -0.002282647578953112,
+            0.0045190043371582085
+          ],
+          "w_ap": [
+            -0.005759110720840714,
+            0.003389715235740346
+          ]
+        }
+      },
+      "periods": [
+        {
+          "band": 1,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8656896127683738,
+                "average_precision": 0.51845545946715
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7998687330621814,
+                "average_precision": 0.1843650718171656
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8672459978135092,
+                "average_precision": 0.5172093244737473
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.8041831185675403,
+                "average_precision": 0.16940382859970404
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8671343209822523,
+                "average_precision": 0.5191728171737311
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.8027286513670433,
+                "average_precision": 0.1850275830138614
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8693314936299642,
+                "average_precision": 0.5168106016889267
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.8052538260304929,
+                "average_precision": 0.18597855866690086
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.0015563850451354444,
+                "average_precision": -0.0012461349934026478
+              },
+              "w": {
+                "roc_auc": 0.0043143855053588975,
+                "average_precision": -0.014961243217461562
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.0014447082138785428,
+                "average_precision": 0.000717357706581101
+              },
+              "w": {
+                "roc_auc": 0.002859918304861875,
+                "average_precision": 0.000662511196695803
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.003641880861590452,
+                "average_precision": -0.0016448577782233187
+              },
+              "w": {
+                "roc_auc": 0.005385092968311467,
+                "average_precision": 0.0016134868497352517
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.0006407876025764647,
+                "average_precision": -0.001116080491401772
+              },
+              "w": {
+                "roc_auc": -0.0017892108419093056,
+                "average_precision": 0.01591221887050101
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.888535511711648,
+                "average_precision": 0.5653067805906148
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8200187931911914,
+                "average_precision": 0.16109233687457886
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8947739316245672,
+                "average_precision": 0.5669968797968065
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8327396846037274,
+                "average_precision": 0.166013292648599
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.891533966951854,
+                "average_precision": 0.5673154246094414
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8273788349698068,
+                "average_precision": 0.16244479082219726
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8911005158030632,
+                "average_precision": 0.5650227494378093
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8253309521964878,
+                "average_precision": 0.1675905834854834
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.00623841991291918,
+                "average_precision": 0.0016900992061916753
+              },
+              "w": {
+                "roc_auc": 0.012720891412535962,
+                "average_precision": 0.00492095577402013
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.0029984552402060327,
+                "average_precision": 0.002008644018826611
+              },
+              "w": {
+                "roc_auc": 0.007360041778615378,
+                "average_precision": 0.0013524539476184039
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.002565004091415135,
+                "average_precision": -0.0002840311528055084
+              },
+              "w": {
+                "roc_auc": 0.005312159005296357,
+                "average_precision": 0.0064982466109045345
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.006671871061710077,
+                "average_precision": -0.0039827743778237945
+              },
+              "w": {
+                "roc_auc": -0.014768774185854983,
+                "average_precision": 0.0002248368892660002
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8602392220749752,
+                "average_precision": 0.42286946839428613
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7894101150263192,
+                "average_precision": 0.10139406395374488
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8577942478156636,
+                "average_precision": 0.4276183867631185
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7826448182237246,
+                "average_precision": 0.10446041482400123
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8541698145923353,
+                "average_precision": 0.42416790877030663
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.776159358500417,
+                "average_precision": 0.09532116826946906
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8567449325344489,
+                "average_precision": 0.42168795024312655
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7816739296340367,
+                "average_precision": 0.09604907071201917
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": -0.002444974259311561,
+                "average_precision": 0.004748918368832344
+              },
+              "w": {
+                "roc_auc": -0.006765296802594634,
+                "average_precision": 0.0030663508702563486
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": -0.006069407482639844,
+                "average_precision": 0.0012984403760205043
+              },
+              "w": {
+                "roc_auc": -0.01325075652590224,
+                "average_precision": -0.006072895684275825
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": -0.0034942895405262187,
+                "average_precision": -0.0011815181511595774
+              },
+              "w": {
+                "roc_auc": -0.007736185392282491,
+                "average_precision": -0.005344993241725715
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.005020092201425186,
+                "average_precision": -0.007228876896012426
+              },
+              "w": {
+                "roc_auc": 0.012279867936214384,
+                "average_precision": -0.0023384484277062384
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8535907961130424,
+                "average_precision": 0.44955087529681825
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7804489404156598,
+                "average_precision": 0.09197414695864008
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8600256686958855,
+                "average_precision": 0.4574522170010276
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7845438396876647,
+                "average_precision": 0.08803170812807938
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8568119886017136,
+                "average_precision": 0.4569649387938318
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7781481490077108,
+                "average_precision": 0.08457890800743335
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8556959555532676,
+                "average_precision": 0.45669108905333766
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7806664384241249,
+                "average_precision": 0.08689163068543944
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.006434872582843032,
+                "average_precision": 0.007901341704209364
+              },
+              "w": {
+                "roc_auc": 0.004094899272004904,
+                "average_precision": -0.003942438830560696
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.003221192488671143,
+                "average_precision": 0.007414063497013568
+              },
+              "w": {
+                "roc_auc": -0.002300791407949032,
+                "average_precision": -0.007395238951206723
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.0021051594402251572,
+                "average_precision": 0.007140213756519409
+              },
+              "w": {
+                "roc_auc": 0.00021749800846504463,
+                "average_precision": -0.005082516273200638
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.007550905631289018,
+                "average_precision": -0.008175191444703522
+              },
+              "w": {
+                "roc_auc": -0.001576609855590827,
+                "average_precision": 0.006255161508566781
+              }
+            }
+          }
+        }
+      ],
+      "top_one_percent_w": {
+        "rows": 2670,
+        "positives": {
+          "e040": 707,
+          "e043": 702,
+          "e044": 685,
+          "e045": 710
+        }
+      },
+      "snapshot_sha256": "b6d6b01adf67d09a2f7d67fabfec5732d919983a120564957276c61508ec0b66",
+      "checkpoints": {
+        "e043": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "dbb2993ac87d340835a27d7ff0b0577f4bb09f28319d436c3cc86cdf8abbf75b",
+          "model_sha256": "c03ee430c0815f9db8a99e8e1cc736db480c21b258971c6ebadce5af01cdb09d"
+        },
+        "e044": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "e70fb9e8185f99c88048d574bb23c2802ec1d16b912afad4b9eedd17b36d8cd5",
+          "model_sha256": "0a2cae221c9fb2e135141194ba248a0fa5fc79eb2bc33973d36fb86d024289f7"
+        },
+        "e045": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "8e945b2e10cc30b1fb6f72f3614baa686f5e394b93d86bc4c9d9c02ce3ff14d4",
+          "model_sha256": "6e9144799e52565f0f8e83cfc36e9daf2e0ddaa2dd0498829f7ad6e916bd7b6e"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "wm1_140",
+        "start": 3715132,
+        "end": 15811132,
+        "windows": 5,
+        "train_rows": 47417,
+        "train_positives": 1312
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8510691761263415,
+            "average_precision": 0.463741912685642
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7630868192317097,
+            "average_precision": 0.10234462546570536
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.8725519118212569,
+            "average_precision": 0.5187617938849601
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7427695627778047,
+            "average_precision": 0.08918591188498093
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7452561668799447,
+            "average_precision": 0.06604420493390832
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9022035414893572,
+            "average_precision": 0.7071499497117413
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7627253184470012,
+            "average_precision": 0.08110890329737909
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7320210182370713,
+            "average_precision": 0.061515675341491535
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.741911489388828,
+            "average_precision": 0.10251492889494178
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6919395899593279,
+            "average_precision": 0.10914844277530188
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8500045046435547,
+            "average_precision": 0.46609782041555237
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7595240179600417,
+            "average_precision": 0.10730178330978125
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.8573480775812761,
+            "average_precision": 0.4937276196896451
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7390905376977462,
+            "average_precision": 0.09345006138155852
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7538154500055898,
+            "average_precision": 0.06267513492687804
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9038629007163884,
+            "average_precision": 0.7085809433731517
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7633751299602091,
+            "average_precision": 0.08412417008733074
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7371960722698407,
+            "average_precision": 0.06425752858880748
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.7340137331800034,
+            "average_precision": 0.10695029254038288
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6850984314518394,
+            "average_precision": 0.1144047830436232
+          }
+        },
+        "e044": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8498549266095918,
+            "average_precision": 0.46434693454716974
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7600540604724404,
+            "average_precision": 0.10147731063807175
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.863115880060124,
+            "average_precision": 0.4798241532432101
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7380775330727012,
+            "average_precision": 0.08795490518708232
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7461417315997582,
+            "average_precision": 0.06476164040391719
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9031926066419247,
+            "average_precision": 0.708736339388291
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7629180133747531,
+            "average_precision": 0.08356480467885541
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7318933040185179,
+            "average_precision": 0.06249438154646883
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.736376795362234,
+            "average_precision": 0.10068474396468881
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.68833393025207,
+            "average_precision": 0.10649672138811903
+          }
+        },
+        "e045": {
+          "all": {
+            "rows": 418421,
+            "positives": 15857,
+            "positive_rate": 0.037897237471350625,
+            "roc_auc": 0.8495546218694655,
+            "average_precision": 0.4652710081582765
+          },
+          "w": {
+            "rows": 335796,
+            "positives": 7054,
+            "positive_rate": 0.021006801748680748,
+            "roc_auc": 0.7599105836557127,
+            "average_precision": 0.10376044098510559
+          },
+          "w_seen": {
+            "rows": 56811,
+            "positives": 804,
+            "positive_rate": 0.014152188836668954,
+            "roc_auc": 0.8640379396427614,
+            "average_precision": 0.4687540664257131
+          },
+          "w_new_with_peer": {
+            "rows": 215296,
+            "positives": 5666,
+            "positive_rate": 0.026317256242568372,
+            "roc_auc": 0.7399751590295437,
+            "average_precision": 0.0911840924340142
+          },
+          "w_without_history": {
+            "rows": 63689,
+            "positives": 584,
+            "positive_rate": 0.009169558322473268,
+            "roc_auc": 0.7421123524284923,
+            "average_precision": 0.0663141244068361
+          },
+          "other_products": {
+            "rows": 82625,
+            "positives": 8803,
+            "positive_rate": 0.10654160363086233,
+            "roc_auc": 0.9021382246176104,
+            "average_precision": 0.7089344055626846
+          },
+          "w_new_prior_only": {
+            "rows": 49477,
+            "positives": 985,
+            "positive_rate": 0.019908240192412635,
+            "roc_auc": 0.7652483993382551,
+            "average_precision": 0.08581611278687871
+          },
+          "w_new_later_only": {
+            "rows": 49110,
+            "positives": 944,
+            "positive_rate": 0.019222154347383426,
+            "roc_auc": 0.7328774094814754,
+            "average_precision": 0.062120573913569524
+          },
+          "w_new_both": {
+            "rows": 116709,
+            "positives": 3737,
+            "positive_rate": 0.032019809954673586,
+            "roc_auc": 0.736481708862318,
+            "average_precision": 0.10372999216484276
+          },
+          "w_new_later_within_hour": {
+            "rows": 34484,
+            "positives": 1667,
+            "positive_rate": 0.048341259714650274,
+            "roc_auc": 0.6886865976288241,
+            "average_precision": 0.10906855218146101
+          }
+        }
+      },
+      "deltas": {
+        "e043": {
+          "all": {
+            "roc_auc": -0.001064671482786772,
+            "average_precision": 0.002355907729910345
+          },
+          "w": {
+            "roc_auc": -0.0035628012716680812,
+            "average_precision": 0.004957157844075896
+          },
+          "w_seen": {
+            "roc_auc": -0.01520383423998084,
+            "average_precision": -0.025034174195315007
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.0036790250800584623,
+            "average_precision": 0.004264149496577593
+          },
+          "w_without_history": {
+            "roc_auc": 0.008559283125645134,
+            "average_precision": -0.003369070007030281
+          },
+          "other_products": {
+            "roc_auc": 0.0016593592270311985,
+            "average_precision": 0.001430993661410418
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.0006498115132078652,
+            "average_precision": 0.0030152667899516483
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.0051750540327694106,
+            "average_precision": 0.002741853247315948
+          },
+          "w_new_both": {
+            "roc_auc": -0.007897756208824602,
+            "average_precision": 0.004435363645441101
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.006841158507488565,
+            "average_precision": 0.005256340268321322
+          }
+        },
+        "e044": {
+          "all": {
+            "roc_auc": -0.0012142495167496437,
+            "average_precision": 0.0006050218615277214
+          },
+          "w": {
+            "roc_auc": -0.0030327587592693384,
+            "average_precision": -0.0008673148276336085
+          },
+          "w_seen": {
+            "roc_auc": -0.009436031761132946,
+            "average_precision": -0.03893764064175004
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.004692029705103518,
+            "average_precision": -0.0012310066978986067
+          },
+          "w_without_history": {
+            "roc_auc": 0.0008855647198134919,
+            "average_precision": -0.0012825645299911342
+          },
+          "other_products": {
+            "roc_auc": 0.0009890651525674699,
+            "average_precision": 0.001586389676549671
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.00019269492775186858,
+            "average_precision": 0.002455901381476319
+          },
+          "w_new_later_only": {
+            "roc_auc": -0.0001277142185533986,
+            "average_precision": 0.0009787062049772949
+          },
+          "w_new_both": {
+            "roc_auc": -0.0055346940265940114,
+            "average_precision": -0.0018301849302529705
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.003605659707257902,
+            "average_precision": -0.002651721387182851
+          }
+        },
+        "e045": {
+          "all": {
+            "roc_auc": -0.0015145542568759662,
+            "average_precision": 0.0015290954726344674
+          },
+          "w": {
+            "roc_auc": -0.0031762355759969996,
+            "average_precision": 0.001415815519400232
+          },
+          "w_seen": {
+            "roc_auc": -0.008513972178495477,
+            "average_precision": -0.05000772745924703
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.0027944037482610096,
+            "average_precision": 0.0019981805490332655
+          },
+          "w_without_history": {
+            "roc_auc": -0.003143814451452398,
+            "average_precision": 0.00026991947292777374
+          },
+          "other_products": {
+            "roc_auc": -6.531687174682332e-05,
+            "average_precision": 0.001784455850943334
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.0025230808912538594,
+            "average_precision": 0.004707209489499625
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.0008563912444040644,
+            "average_precision": 0.0006048985720779887
+          },
+          "w_new_both": {
+            "roc_auc": -0.005429780526509997,
+            "average_precision": 0.001215063269900979
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.003252992330503801,
+            "average_precision": -7.98905938408645e-05
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": 0.0007643667426604495,
+            "average_precision": -0.0014318341188035988
+          },
+          "w": {
+            "roc_auc": 0.00341932445494042,
+            "average_precision": -0.0026740274970420558
+          },
+          "w_seen": {
+            "roc_auc": 0.01612589382261831,
+            "average_precision": 0.013964087377818069
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.00557665103690097,
+            "average_precision": -0.0010349622496457211
+          },
+          "w_without_history": {
+            "roc_auc": -0.012588662296911024,
+            "average_precision": 0.004921554009949189
+          },
+          "other_products": {
+            "roc_auc": -0.0027137412513454917,
+            "average_precision": -0.001232927487016755
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.0016805744502941256,
+            "average_precision": -0.0007639586819283423
+          },
+          "w_new_later_only": {
+            "roc_auc": -0.0041909485698119475,
+            "average_precision": -0.003115660880215254
+          },
+          "w_new_both": {
+            "roc_auc": 0.008002669708908616,
+            "average_precision": -0.0013901154452871517
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": 0.007193825884242666,
+            "average_precision": -0.0026845094749793352
+          }
+        }
+      },
+      "support": {
+        "all": {
+          "next_available": 228016,
+          "chain_flag_observed": 370288,
+          "has_chain_peer": 199389
+        },
+        "w": {
+          "next_available": 213083,
+          "chain_flag_observed": 334561,
+          "has_chain_peer": 197751
+        },
+        "w_seen": {
+          "next_available": 47264,
+          "chain_flag_observed": 56811,
+          "has_chain_peer": 49657
+        },
+        "w_new_with_peer": {
+          "next_available": 165819,
+          "chain_flag_observed": 215296,
+          "has_chain_peer": 148094
+        },
+        "w_without_history": {
+          "next_available": 0,
+          "chain_flag_observed": 62454,
+          "has_chain_peer": 0
+        },
+        "other_products": {
+          "next_available": 14933,
+          "chain_flag_observed": 35727,
+          "has_chain_peer": 1638
+        },
+        "w_new_prior_only": {
+          "next_available": 0,
+          "chain_flag_observed": 49477,
+          "has_chain_peer": 32533
+        },
+        "w_new_later_only": {
+          "next_available": 49110,
+          "chain_flag_observed": 49110,
+          "has_chain_peer": 37036
+        },
+        "w_new_both": {
+          "next_available": 116709,
+          "chain_flag_observed": 116709,
+          "has_chain_peer": 78525
+        },
+        "w_new_later_within_hour": {
+          "next_available": 34484,
+          "chain_flag_observed": 34484,
+          "has_chain_peer": 19969
+        }
+      },
+      "conditional_day_ci_95": {
+        "e043": {
+          "overall_auc": [
+            -0.002603999883001873,
+            0.0005094937484416439
+          ],
+          "w_auc": [
+            -0.006472128644585501,
+            -0.0004137201190174884
+          ],
+          "w_ap": [
+            0.001328524163708374,
+            0.008163609635854361
+          ]
+        },
+        "e044": {
+          "overall_auc": [
+            -0.0027183600307261607,
+            0.00014924231221448927
+          ],
+          "w_auc": [
+            -0.006120593204432525,
+            -5.764494655501895e-05
+          ],
+          "w_ap": [
+            -0.0041603879547678635,
+            0.0021141722086890765
+          ]
+        },
+        "e045": {
+          "overall_auc": [
+            -0.003046226728678364,
+            -2.055813875619676e-05
+          ],
+          "w_auc": [
+            -0.006134092732116089,
+            -0.0005195167389264681
+          ],
+          "w_ap": [
+            -0.001979581230269931,
+            0.004628583368362634
+          ]
+        }
+      },
+      "periods": [
+        {
+          "band": 1,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8776980152184884,
+                "average_precision": 0.5234527335971931
+              },
+              "w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.816454559263877,
+                "average_precision": 0.169947394412154
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8781284608304009,
+                "average_precision": 0.5227682090112021
+              },
+              "w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.8154972017224884,
+                "average_precision": 0.17606548441041436
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8776283898171634,
+                "average_precision": 0.5173351431501831
+              },
+              "w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.8138057167354982,
+                "average_precision": 0.1558873937200178
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 84290,
+                "positives": 3608,
+                "positive_rate": 0.04280460315577174,
+                "roc_auc": 0.8772892562633043,
+                "average_precision": 0.5240609448809749
+              },
+              "w": {
+                "rows": 68830,
+                "positives": 1551,
+                "positive_rate": 0.022533778875490337,
+                "roc_auc": 0.8148329163365629,
+                "average_precision": 0.17365898645412672
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.00043044561191241115,
+                "average_precision": -0.0006845245859909976
+              },
+              "w": {
+                "roc_auc": -0.0009573575413885926,
+                "average_precision": 0.0061180899982603565
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": -6.962540132504635e-05,
+                "average_precision": -0.006117590447009991
+              },
+              "w": {
+                "roc_auc": -0.0026488425283788253,
+                "average_precision": -0.014060000692136199
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": -0.00040875895518410754,
+                "average_precision": 0.0006082112837817455
+              },
+              "w": {
+                "roc_auc": -0.0016216429273141486,
+                "average_precision": 0.0037115920419727166
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.0007695791657714723,
+                "average_precision": 0.007410326316782734
+              },
+              "w": {
+                "roc_auc": 0.0019845571424532693,
+                "average_precision": 0.011653502735848559
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8307675560208571,
+                "average_precision": 0.44896911110453036
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7337641669643986,
+                "average_precision": 0.0967782473214837
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8287986769512997,
+                "average_precision": 0.44949283476912594
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7276419561291492,
+                "average_precision": 0.0988351172274743
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8300902477803109,
+                "average_precision": 0.45003711368053556
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7312188978158167,
+                "average_precision": 0.09671033582290489
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 90950,
+                "positives": 3352,
+                "positive_rate": 0.03685541506322155,
+                "roc_auc": 0.8288397799101896,
+                "average_precision": 0.444365429663378
+              },
+              "w": {
+                "rows": 73692,
+                "positives": 1574,
+                "positive_rate": 0.021359170601964936,
+                "roc_auc": 0.7306048751881402,
+                "average_precision": 0.09033120446684817
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": -0.001968879069557339,
+                "average_precision": 0.0005237236645955767
+              },
+              "w": {
+                "roc_auc": -0.006122210835249442,
+                "average_precision": 0.002056869905990605
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": -0.0006773082405461262,
+                "average_precision": 0.0010680025760052003
+              },
+              "w": {
+                "roc_auc": -0.0025452691485818857,
+                "average_precision": -6.791149857880707e-05
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": -0.0019277761106674118,
+                "average_precision": -0.004603681441152363
+              },
+              "w": {
+                "roc_auc": -0.0031592917762583994,
+                "average_precision": -0.006447042854635529
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.0007184111994360531,
+                "average_precision": -0.00619540768175314
+              },
+              "w": {
+                "roc_auc": 0.005508188207572928,
+                "average_precision": -0.008436001262047327
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8644350983729739,
+                "average_precision": 0.5033807952333135
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7832212322209763,
+                "average_precision": 0.10699498456718037
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8655652894659613,
+                "average_precision": 0.5076330133845095
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7835136459770125,
+                "average_precision": 0.1112152926691618
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8650469068918861,
+                "average_precision": 0.5075590008686705
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.7841896970276774,
+                "average_precision": 0.11361973323448663
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.8652899138384786,
+                "average_precision": 0.5046536896232185
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.784456784180341,
+                "average_precision": 0.10836460912068352
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.0011301910929873982,
+                "average_precision": 0.00425221815119603
+              },
+              "w": {
+                "roc_auc": 0.0002924137560361695,
+                "average_precision": 0.004220308101981429
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.0006118085189121825,
+                "average_precision": 0.00417820563535698
+              },
+              "w": {
+                "roc_auc": 0.000968464806701097,
+                "average_precision": 0.006624748667306252
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.0008548154655046991,
+                "average_precision": 0.001272894389905077
+              },
+              "w": {
+                "roc_auc": 0.0012355519593647557,
+                "average_precision": 0.001369624553503146
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.0008871841463948815,
+                "average_precision": -0.0071575293966479325
+              },
+              "w": {
+                "roc_auc": -2.5326603372510803e-05,
+                "average_precision": -0.009475432215784535
+              }
+            }
+          }
+        },
+        {
+          "band": 4,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8320452977286283,
+                "average_precision": 0.38377391326793103
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7477403457656328,
+                "average_precision": 0.07504020741869603
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8252230158752496,
+                "average_precision": 0.3871268325670717
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7344228291427308,
+                "average_precision": 0.07835025136601491
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8245464508037764,
+                "average_precision": 0.38260256155083383
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7335035075972265,
+                "average_precision": 0.07251800100284499
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8247690841111716,
+                "average_precision": 0.3825178614162127
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.7342988219607447,
+                "average_precision": 0.07608700501019282
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": -0.006822281853378742,
+                "average_precision": 0.0033529192991406664
+              },
+              "w": {
+                "roc_auc": -0.013317516622901926,
+                "average_precision": 0.0033100439473188747
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": -0.007498846924851921,
+                "average_precision": -0.001171351717097202
+              },
+              "w": {
+                "roc_auc": -0.014236838168406263,
+                "average_precision": -0.002522206415851047
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": -0.007276213617456784,
+                "average_precision": -0.0012560518517183428
+              },
+              "w": {
+                "roc_auc": -0.013441523804888056,
+                "average_precision": 0.0010467975914967842
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": 0.007044915160773879,
+                "average_precision": -0.003437619433761807
+              },
+              "w": {
+                "roc_auc": 0.014112830986420133,
+                "average_precision": 0.00025896006002895655
+              }
+            }
+          }
+        },
+        {
+          "band": 5,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8426165270395295,
+                "average_precision": 0.43398130614218355
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7262453623370408,
+                "average_precision": 0.06413062659359349
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8433122133074717,
+                "average_precision": 0.4382421054731014
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7278158263195168,
+                "average_precision": 0.0664375024751983
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8429910263282071,
+                "average_precision": 0.4377964755991929
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7295366134875297,
+                "average_precision": 0.06642220326327865
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8425433989460192,
+                "average_precision": 0.4451657129386913
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.7270264899165133,
+                "average_precision": 0.06801427582473607
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.0006956862679422526,
+                "average_precision": 0.0042607993309178305
+              },
+              "w": {
+                "roc_auc": 0.0015704639824759559,
+                "average_precision": 0.002306875881604817
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.00037449928867760995,
+                "average_precision": 0.0038151694570093264
+              },
+              "w": {
+                "roc_auc": 0.003291251150488894,
+                "average_precision": 0.002291576669685158
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": -7.3128093510344e-05,
+                "average_precision": 0.011184406796507729
+              },
+              "w": {
+                "roc_auc": 0.0007811275794724626,
+                "average_precision": 0.00388364923114258
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.0011433136501302066,
+                "average_precision": 0.003108438008580572
+              },
+              "w": {
+                "roc_auc": -0.0040805875534923874,
+                "average_precision": -0.0007148033201473947
+              }
+            }
+          }
+        }
+      ],
+      "top_one_percent_w": {
+        "rows": 3358,
+        "positives": {
+          "e040": 722,
+          "e043": 741,
+          "e044": 691,
+          "e045": 701
+        }
+      },
+      "snapshot_sha256": "7302fb620d8b4d75a8d86d7a91df19b592d9e5169adeffdce8f4af4438abc7be",
+      "checkpoints": {
+        "e043": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "0acfefbb5eaad7fbcadaf9478dc469f907eea9024ef650dec79e967b7b4d48b4",
+          "model_sha256": "98dffcf8d634fd9db5cf7670cb114d3988c2689d0fc6a013f308e66fb79b485c"
+        },
+        "e044": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "bb4bc0c5322a5849628500c1525308ce6b9f6399f6dc8f53727152e915a663c7",
+          "model_sha256": "b8fe255a387a0bca658e4fa50a640b1752d0b209441aba5aa284ed10659bf3f9"
+        },
+        "e045": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "6db5ac04b16faed5805fe08de12d4fe8e7a953fb8347fcddf842e718bd93550e",
+          "model_sha256": "096bd0842d1c51caf058ef8ffdbab685a8a64c0e9d072ff21cfd4773aa3c02f1"
+        }
+      }
+    },
+    {
+      "case": {
+        "name": "long84",
+        "start": 8553532,
+        "end": 15811132,
+        "windows": 3,
+        "train_rows": 250367,
+        "train_positives": 8151
+      },
+      "metrics": {
+        "e040": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8899595904241298,
+            "average_precision": 0.5212515129731181
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8307247814112847,
+            "average_precision": 0.1610305343107643
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.902925828587899,
+            "average_precision": 0.43702290933817695
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.782098463240377,
+            "average_precision": 0.1173972587410185
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7834390399598938,
+            "average_precision": 0.0889614272197125
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9246219329376135,
+            "average_precision": 0.7493525269497635
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8171315955740934,
+            "average_precision": 0.1238274522417282
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7782752801301445,
+            "average_precision": 0.09971590865778236
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7671231665703696,
+            "average_precision": 0.12374611885865448
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.728176919690283,
+            "average_precision": 0.1164021086396482
+          }
+        },
+        "e043": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8943351681506709,
+            "average_precision": 0.5226934435571536
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8413740860854784,
+            "average_precision": 0.15755621819377097
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.9145279161123832,
+            "average_precision": 0.44198119365731964
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7953995740000063,
+            "average_precision": 0.12059013511448918
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7785477262690449,
+            "average_precision": 0.08661737339055581
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9243517868146833,
+            "average_precision": 0.7509571912165197
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8287433043102261,
+            "average_precision": 0.1262587934763168
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7926509864736797,
+            "average_precision": 0.10194557187418755
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7782086215377126,
+            "average_precision": 0.1278619498307492
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.7291893747811832,
+            "average_precision": 0.11392544831769166
+          }
+        },
+        "e044": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8923899302600296,
+            "average_precision": 0.5237400729414473
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8369894255962073,
+            "average_precision": 0.16416441041292965
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.9067494326096738,
+            "average_precision": 0.4610917769211938
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7919332632770548,
+            "average_precision": 0.12364256619982103
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7827114828618734,
+            "average_precision": 0.09212398118925319
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9235383518986678,
+            "average_precision": 0.7491912820498198
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8235711347711173,
+            "average_precision": 0.1264220788412591
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7884338727306207,
+            "average_precision": 0.10466341437162567
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7776348708923178,
+            "average_precision": 0.13137102009215265
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.74077768812236,
+            "average_precision": 0.12362954778108487
+          }
+        },
+        "e045": {
+          "all": {
+            "rows": 243181,
+            "positives": 8897,
+            "positive_rate": 0.036585917485329855,
+            "roc_auc": 0.8936678569410268,
+            "average_precision": 0.5249979564479532
+          },
+          "w": {
+            "rows": 193274,
+            "positives": 3929,
+            "positive_rate": 0.020328652586483437,
+            "roc_auc": 0.8399463331887445,
+            "average_precision": 0.16790957401731857
+          },
+          "w_seen": {
+            "rows": 62947,
+            "positives": 849,
+            "positive_rate": 0.013487537134414666,
+            "roc_auc": 0.9104646362197887,
+            "average_precision": 0.4400842263774132
+          },
+          "w_new_with_peer": {
+            "rows": 92959,
+            "positives": 2701,
+            "positive_rate": 0.029055820307877667,
+            "roc_auc": 0.7954455649943197,
+            "average_precision": 0.12495793304801575
+          },
+          "w_without_history": {
+            "rows": 37368,
+            "positives": 379,
+            "positive_rate": 0.010142367801327339,
+            "roc_auc": 0.7736337288037782,
+            "average_precision": 0.08913889964362248
+          },
+          "other_products": {
+            "rows": 49907,
+            "positives": 4968,
+            "positive_rate": 0.09954515398641473,
+            "roc_auc": 0.9241851380287589,
+            "average_precision": 0.7502303002886691
+          },
+          "w_new_prior_only": {
+            "rows": 23948,
+            "positives": 537,
+            "positive_rate": 0.022423584432938033,
+            "roc_auc": 0.8242725510545227,
+            "average_precision": 0.12824325082959262
+          },
+          "w_new_later_only": {
+            "rows": 23724,
+            "positives": 510,
+            "positive_rate": 0.021497218007081438,
+            "roc_auc": 0.7919854820535951,
+            "average_precision": 0.10013448872861379
+          },
+          "w_new_both": {
+            "rows": 45287,
+            "positives": 1654,
+            "positive_rate": 0.03652262238611522,
+            "roc_auc": 0.7808681574585603,
+            "average_precision": 0.1335651619783686
+          },
+          "w_new_later_within_hour": {
+            "rows": 17359,
+            "positives": 804,
+            "positive_rate": 0.04631603202949479,
+            "roc_auc": 0.7373096763239076,
+            "average_precision": 0.12275699013357855
+          }
+        }
+      },
+      "deltas": {
+        "e043": {
+          "all": {
+            "roc_auc": 0.00437557772654118,
+            "average_precision": 0.0014419305840355223
+          },
+          "w": {
+            "roc_auc": 0.010649304674193671,
+            "average_precision": -0.0034743161169933368
+          },
+          "w_seen": {
+            "roc_auc": 0.011602087524484106,
+            "average_precision": 0.004958284319142692
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.013301110759629253,
+            "average_precision": 0.003192876373470682
+          },
+          "w_without_history": {
+            "roc_auc": -0.004891313690848942,
+            "average_precision": -0.0023440538291566865
+          },
+          "other_products": {
+            "roc_auc": -0.0002701461229301927,
+            "average_precision": 0.001604664266756206
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.011611708736132709,
+            "average_precision": 0.002431341234588602
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.014375706343535244,
+            "average_precision": 0.002229663216405192
+          },
+          "w_new_both": {
+            "roc_auc": 0.011085454967343034,
+            "average_precision": 0.004115830972094711
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": 0.0010124550909001995,
+            "average_precision": -0.0024766603219565364
+          }
+        },
+        "e044": {
+          "all": {
+            "roc_auc": 0.0024303398358997974,
+            "average_precision": 0.002488559968329196
+          },
+          "w": {
+            "roc_auc": 0.006264644184922563,
+            "average_precision": 0.0031338761021653394
+          },
+          "w_seen": {
+            "roc_auc": 0.003823604021774729,
+            "average_precision": 0.02406886758301685
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.009834800036677804,
+            "average_precision": 0.006245307458802529
+          },
+          "w_without_history": {
+            "roc_auc": -0.0007275570980204149,
+            "average_precision": 0.0031625539695406962
+          },
+          "other_products": {
+            "roc_auc": -0.0010835810389456801,
+            "average_precision": -0.00016124489994373548
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.006439539197023891,
+            "average_precision": 0.0025946265995309137
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.010158592600476246,
+            "average_precision": 0.004947505713843309
+          },
+          "w_new_both": {
+            "roc_auc": 0.010511704321948145,
+            "average_precision": 0.007624901233498169
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": 0.012600768432077025,
+            "average_precision": 0.00722743914143667
+          }
+        },
+        "e045": {
+          "all": {
+            "roc_auc": 0.003708266516897041,
+            "average_precision": 0.003746443474835104
+          },
+          "w": {
+            "roc_auc": 0.009221551777459758,
+            "average_precision": 0.006879039706554263
+          },
+          "w_seen": {
+            "roc_auc": 0.007538807631889632,
+            "average_precision": 0.0030613170392362332
+          },
+          "w_new_with_peer": {
+            "roc_auc": 0.013347101753942714,
+            "average_precision": 0.00756067430699725
+          },
+          "w_without_history": {
+            "roc_auc": -0.009805311156115604,
+            "average_precision": 0.0001774724239099884
+          },
+          "other_products": {
+            "roc_auc": -0.0004367949088546208,
+            "average_precision": 0.0008777733389055964
+          },
+          "w_new_prior_only": {
+            "roc_auc": 0.007140955480429256,
+            "average_precision": 0.004415798587864422
+          },
+          "w_new_later_only": {
+            "roc_auc": 0.013710201923450627,
+            "average_precision": 0.0004185800708314258
+          },
+          "w_new_both": {
+            "roc_auc": 0.0137449908881907,
+            "average_precision": 0.009819043119714113
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": 0.009132756633624672,
+            "average_precision": 0.006354881493930348
+          }
+        },
+        "interaction": {
+          "all": {
+            "roc_auc": -0.0030976510455439366,
+            "average_precision": -0.00018404707752961436
+          },
+          "w": {
+            "roc_auc": -0.007692397081656477,
+            "average_precision": 0.00721947972138226
+          },
+          "w_seen": {
+            "roc_auc": -0.007886883914369203,
+            "average_precision": -0.02596583486292331
+          },
+          "w_new_with_peer": {
+            "roc_auc": -0.009788809042364344,
+            "average_precision": -0.001877509525275961
+          },
+          "w_without_history": {
+            "roc_auc": -0.004186440367246247,
+            "average_precision": -0.0006410277164740213
+          },
+          "other_products": {
+            "roc_auc": 0.000916932253021252,
+            "average_precision": -0.0005656460279068742
+          },
+          "w_new_prior_only": {
+            "roc_auc": -0.010910292452727344,
+            "average_precision": -0.0006101692462550934
+          },
+          "w_new_later_only": {
+            "roc_auc": -0.010824097020560863,
+            "average_precision": -0.006758588859417075
+          },
+          "w_new_both": {
+            "roc_auc": -0.007852168401100479,
+            "average_precision": -0.0019216890858787666
+          },
+          "w_new_later_within_hour": {
+            "roc_auc": -0.004480466889352552,
+            "average_precision": 0.001604102674450214
+          }
+        }
+      },
+      "support": {
+        "all": {
+          "next_available": 122816,
+          "chain_flag_observed": 214581,
+          "has_chain_peer": 113244
+        },
+        "w": {
+          "next_available": 113488,
+          "chain_flag_observed": 192117,
+          "has_chain_peer": 112116
+        },
+        "w_seen": {
+          "next_available": 44477,
+          "chain_flag_observed": 62947,
+          "has_chain_peer": 53499
+        },
+        "w_new_with_peer": {
+          "next_available": 69011,
+          "chain_flag_observed": 92959,
+          "has_chain_peer": 58617
+        },
+        "w_without_history": {
+          "next_available": 0,
+          "chain_flag_observed": 36211,
+          "has_chain_peer": 0
+        },
+        "other_products": {
+          "next_available": 9328,
+          "chain_flag_observed": 22464,
+          "has_chain_peer": 1128
+        },
+        "w_new_prior_only": {
+          "next_available": 0,
+          "chain_flag_observed": 23948,
+          "has_chain_peer": 14507
+        },
+        "w_new_later_only": {
+          "next_available": 23724,
+          "chain_flag_observed": 23724,
+          "has_chain_peer": 17322
+        },
+        "w_new_both": {
+          "next_available": 45287,
+          "chain_flag_observed": 45287,
+          "has_chain_peer": 26788
+        },
+        "w_new_later_within_hour": {
+          "next_available": 17359,
+          "chain_flag_observed": 17359,
+          "has_chain_peer": 10078
+        }
+      },
+      "conditional_day_ci_95": {
+        "e043": {
+          "overall_auc": [
+            0.0024566725473826184,
+            0.00607109854088268
+          ],
+          "w_auc": [
+            0.00735542427785506,
+            0.013808580616658414
+          ],
+          "w_ap": [
+            -0.008601689218657279,
+            0.0018402212180118158
+          ]
+        },
+        "e044": {
+          "overall_auc": [
+            0.0010376351756356123,
+            0.0037461844592629016
+          ],
+          "w_auc": [
+            0.0035846428456837776,
+            0.008913835855323038
+          ],
+          "w_ap": [
+            -0.002610045831293103,
+            0.008871717417995247
+          ]
+        },
+        "e045": {
+          "overall_auc": [
+            0.001971082659633858,
+            0.005303266749517135
+          ],
+          "w_auc": [
+            0.006220248113835802,
+            0.01203995404571862
+          ],
+          "w_ap": [
+            -0.00021711413828877783,
+            0.013422992972877072
+          ]
+        }
+      },
+      "periods": [
+        {
+          "band": 1,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.9077157805569437,
+                "average_precision": 0.6010494440284837
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8554341591955523,
+                "average_precision": 0.2440102776528149
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.9145229150087292,
+                "average_precision": 0.6030131024497994
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.872057590473891,
+                "average_precision": 0.2371322442987736
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.9122819815717775,
+                "average_precision": 0.6025246552197563
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.8663866586888385,
+                "average_precision": 0.24856266285201647
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 86814,
+                "positives": 3486,
+                "positive_rate": 0.0401548137397194,
+                "roc_auc": 0.9128883319100408,
+                "average_precision": 0.6039030770792588
+              },
+              "w": {
+                "rows": 68636,
+                "positives": 1433,
+                "positive_rate": 0.020878256308642696,
+                "roc_auc": 0.869142803715636,
+                "average_precision": 0.24616827871872216
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.00680713445178549,
+                "average_precision": 0.0019636584213157393
+              },
+              "w": {
+                "roc_auc": 0.016623431278338652,
+                "average_precision": -0.006878033354041302
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.004566201014833848,
+                "average_precision": 0.0014752111912725852
+              },
+              "w": {
+                "roc_auc": 0.010952499493286139,
+                "average_precision": 0.004552385199201564
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.005172551353097132,
+                "average_precision": 0.0028536330507751284
+              },
+              "w": {
+                "roc_auc": 0.01370864452008369,
+                "average_precision": 0.0021580010659072446
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.006200784113522206,
+                "average_precision": -0.0005852365618131961
+              },
+              "w": {
+                "roc_auc": -0.0138672862515411,
+                "average_precision": 0.0044836492207469825
+              }
+            }
+          }
+        },
+        {
+          "band": 2,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.877100752717006,
+                "average_precision": 0.4496673071342547
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.8181867952825891,
+                "average_precision": 0.13009655485918212
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8809325341866618,
+                "average_precision": 0.4494407041439141
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.8256284455091291,
+                "average_precision": 0.12718793756396482
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8792434252372786,
+                "average_precision": 0.45281540121599967
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.8229451543952193,
+                "average_precision": 0.13261794906984964
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 77823,
+                "positives": 2637,
+                "positive_rate": 0.03388458424887244,
+                "roc_auc": 0.8826470711628966,
+                "average_precision": 0.45614294076652634
+              },
+              "w": {
+                "rows": 63657,
+                "positives": 1329,
+                "positive_rate": 0.020877515434280597,
+                "roc_auc": 0.8287906165774229,
+                "average_precision": 0.14072083032054017
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.003831781469655793,
+                "average_precision": -0.00022660299034055198
+              },
+              "w": {
+                "roc_auc": 0.007441650226539975,
+                "average_precision": -0.0029086172952172973
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": 0.0021426725202725594,
+                "average_precision": 0.00314809408174499
+              },
+              "w": {
+                "roc_auc": 0.004758359112630228,
+                "average_precision": 0.0025213942106675213
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 0.005546318445890597,
+                "average_precision": 0.00647563363227166
+              },
+              "w": {
+                "roc_auc": 0.010603821294833837,
+                "average_precision": 0.010624275461358051
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.00042813554403775544,
+                "average_precision": 0.0035541425408672223
+              },
+              "w": {
+                "roc_auc": -0.0015961880443363663,
+                "average_precision": 0.011011498545907827
+              }
+            }
+          }
+        },
+        {
+          "band": 3,
+          "metrics": {
+            "e040": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8803149953198592,
+                "average_precision": 0.4889431532191201
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.8152855543129144,
+                "average_precision": 0.11363728447222603
+              }
+            },
+            "e043": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8821201276126981,
+                "average_precision": 0.49112163192956204
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.8223644683838378,
+                "average_precision": 0.11186851281704036
+              }
+            },
+            "e044": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8802741576769298,
+                "average_precision": 0.4918939897504672
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.817485748235984,
+                "average_precision": 0.11396505319833442
+              }
+            },
+            "e045": {
+              "all": {
+                "rows": 78544,
+                "positives": 2774,
+                "positive_rate": 0.03531778366266042,
+                "roc_auc": 0.8803535373767555,
+                "average_precision": 0.49070471557433387
+              },
+              "w": {
+                "rows": 60981,
+                "positives": 1167,
+                "positive_rate": 0.01913710827962808,
+                "roc_auc": 0.8175032689884772,
+                "average_precision": 0.11628691780857815
+              }
+            }
+          },
+          "deltas": {
+            "e043": {
+              "all": {
+                "roc_auc": 0.0018051322928388513,
+                "average_precision": 0.0021784787104419667
+              },
+              "w": {
+                "roc_auc": 0.0070789140709234255,
+                "average_precision": -0.001768771655185672
+              }
+            },
+            "e044": {
+              "all": {
+                "roc_auc": -4.083764292939218e-05,
+                "average_precision": 0.002950836531347145
+              },
+              "w": {
+                "roc_auc": 0.002200193923069582,
+                "average_precision": 0.0003277687261083878
+              }
+            },
+            "e045": {
+              "all": {
+                "roc_auc": 3.854205689624024e-05,
+                "average_precision": 0.0017615623552137971
+              },
+              "w": {
+                "roc_auc": 0.002217714675562865,
+                "average_precision": 0.002649633336352125
+              }
+            },
+            "interaction": {
+              "all": {
+                "roc_auc": -0.001725752593013219,
+                "average_precision": -0.003367752886575315
+              },
+              "w": {
+                "roc_auc": -0.0070613933184301425,
+                "average_precision": 0.004090636265429409
+              }
+            }
+          }
+        }
+      ],
+      "top_one_percent_w": {
+        "rows": 1933,
+        "positives": {
+          "e040": 550,
+          "e043": 529,
+          "e044": 541,
+          "e045": 542
+        }
+      },
+      "snapshot_sha256": "27d7271fd675b7a7cc4146e7b4a867f35372f5b5390664fda970a7acdcc3b5f8",
+      "checkpoints": {
+        "e043": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "d9ba596a5f11200b15f405b34f88e006ab0b059b6260b3f8be90c57be401772c",
+          "model_sha256": "a6b231e89f931dbc87278549846c5e3e75712a807cb560c2512445ee204e45fd"
+        },
+        "e044": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "bf5a228d677b4191829b7a48f7c3fe42bd3b4e007695040389b9f0dc89afb7fa",
+          "model_sha256": "9c0c2835c14caa2a25bd1b9ef9f3d9c1d2aef1b249646b44e68a02f17c3f3bdb"
+        },
+        "e045": {
+          "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+          "predictions_sha256": "b0c7bb56327cd0dd7b3ac6481b6789ddf424ec702362ebd9695b0b9ebcbc901f",
+          "model_sha256": "19da0025136e4a0496c9dc871731752c7516f382050664d50c732ee947218f13"
+        }
+      }
+    }
+  ],
+  "w3": {
+    "case": {
+      "name": "w3",
+      "start": 13391932,
+      "stop": 15811132,
+      "end": 15811132,
+      "windows": 1,
+      "train_rows": 427647,
+      "train_positives": 15002
+    },
+    "metrics": {
+      "e040": {
+        "all": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.910606746939068,
+          "average_precision": 0.5400153136874496
+        },
+        "w": {
+          "rows": 60981,
+          "positives": 1167,
+          "positive_rate": 0.01913710827962808,
+          "roc_auc": 0.872741259114337,
+          "average_precision": 0.22753697236845696
+        },
+        "w_seen": {
+          "rows": 24919,
+          "positives": 333,
+          "positive_rate": 0.013363297082547453,
+          "roc_auc": 0.9298372642552257,
+          "average_precision": 0.6141857826532681
+        },
+        "w_new_with_peer": {
+          "rows": 22642,
+          "positives": 722,
+          "positive_rate": 0.03188764243441392,
+          "roc_auc": 0.8008125745597185,
+          "average_precision": 0.13492747178105538
+        },
+        "w_without_history": {
+          "rows": 13420,
+          "positives": 112,
+          "positive_rate": 0.00834575260804769,
+          "roc_auc": 0.7880933595259565,
+          "average_precision": 0.1251523091319808
+        },
+        "other_products": {
+          "rows": 17563,
+          "positives": 1607,
+          "positive_rate": 0.0914991744007288,
+          "roc_auc": 0.9222404822658702,
+          "average_precision": 0.7183039883281437
+        },
+        "w_new_prior_only": {
+          "rows": 6786,
+          "positives": 176,
+          "positive_rate": 0.025935750073681107,
+          "roc_auc": 0.801642655755742,
+          "average_precision": 0.1381823236196844
+        },
+        "w_new_later_only": {
+          "rows": 6711,
+          "positives": 164,
+          "positive_rate": 0.024437490686931903,
+          "roc_auc": 0.7875986767352018,
+          "average_precision": 0.13603968660067817
+        },
+        "w_new_both": {
+          "rows": 9145,
+          "positives": 382,
+          "positive_rate": 0.04177145981410607,
+          "roc_auc": 0.7916071440307385,
+          "average_precision": 0.13991196164164924
+        },
+        "w_new_later_within_hour": {
+          "rows": 5448,
+          "positives": 211,
+          "positive_rate": 0.038729809104258446,
+          "roc_auc": 0.8022745557267963,
+          "average_precision": 0.13700923596392106
+        }
+      },
+      "e043": {
+        "all": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.9111779529728862,
+          "average_precision": 0.5417516273018839
+        },
+        "w": {
+          "rows": 60981,
+          "positives": 1167,
+          "positive_rate": 0.01913710827962808,
+          "roc_auc": 0.8709749581027665,
+          "average_precision": 0.2386676224486599
+        },
+        "w_seen": {
+          "rows": 24919,
+          "positives": 333,
+          "positive_rate": 0.013363297082547453,
+          "roc_auc": 0.922599448061093,
+          "average_precision": 0.6055538204176981
+        },
+        "w_new_with_peer": {
+          "rows": 22642,
+          "positives": 722,
+          "positive_rate": 0.03188764243441392,
+          "roc_auc": 0.8008464423640738,
+          "average_precision": 0.13875897220496852
+        },
+        "w_without_history": {
+          "rows": 13420,
+          "positives": 112,
+          "positive_rate": 0.00834575260804769,
+          "roc_auc": 0.7936673429516081,
+          "average_precision": 0.12491365673957096
+        },
+        "other_products": {
+          "rows": 17563,
+          "positives": 1607,
+          "positive_rate": 0.0914991744007288,
+          "roc_auc": 0.925212582891689,
+          "average_precision": 0.7222806806875235
+        },
+        "w_new_prior_only": {
+          "rows": 6786,
+          "positives": 176,
+          "positive_rate": 0.025935750073681107,
+          "roc_auc": 0.8012592834548206,
+          "average_precision": 0.14161306628762166
+        },
+        "w_new_later_only": {
+          "rows": 6711,
+          "positives": 164,
+          "positive_rate": 0.024437490686931903,
+          "roc_auc": 0.7925786154149917,
+          "average_precision": 0.12947694713336338
+        },
+        "w_new_both": {
+          "rows": 9145,
+          "positives": 382,
+          "positive_rate": 0.04177145981410607,
+          "roc_auc": 0.7888698496116167,
+          "average_precision": 0.14763525402745595
+        },
+        "w_new_later_within_hour": {
+          "rows": 5448,
+          "positives": 211,
+          "positive_rate": 0.038729809104258446,
+          "roc_auc": 0.7980220939776852,
+          "average_precision": 0.13129155201836926
+        }
+      },
+      "e044": {
+        "all": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.907674898202059,
+          "average_precision": 0.5307994729733145
+        },
+        "w": {
+          "rows": 60981,
+          "positives": 1167,
+          "positive_rate": 0.01913710827962808,
+          "roc_auc": 0.8688485862872992,
+          "average_precision": 0.21689128681945596
+        },
+        "w_seen": {
+          "rows": 24919,
+          "positives": 333,
+          "positive_rate": 0.013363297082547453,
+          "roc_auc": 0.9283253806153017,
+          "average_precision": 0.6139449785599771
+        },
+        "w_new_with_peer": {
+          "rows": 22642,
+          "positives": 722,
+          "positive_rate": 0.03188764243441392,
+          "roc_auc": 0.7949824468730413,
+          "average_precision": 0.13344016286416527
+        },
+        "w_without_history": {
+          "rows": 13420,
+          "positives": 112,
+          "positive_rate": 0.00834575260804769,
+          "roc_auc": 0.7879578341706385,
+          "average_precision": 0.11688121298872838
+        },
+        "other_products": {
+          "rows": 17563,
+          "positives": 1607,
+          "positive_rate": 0.0914991744007288,
+          "roc_auc": 0.9188377091138776,
+          "average_precision": 0.7098852171747186
+        },
+        "w_new_prior_only": {
+          "rows": 6786,
+          "positives": 176,
+          "positive_rate": 0.025935750073681107,
+          "roc_auc": 0.7939442648879108,
+          "average_precision": 0.13667308235273448
+        },
+        "w_new_later_only": {
+          "rows": 6711,
+          "positives": 164,
+          "positive_rate": 0.024437490686931903,
+          "roc_auc": 0.7914749633978698,
+          "average_precision": 0.14886547717066237
+        },
+        "w_new_both": {
+          "rows": 9145,
+          "positives": 382,
+          "positive_rate": 0.04177145981410607,
+          "roc_auc": 0.7812530433468181,
+          "average_precision": 0.1346733233192658
+        },
+        "w_new_later_within_hour": {
+          "rows": 5448,
+          "positives": 211,
+          "positive_rate": 0.038729809104258446,
+          "roc_auc": 0.7940990419065218,
+          "average_precision": 0.1316553731654444
+        }
+      },
+      "e045": {
+        "all": {
+          "rows": 78544,
+          "positives": 2774,
+          "positive_rate": 0.03531778366266042,
+          "roc_auc": 0.9066574468953639,
+          "average_precision": 0.5312314079997805
+        },
+        "w": {
+          "rows": 60981,
+          "positives": 1167,
+          "positive_rate": 0.01913710827962808,
+          "roc_auc": 0.8706839101815456,
+          "average_precision": 0.22643904682473667
+        },
+        "w_seen": {
+          "rows": 24919,
+          "positives": 333,
+          "positive_rate": 0.013363297082547453,
+          "roc_auc": 0.930207356954286,
+          "average_precision": 0.613203809668667
+        },
+        "w_new_with_peer": {
+          "rows": 22642,
+          "positives": 722,
+          "positive_rate": 0.03188764243441392,
+          "roc_auc": 0.7950220014355905,
+          "average_precision": 0.1285599296552569
+        },
+        "w_without_history": {
+          "rows": 13420,
+          "positives": 112,
+          "positive_rate": 0.00834575260804769,
+          "roc_auc": 0.7930729099574906,
+          "average_precision": 0.1231020813254822
+        },
+        "other_products": {
+          "rows": 17563,
+          "positives": 1607,
+          "positive_rate": 0.0914991744007288,
+          "roc_auc": 0.9145412407455912,
+          "average_precision": 0.7101162267902684
+        },
+        "w_new_prior_only": {
+          "rows": 6786,
+          "positives": 176,
+          "positive_rate": 0.025935750073681107,
+          "roc_auc": 0.7989238069041397,
+          "average_precision": 0.13126053806980775
+        },
+        "w_new_later_only": {
+          "rows": 6711,
+          "positives": 164,
+          "positive_rate": 0.024437490686931903,
+          "roc_auc": 0.7976228173767914,
+          "average_precision": 0.13156941222061447
+        },
+        "w_new_both": {
+          "rows": 9145,
+          "positives": 382,
+          "positive_rate": 0.04177145981410607,
+          "roc_auc": 0.7757811431094446,
+          "average_precision": 0.13510756097673735
+        },
+        "w_new_later_within_hour": {
+          "rows": 5448,
+          "positives": 211,
+          "positive_rate": 0.038729809104258446,
+          "roc_auc": 0.7861678704297801,
+          "average_precision": 0.11721551478545719
+        }
+      }
+    },
+    "deltas": {
+      "e043": {
+        "all": {
+          "roc_auc": 0.0005712060338182168,
+          "average_precision": 0.0017363136144342706
+        },
+        "w": {
+          "roc_auc": -0.0017663010115704925,
+          "average_precision": 0.011130650080202947
+        },
+        "w_seen": {
+          "roc_auc": -0.0072378161941327734,
+          "average_precision": -0.008631962235569945
+        },
+        "w_new_with_peer": {
+          "roc_auc": 3.3867804355214304e-05,
+          "average_precision": 0.0038315004239131423
+        },
+        "w_without_history": {
+          "roc_auc": 0.00557398342565163,
+          "average_precision": -0.0002386523924098466
+        },
+        "other_products": {
+          "roc_auc": 0.0029721006258187632,
+          "average_precision": 0.003976692359379808
+        },
+        "w_new_prior_only": {
+          "roc_auc": -0.00038337230092144736,
+          "average_precision": 0.0034307426679372477
+        },
+        "w_new_later_only": {
+          "roc_auc": 0.004979938679789964,
+          "average_precision": -0.006562739467314782
+        },
+        "w_new_both": {
+          "roc_auc": -0.0027372944191218496,
+          "average_precision": 0.007723292385806713
+        },
+        "w_new_later_within_hour": {
+          "roc_auc": -0.004252461749111092,
+          "average_precision": -0.005717683945551805
+        }
+      },
+      "e044": {
+        "all": {
+          "roc_auc": -0.002931848737008913,
+          "average_precision": -0.00921584071413506
+        },
+        "w": {
+          "roc_auc": -0.0038926728270377575,
+          "average_precision": -0.010645685549001
+        },
+        "w_seen": {
+          "roc_auc": -0.0015118836399240498,
+          "average_precision": -0.0002408040932909694
+        },
+        "w_new_with_peer": {
+          "roc_auc": -0.005830127686677233,
+          "average_precision": -0.0014873089168901121
+        },
+        "w_without_history": {
+          "roc_auc": -0.00013552535531802246,
+          "average_precision": -0.00827109614325243
+        },
+        "other_products": {
+          "roc_auc": -0.0034027731519925553,
+          "average_precision": -0.008418771153425042
+        },
+        "w_new_prior_only": {
+          "roc_auc": -0.007698390867831195,
+          "average_precision": -0.0015092412669499289
+        },
+        "w_new_later_only": {
+          "roc_auc": 0.003876286662668038,
+          "average_precision": 0.012825790569984202
+        },
+        "w_new_both": {
+          "roc_auc": -0.010354100683920398,
+          "average_precision": -0.005238638322383443
+        },
+        "w_new_later_within_hour": {
+          "roc_auc": -0.008175513820274483,
+          "average_precision": -0.005353862798476661
+        }
+      },
+      "e045": {
+        "all": {
+          "roc_auc": -0.003949300043704085,
+          "average_precision": -0.008783905687669069
+        },
+        "w": {
+          "roc_auc": -0.002057348932791414,
+          "average_precision": -0.0010979255437202906
+        },
+        "w_seen": {
+          "roc_auc": 0.0003700926990602982,
+          "average_precision": -0.0009819729846010095
+        },
+        "w_new_with_peer": {
+          "roc_auc": -0.005790573124128007,
+          "average_precision": -0.0063675421257984866
+        },
+        "w_without_history": {
+          "roc_auc": 0.0049795504315340855,
+          "average_precision": -0.0020502278064986057
+        },
+        "other_products": {
+          "roc_auc": -0.00769924152027901,
+          "average_precision": -0.00818776153787526
+        },
+        "w_new_prior_only": {
+          "roc_auc": -0.00271884885160234,
+          "average_precision": -0.006921785549876658
+        },
+        "w_new_later_only": {
+          "roc_auc": 0.01002414064158963,
+          "average_precision": -0.004470274380063699
+        },
+        "w_new_both": {
+          "roc_auc": -0.015826000921293937,
+          "average_precision": -0.00480440066491189
+        },
+        "w_new_later_within_hour": {
+          "roc_auc": -0.0161066852970162,
+          "average_precision": -0.01979372117846387
+        }
+      },
+      "interaction": {
+        "all": {
+          "roc_auc": -0.0015886573405133886,
+          "average_precision": -0.00130437858796828
+        },
+        "w": {
+          "roc_auc": 0.003601624905816836,
+          "average_precision": -0.0015828900749222385
+        },
+        "w_seen": {
+          "roc_auc": 0.009119792533117121,
+          "average_precision": 0.007890793344259905
+        },
+        "w_new_with_peer": {
+          "roc_auc": 5.68675819401232e-06,
+          "average_precision": -0.008711733632821517
+        },
+        "w_without_history": {
+          "roc_auc": -0.0004589076387995217,
+          "average_precision": 0.00645952072916367
+        },
+        "other_products": {
+          "roc_auc": -0.007268568994105218,
+          "average_precision": -0.0037456827438300255
+        },
+        "w_new_prior_only": {
+          "roc_auc": 0.005362914317150302,
+          "average_precision": -0.008843286950863977
+        },
+        "w_new_later_only": {
+          "roc_auc": 0.0011679152991316277,
+          "average_precision": -0.01073332548273312
+        },
+        "w_new_both": {
+          "roc_auc": -0.0027346058182516897,
+          "average_precision": -0.007289054728335159
+        },
+        "w_new_later_within_hour": {
+          "roc_auc": -0.0036787097276306246,
+          "average_precision": -0.008722174434435404
+        }
+      }
+    },
+    "support": {
+      "all": {
+        "next_available": 32073,
+        "chain_flag_observed": 70006,
+        "has_chain_peer": 30238
+      },
+      "w": {
+        "next_available": 27945,
+        "chain_flag_observed": 60943,
+        "has_chain_peer": 29872
+      },
+      "w_seen": {
+        "next_available": 12089,
+        "chain_flag_observed": 24919,
+        "has_chain_peer": 17295
+      },
+      "w_new_with_peer": {
+        "next_available": 15856,
+        "chain_flag_observed": 22642,
+        "has_chain_peer": 12577
+      },
+      "w_without_history": {
+        "next_available": 0,
+        "chain_flag_observed": 13382,
+        "has_chain_peer": 0
+      },
+      "other_products": {
+        "next_available": 4128,
+        "chain_flag_observed": 9063,
+        "has_chain_peer": 366
+      },
+      "w_new_prior_only": {
+        "next_available": 0,
+        "chain_flag_observed": 6786,
+        "has_chain_peer": 3590
+      },
+      "w_new_later_only": {
+        "next_available": 6711,
+        "chain_flag_observed": 6711,
+        "has_chain_peer": 4756
+      },
+      "w_new_both": {
+        "next_available": 9145,
+        "chain_flag_observed": 9145,
+        "has_chain_peer": 4231
+      },
+      "w_new_later_within_hour": {
+        "next_available": 5448,
+        "chain_flag_observed": 5448,
+        "has_chain_peer": 3167
+      }
+    },
+    "conditional_day_ci_95": {
+      "e043": {
+        "overall_auc": [
+          -0.001132838268128053,
+          0.002279726034179344
+        ],
+        "w_auc": [
+          -0.004681875133064464,
+          0.001253336855607136
+        ],
+        "w_ap": [
+          -0.002363922570170915,
+          0.024442786367399452
+        ]
+      },
+      "e044": {
+        "overall_auc": [
+          -0.005170612359597357,
+          -0.0008890992035210294
+        ],
+        "w_auc": [
+          -0.006403654132782844,
+          -0.0011667768402877005
+        ],
+        "w_ap": [
+          -0.024072663030228703,
+          0.004538596294871232
+        ]
+      },
+      "e045": {
+        "overall_auc": [
+          -0.007800462225087146,
+          -0.0007573557274039234
+        ],
+        "w_auc": [
+          -0.005045292458545955,
+          0.0014283115056170493
+        ],
+        "w_ap": [
+          -0.01491867837204235,
+          0.01223262384676332
+        ]
+      }
+    },
+    "periods": [
+      {
+        "band": 1,
+        "metrics": {
+          "e040": {
+            "all": {
+              "rows": 78544,
+              "positives": 2774,
+              "positive_rate": 0.03531778366266042,
+              "roc_auc": 0.910606746939068,
+              "average_precision": 0.5400153136874496
+            },
+            "w": {
+              "rows": 60981,
+              "positives": 1167,
+              "positive_rate": 0.01913710827962808,
+              "roc_auc": 0.872741259114337,
+              "average_precision": 0.22753697236845696
+            }
+          },
+          "e043": {
+            "all": {
+              "rows": 78544,
+              "positives": 2774,
+              "positive_rate": 0.03531778366266042,
+              "roc_auc": 0.9111779529728862,
+              "average_precision": 0.5417516273018839
+            },
+            "w": {
+              "rows": 60981,
+              "positives": 1167,
+              "positive_rate": 0.01913710827962808,
+              "roc_auc": 0.8709749581027665,
+              "average_precision": 0.2386676224486599
+            }
+          },
+          "e044": {
+            "all": {
+              "rows": 78544,
+              "positives": 2774,
+              "positive_rate": 0.03531778366266042,
+              "roc_auc": 0.907674898202059,
+              "average_precision": 0.5307994729733145
+            },
+            "w": {
+              "rows": 60981,
+              "positives": 1167,
+              "positive_rate": 0.01913710827962808,
+              "roc_auc": 0.8688485862872992,
+              "average_precision": 0.21689128681945596
+            }
+          },
+          "e045": {
+            "all": {
+              "rows": 78544,
+              "positives": 2774,
+              "positive_rate": 0.03531778366266042,
+              "roc_auc": 0.9066574468953639,
+              "average_precision": 0.5312314079997805
+            },
+            "w": {
+              "rows": 60981,
+              "positives": 1167,
+              "positive_rate": 0.01913710827962808,
+              "roc_auc": 0.8706839101815456,
+              "average_precision": 0.22643904682473667
+            }
+          }
+        },
+        "deltas": {
+          "e043": {
+            "all": {
+              "roc_auc": 0.0005712060338182168,
+              "average_precision": 0.0017363136144342706
+            },
+            "w": {
+              "roc_auc": -0.0017663010115704925,
+              "average_precision": 0.011130650080202947
+            }
+          },
+          "e044": {
+            "all": {
+              "roc_auc": -0.002931848737008913,
+              "average_precision": -0.00921584071413506
+            },
+            "w": {
+              "roc_auc": -0.0038926728270377575,
+              "average_precision": -0.010645685549001
+            }
+          },
+          "e045": {
+            "all": {
+              "roc_auc": -0.003949300043704085,
+              "average_precision": -0.008783905687669069
+            },
+            "w": {
+              "roc_auc": -0.002057348932791414,
+              "average_precision": -0.0010979255437202906
+            }
+          },
+          "interaction": {
+            "all": {
+              "roc_auc": -0.0015886573405133886,
+              "average_precision": -0.00130437858796828
+            },
+            "w": {
+              "roc_auc": 0.003601624905816836,
+              "average_precision": -0.0015828900749222385
+            }
+          }
+        }
+      }
+    ],
+    "top_one_percent_w": {
+      "rows": 610,
+      "positives": {
+        "e040": 235,
+        "e043": 231,
+        "e044": 229,
+        "e045": 219
+      }
+    },
+    "snapshot_sha256": "732ace0304a32c11335493c055c9c7cbc5dcfc3d632f5d001f9c82ae83298b2d",
+    "checkpoints": {
+      "e043": {
+        "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+        "predictions_sha256": "19755b3fcae1886fc88fd2f2aa2d6c2e554d20ea57b76160cb9838ce011146bf",
+        "model_sha256": "9941d35fe025de369fa9d70471f233942670cf95f80b217239697e7e7e58adb5"
+      },
+      "e044": {
+        "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+        "predictions_sha256": "53c5b648ad3e571134ac8f6f8af35e48e35a922cb58d9775d8c98fb0e2a56090",
+        "model_sha256": "3d50f2bb8b4d61baf8cc4ad42622133d73ce392fdbe1dcaebf1a8f097c243de3"
+      },
+      "e045": {
+        "manifest_sha256": "d668df930b1abb022b61c9bfdf0e28ee51d4ba1fcb74425a42bcfd5717b5f7e0",
+        "predictions_sha256": "8e21962d1378cb9d85ac6be66112259e9a783a8fc666eb3c6548e560bbce3db5",
+        "model_sha256": "a8ae833b48dddae88f13c219e91fdaf3b76f35a43baace405a022715e573adb0"
+      }
+    }
+  }
+}

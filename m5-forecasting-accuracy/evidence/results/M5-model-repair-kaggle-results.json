@@ -1,0 +1,168 @@
+{
+  "competition": "m5-forecasting-accuracy",
+  "submission_type": "late submission",
+  "receipt_source": "Kaggle API",
+  "previous_best": {
+    "ref": "59153609",
+    "fileName": "M5-store-day-mix-submission.csv",
+    "date": "2026-11-30 10:35:05.157000",
+    "description": "M5 late replay | 100 tree store-day totals and 200 tree item shares | sha 5b209cc78a",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.69550",
+    "privateScore": "0.62908"
+  },
+  "candidates": {
+    "independent-store-volume": {
+      "receipt": {
+        "ref": "59166252",
+        "fileName": "M5-independent-store-volume-submission.csv",
+        "date": "2026-11-30 16:23:30.727000",
+        "description": "M5 late replay | independent store-volume blend | sha 7555cb2d0c",
+        "status": "SubmissionStatus.COMPLETE",
+        "publicScore": "0.68218",
+        "privateScore": "0.61618"
+      },
+      "submission_sha256": "7555cb2d0c2f0ab80e74483b27d5c74f64ee8de3b9304b056581c8319971f8f7",
+      "historical_confirmation_passed": true,
+      "improvement_vs_previous_best": {
+        "publicScore": "0.01332",
+        "privateScore": "0.01290"
+      }
+    },
+    "guarded-history": {
+      "receipt": {
+        "ref": "59166263",
+        "fileName": "M5-guarded-history-submission.csv",
+        "date": "2026-11-30 16:23:46.433000",
+        "description": "M5 late replay | guarded 13-snapshot mixture | sha 56db38cd3c",
+        "status": "SubmissionStatus.COMPLETE",
+        "publicScore": "0.68620",
+        "privateScore": "0.61951"
+      },
+      "submission_sha256": "56db38cd3c762525a958da8ee3ba649ff3e029fcd1fa91df6a4804696997cca8",
+      "historical_confirmation_passed": true,
+      "improvement_vs_previous_best": {
+        "publicScore": "0.00930",
+        "privateScore": "0.00957"
+      }
+    },
+    "history-extension": {
+      "receipt": {
+        "ref": "59166327",
+        "fileName": "M5-history-extension-submission.csv",
+        "date": "2026-11-30 16:25:47.613000",
+        "description": "M5 late replay | full 13-snapshot comparison | sha ce2ab6d296",
+        "status": "SubmissionStatus.COMPLETE",
+        "publicScore": "0.68501",
+        "privateScore": "0.60269"
+      },
+      "submission_sha256": "ce2ab6d296c4cc2829126412f0be49155ca909f52656ab06ccd86364f5f53ec3",
+      "historical_confirmation_passed": false,
+      "improvement_vs_previous_best": {
+        "publicScore": "0.01049",
+        "privateScore": "0.02639"
+      }
+    }
+  },
+  "best_project_private_receipt": {
+    "ref": "59166327",
+    "fileName": "M5-history-extension-submission.csv",
+    "date": "2026-11-30 16:25:47.613000",
+    "description": "M5 late replay | full 13-snapshot comparison | sha ce2ab6d296",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.68501",
+    "privateScore": "0.60269"
+  },
+  "best_public_this_batch": {
+    "ref": "59166252",
+    "fileName": "M5-independent-store-volume-submission.csv",
+    "date": "2026-11-30 16:23:30.727000",
+    "description": "M5 late replay | independent store-volume blend | sha 7555cb2d0c",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.68218",
+    "privateScore": "0.61618"
+  },
+  "project_receipt_count": 8,
+  "full_history_build_manifest": {
+    "file_name": "M5-history-extension-submission.csv",
+    "shape": [
+      60980,
+      29
+    ],
+    "role": "comparison",
+    "historical_confirmation_passed": false,
+    "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+    "archive_member_sha256": {
+      "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+      "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+      "sales_train_validation.csv": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+      "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+      "sample_submission.csv": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+    },
+    "submission_sha256": "ce2ab6d296c4cc2829126412f0be49155ca909f52656ab06ccd86364f5f53ec3",
+    "selection_sha256": "c1403d50d8d4dd6255beddbb5e2ad263f088675b204c74d3169e56278b4d9535",
+    "confirmation_sha256": "2431db26d2c2d7ecebac576aef76b11c9b28f274d0f2de8ab4993ef5cd6482b3",
+    "builder_sha256": "5b0bdd16e147990f572c7d93abc90afe4fc131c908a8a945068cb0db73f81e61",
+    "template_order_match": true,
+    "blocks": {
+      "validation": {
+        "sales_cutoff": "d_1913",
+        "forecast_dates": [
+          "2016-04-25",
+          "2016-05-22"
+        ],
+        "timing": {
+          "snapshots": [
+            1549,
+            1577,
+            1605,
+            1633,
+            1661,
+            1689,
+            1717,
+            1745,
+            1773,
+            1801,
+            1829,
+            1857,
+            1885
+          ],
+          "rows": 11098360,
+          "input_array_bytes": 1191793120,
+          "feature_seconds": 0.8044271000035224,
+          "fit_seconds": 59.77103999999963,
+          "predict_seconds": 1.9309471000015037
+        }
+      },
+      "evaluation": {
+        "sales_cutoff": "d_1941",
+        "forecast_dates": [
+          "2016-05-23",
+          "2016-06-19"
+        ],
+        "timing": {
+          "snapshots": [
+            1577,
+            1605,
+            1633,
+            1661,
+            1689,
+            1717,
+            1745,
+            1773,
+            1801,
+            1829,
+            1857,
+            1885,
+            1913
+          ],
+          "rows": 11098360,
+          "input_array_bytes": 1191793120,
+          "feature_seconds": 0.812670799998159,
+          "fit_seconds": 63.88218280000001,
+          "predict_seconds": 1.9387716999990516
+        }
+      }
+    }
+  }
+}

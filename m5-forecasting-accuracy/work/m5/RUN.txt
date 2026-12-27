@@ -1,0 +1,26 @@
+M5 Accuracy 第一轮
+
+比较一个全局 LightGBM 与十个按门店分别训练的 LightGBM。protocol.json 记录
+预测起点、训练窗口、模型参数和选模门槛。两组特征、训练行与每个模型的
+迭代轮数一致。按门店组的树总量更大。运行时间来自同一台 Windows CPU 机器。
+
+evidence/development.json 保存三个历史窗口的总分、12 层分数和计时。
+evidence/selection.json 是打开最后 28 天标签前写出的选模记录。
+evidence/final_predictions.json 和 final_predictions.npz 是评分前冻结的预测。
+evidence/final.json 保存对两套固定预测的一次性原私榜评分。
+
+数据采用 Nixtla 的固定版本赛后归档。protocol.json 提供地址和 SHA-256。
+下载为 m5.zip 后，用 Python 3.12 运行以下命令。replay 使用一个新的结果目录。
+
+python -m pip install -r requirements.txt
+python run_experiment.py develop --archive m5.zip --run-dir replay
+python run_experiment.py final-forecast --archive m5.zip --run-dir replay
+python run_experiment.py final-score --archive m5.zip --run-dir replay
+
+计时随机器和负载变化。历史私榜窗口用于赛后复核。
+
+主办方资料
+https://github.com/Mcompetitions/M5-methods
+
+官方数据口径
+https://www.kaggle.com/competitions/m5-forecasting-accuracy/data

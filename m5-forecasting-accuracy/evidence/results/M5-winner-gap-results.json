@@ -1,0 +1,191 @@
+{
+  "scope": "One retrospective comparison on the original published final window, after submissions were frozen and scored. Neither the winning forecast nor these labels are training or feature inputs.",
+  "origin": 1941,
+  "dates": [
+    "2016-05-23",
+    "2016-06-19"
+  ],
+  "environment": {
+    "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+    "code_sha256": {
+      "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+      "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+      "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "lightgbm": "4.6.0",
+      "numpy": "2.4.4",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1"
+    },
+    "features": [
+      "item",
+      "department",
+      "category",
+      "store",
+      "state",
+      "weekday",
+      "month",
+      "event_1",
+      "event_2",
+      "snap",
+      "horizon",
+      "price",
+      "price_over_last_28_days",
+      "last_1",
+      "last_7",
+      "last_14",
+      "last_28",
+      "sales_mean_7",
+      "sales_mean_28",
+      "sales_mean_84",
+      "sales_std_28",
+      "nonzero_fraction_28",
+      "same_weekday_mean_4",
+      "sales_52_weeks_ago"
+    ]
+  },
+  "receipts_sha256": "a00c887b1c410e3ac5d21898bbff3c6ec37a51b96dd459d8f6fa5ed6063bf5eb",
+  "evaluation_weight_max_error": 4.999603534720353e-13,
+  "scores": {
+    "calendar": {
+      "wrmsse": 0.6546647020747831,
+      "by_level": {
+        "Total": 0.40309404081217665,
+        "State": 0.46841233747666966,
+        "Store": 0.5349645077953429,
+        "Category": 0.46103478963329514,
+        "Department": 0.5778477637723458,
+        "State × category": 0.5460192405578901,
+        "State × department": 0.6437340990557721,
+        "Store × category": 0.6083139007866504,
+        "Store × department": 0.7035486211656536,
+        "Item": 1.0193730881605518,
+        "State × item": 0.9706992781547543,
+        "Store × item": 0.9189347575262947
+      },
+      "submission_ref": "59120726",
+      "csv_sha256": "68723711f6d55710b8e72171618c8656a2b63d4e6be62482abd16ff814475223",
+      "official_wrmsse": 0.65466,
+      "local_minus_official": 4.702074783091703e-06,
+      "aggregate_unit_bias": 0.037185769289349135
+    },
+    "seasonal": {
+      "wrmsse": 0.6446419751071496,
+      "by_level": {
+        "Total": 0.35922718766082595,
+        "State": 0.45058260444253995,
+        "Store": 0.5498255168561733,
+        "Category": 0.42440493307422933,
+        "Department": 0.5506365086589404,
+        "State × category": 0.5317143788776646,
+        "State × department": 0.6357475846306662,
+        "Store × category": 0.6168648850749817,
+        "Store × department": 0.711501011871505,
+        "Item": 1.017156247333317,
+        "State × item": 0.969517053499137,
+        "Store × item": 0.9185257893058143
+      },
+      "submission_ref": "59120729",
+      "csv_sha256": "c6ce4ee90b73aee35c3421dca1650dc67f79616adb9793d0abe200c031b86a51",
+      "official_wrmsse": 0.64464,
+      "local_minus_official": 1.9751071496099115e-06,
+      "aggregate_unit_bias": 0.03718576928922657
+    },
+    "direct": {
+      "wrmsse": 0.6372173287236017,
+      "by_level": {
+        "Total": 0.34161748097877975,
+        "State": 0.43350107129464455,
+        "Store": 0.5310674438504489,
+        "Category": 0.42435915134302493,
+        "Department": 0.5483835215380528,
+        "State × category": 0.5286076115771805,
+        "State × department": 0.6363291481641182,
+        "Store × category": 0.612215203372153,
+        "Store × department": 0.7111457848830008,
+        "Item": 1.0117353415861048,
+        "State × item": 0.9601987040564055,
+        "Store × item": 0.9074474820393083
+      },
+      "submission_ref": "59120733",
+      "csv_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+      "official_wrmsse": 0.63721,
+      "local_minus_official": 7.32872360165171e-06,
+      "aggregate_unit_bias": 0.012687521303337279
+    },
+    "winner": {
+      "wrmsse": 0.5204381930360301,
+      "by_level": {
+        "Total": 0.19893514991634073,
+        "State": 0.3097394759891544,
+        "Store": 0.39969376990436895,
+        "Category": 0.27663970097247115,
+        "Department": 0.3650714051651293,
+        "State × category": 0.38964383652622614,
+        "State × department": 0.47413425957281224,
+        "Store × category": 0.47993949698126814,
+        "Store × department": 0.572788660887298,
+        "Item": 0.9655813285367436,
+        "State × item": 0.9289307924682595,
+        "Store × item": 0.8841604395122893
+      },
+      "archive_sha256": "760cea75b23e7e2877308254f926427687349258326102ba7caa0030facde8ce",
+      "official_wrmsse": 0.52043,
+      "archive_source": "https://github.com/Nixtla/m5-forecasts/raw/72b8e7fd3b565b3c538adcb1d1a05117d8562d7e/forecasts/0001%20YJ_STU.zip",
+      "local_minus_official": 8.193036030168521e-06,
+      "aggregate_unit_bias": 0.0018134672077971814
+    }
+  },
+  "bands": {
+    "levels_1_to_3_total_state_store": {
+      "levels": [
+        "Total",
+        "State",
+        "Store"
+      ],
+      "contribution_to_total_by_forecast": {
+        "calendar": 0.11720590717368244,
+        "seasonal": 0.11330294241329493,
+        "direct": 0.10884883301032278,
+        "winner": 0.07569736631748868
+      },
+      "direct_minus_winner": 0.0331514666928341,
+      "calendar_minus_direct": 0.008357074163359665
+    },
+    "levels_4_to_9_category_department": {
+      "levels": [
+        "Category",
+        "Department",
+        "State × category",
+        "State × department",
+        "Store × category",
+        "Store × department"
+      ],
+      "contribution_to_total_by_forecast": {
+        "calendar": 0.29504153458096727,
+        "seasonal": 0.2892391085156656,
+        "direct": 0.2884200350731275,
+        "winner": 0.2131847800087671
+      },
+      "direct_minus_winner": 0.07523525506436043,
+      "calendar_minus_direct": 0.006621499507839745
+    },
+    "levels_10_to_12_item": {
+      "levels": [
+        "Item",
+        "State × item",
+        "Store × item"
+      ],
+      "contribution_to_total_by_forecast": {
+        "calendar": 0.24241726032013342,
+        "seasonal": 0.24209992417818904,
+        "direct": 0.23994846064015155,
+        "winner": 0.23155604670977437
+      },
+      "direct_minus_winner": 0.00839241393037718,
+      "calendar_minus_direct": 0.00246879967998187
+    }
+  }
+}

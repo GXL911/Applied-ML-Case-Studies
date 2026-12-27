@@ -1,0 +1,27 @@
+M5 第二轮复现
+
+数据沿用第一轮。protocol.json 记录赛后归档的固定下载地址和 SHA-256。
+把归档保存为 data/m5.zip，使用 Python 3.12 安装 requirements.txt。
+round01/development.json 提供冻结全局基线的 12 层分数。复跑会逐层核对。
+
+在新的结果目录执行以下阶段。开发窗先生成误差审计，确认窗在候选及
+开发结果锁定后评分。evidence/ 保存这次运行的原始记录。
+
+python run_round02.py baseline
+python run_round02.py freeze --candidate recent_level_change --reason "Replay the registered candidate in evidence/candidate_lock.json"
+python run_round02.py develop
+python score_round02_confirmation.py --fit-if-missing
+
+预测 NPZ 的数组轴是预测第 1–28 天、商品－门店。第二轴对应
+evidence/panel.csv 的行顺序。开发预测键 d_1857、d_1885、d_1913
+对应三个切点，确认预测键 A、B 对应全局基线和新增一个特征的版本。
+
+直接复算误差时，按预测起点前最后 28 天的单位销量乘周报价，得到
+第 12 层每条序列的评分权重。组内贡献为序列 RMSSE 乘相应权重之和。
+该分解加回第 12 层分数。第 12 层和其他 11 层分别评分后平均得到
+总 WRMSSE。偏差率按各组内预测总件数相对于实际总件数计算。
+
+确认窗的第 12 层有两条正权重序列，首次卖出后尚无非零日差分，
+导致 RMSSE 分母无效。按起点历史确定这两条序列，将它们从本层评分
+支持中剔除，并把该层剩余权重归一化。其他层仍使用完整的逐日聚合。
+两组使用同一评分支持，已锁定的预测可以直接复算。

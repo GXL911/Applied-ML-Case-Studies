@@ -1,0 +1,100 @@
+{
+  "competition": "home-credit-default-risk",
+  "status": "COMPLETE",
+  "metric": "ROC-AUC",
+  "retrieved_at_utc": "2026-11-29T08:11:45.681553+00:00",
+  "run_directory": "artifacts/experiments/P6-closeout-20261129T032201361533Z",
+  "run_manifest_sha256": "4ed0da1d4ae01d1672997fac4cf5b3d7f7f53a1497aed0c9bb246a51cc7d4f55",
+  "prepared_sha256": "e8b016c240fb1080a2c492b7a398dd50282123fd9c220bb08f21919e50b7c7fc",
+  "development_report_sha256": "f1414599bc437148105f80a6731c4d2737d11e210aebef1a840f1a9c63bce8f8",
+  "training_rows": 307511,
+  "test_rows": 48744,
+  "comparators": {
+    "E030_approval_availability": {
+      "submission_id": 59065835,
+      "public_auc": "0.79906",
+      "private_auc": "0.78941",
+      "development_oof_auc": 0.7874796551077309
+    },
+    "E039_pos_remaining": {
+      "submission_id": 59067417,
+      "public_auc": "0.79670",
+      "private_auc": "0.79164",
+      "development_oof_auc": 0.7886319964854357
+    }
+  },
+  "submissions": {
+    "E041_pos_remaining_only": {
+      "submission_id": 59092807,
+      "filename": "E041_pos_remaining_only.csv",
+      "description": "HCDR P6 E041_pos_remaining_only 20261129T032201361533Z",
+      "submitted_at_utc": "2026-11-29T08:10:40.997000+00:00",
+      "rows": 48744,
+      "csv_sha256": "24307a0f850f4a085247b6be4d598b2e6dfa4a87f3897c8d25eb2285ed05d67d",
+      "model_sha256": "8fab4df9ec0ddcb411288b67698223f80f805e3319d9bc5a38496060dedb4542",
+      "csv_bytes": 1328538,
+      "public_auc": "0.79384",
+      "private_auc": "0.79116",
+      "development_oof_auc": 0.7881406814199209,
+      "comparator": "E030_approval_availability",
+      "delta_vs_comparator": {
+        "public_auc": "-0.00522",
+        "private_auc": "+0.00175"
+      }
+    },
+    "E042_pos_month_coverage": {
+      "submission_id": 59092828,
+      "filename": "E042_pos_month_coverage.csv",
+      "description": "HCDR P6 E042_pos_month_coverage 20261129T032201361533Z",
+      "submitted_at_utc": "2026-11-29T08:11:05.233000+00:00",
+      "rows": 48744,
+      "csv_sha256": "fa6ab1b164a519fff1e165f085251cfd208efc14bc61e04f3416f9aef7c6eb4d",
+      "model_sha256": "418d07da7e44766c4afcf43d1621a3f9926b7de7bcbea670bb4e99bb33aa3ff0",
+      "csv_bytes": 1328632,
+      "public_auc": "0.79884",
+      "private_auc": "0.78995",
+      "development_oof_auc": 0.7881383357735181,
+      "comparator": "E039_pos_remaining",
+      "delta_vs_comparator": {
+        "public_auc": "+0.00214",
+        "private_auc": "-0.00169"
+      }
+    },
+    "E043_pos_month_single_peak": {
+      "submission_id": 59092809,
+      "filename": "E043_pos_month_single_peak.csv",
+      "description": "HCDR P6 E043_pos_month_single_peak 20261129T032201361533Z",
+      "submitted_at_utc": "2026-11-29T08:10:48.410000+00:00",
+      "rows": 48744,
+      "csv_sha256": "b49961b306de9fdc873b684d2249278fba55008b01e31d3281092995566b5a0f",
+      "model_sha256": "a70c145af5165c6f835bab48ebee90c3d21a8dc946c626df34e66f042bfc4f5d",
+      "csv_bytes": 1328529,
+      "public_auc": "0.79719",
+      "private_auc": "0.79078",
+      "development_oof_auc": 0.7882016521953977,
+      "comparator": "E042_pos_month_coverage",
+      "delta_vs_comparator": {
+        "public_auc": "-0.00165",
+        "private_auc": "+0.00083"
+      }
+    },
+    "E044_pos_month_sum_peak": {
+      "submission_id": 59092821,
+      "filename": "E044_pos_month_sum_peak.csv",
+      "description": "HCDR P6 E044_pos_month_sum_peak 20261129T032201361533Z",
+      "submitted_at_utc": "2026-11-29T08:10:56.910000+00:00",
+      "rows": 48744,
+      "csv_sha256": "cf29527d4db4a43fa2039d5bde4a7528ba052506398436476d051df7e05b13f0",
+      "model_sha256": "6c014bf1045b5994115c74004ddae8c07e1071d00069c04a40c26a90fe0b1508",
+      "csv_bytes": 1328501,
+      "public_auc": "0.79522",
+      "private_auc": "0.79096",
+      "development_oof_auc": 0.7876143343981299,
+      "comparator": "E043_pos_month_single_peak",
+      "delta_vs_comparator": {
+        "public_auc": "-0.00197",
+        "private_auc": "+0.00018"
+      }
+    }
+  }
+}

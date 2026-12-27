@@ -1,0 +1,122 @@
+{
+  "source_report_sha256": "b6d333d78b28365431d614991caa12cccbe4415cb99de94a2f834025b66d3830",
+  "comparison": "e017_minus_e014_within_product_w",
+  "results": {
+    "earlier0": {
+      "W_rows_with_changed_count": 3911,
+      "W_rows": 73692,
+      "W_pair_diagnostics": {
+        "counts": {
+          "count_changed": {
+            "positives": 76,
+            "negatives": 3835
+          },
+          "count_unchanged": {
+            "positives": 1498,
+            "negatives": 68283
+          }
+        },
+        "cells": [
+          {
+            "positive": "count_changed",
+            "negative": "count_changed",
+            "pair_share": 0.0025676188674688275,
+            "recent_auc": 0.7792664516571742,
+            "gap_auc": 0.7924998284498731,
+            "delta": 0.013233376792698827,
+            "contribution": 3.3978267933257624e-05
+          },
+          {
+            "positive": "count_changed",
+            "negative": "count_unchanged",
+            "pair_share": 0.045717006291362175,
+            "recent_auc": 0.8858853286284557,
+            "gap_auc": 0.8955191898731055,
+            "delta": 0.009633861244649782,
+            "contribution": 0.0004404312951317643
+          },
+          {
+            "positive": "count_unchanged",
+            "negative": "count_changed",
+            "pair_share": 0.05060911925616189,
+            "recent_auc": 0.6068280523531593,
+            "gap_auc": 0.6130788900628913,
+            "delta": 0.006250837709732055,
+            "contribution": 0.0003163493911027434
+          },
+          {
+            "positive": "count_unchanged",
+            "negative": "count_unchanged",
+            "pair_share": 0.9011062555850071,
+            "recent_auc": 0.7501042498326342,
+            "gap_auc": 0.7584945649601252,
+            "delta": 0.00839031512749099,
+            "contribution": 0.007560565447711648
+          }
+        ],
+        "affected_pairs": {
+          "pair_share": 0.09889374441499289,
+          "contribution": 0.0007907589541677653
+        }
+      }
+    },
+    "long84": {
+      "W_rows_with_changed_count": 10438,
+      "W_rows": 193274,
+      "W_pair_diagnostics": {
+        "counts": {
+          "count_changed": {
+            "positives": 225,
+            "negatives": 10213
+          },
+          "count_unchanged": {
+            "positives": 3704,
+            "negatives": 179132
+          }
+        },
+        "cells": [
+          {
+            "positive": "count_changed",
+            "negative": "count_changed",
+            "pair_share": 0.0030888724838149997,
+            "recent_auc": 0.8139038480368158,
+            "gap_auc": 0.8306689730952925,
+            "delta": 0.01676512505847667,
+            "contribution": 5.1785333480845924e-05
+          },
+          {
+            "positive": "count_changed",
+            "negative": "count_unchanged",
+            "pair_share": 0.054177607536546414,
+            "recent_auc": 0.894413951722752,
+            "gap_auc": 0.8995427084186212,
+            "delta": 0.005128756695869216,
+            "contribution": 0.00027786376741923693
+          },
+          {
+            "positive": "count_unchanged",
+            "negative": "count_changed",
+            "pair_share": 0.05084970524467004,
+            "recent_auc": 0.6411547430655758,
+            "gap_auc": 0.6570377894687646,
+            "delta": 0.015883046403188755,
+            "contribution": 0.0008076482279895647
+          },
+          {
+            "positive": "count_unchanged",
+            "negative": "count_unchanged",
+            "pair_share": 0.8918838147349686,
+            "recent_auc": 0.7775584426405345,
+            "gap_auc": 0.7787053534891002,
+            "delta": 0.0011469108485656944,
+            "contribution": 0.0010229112227796914
+          }
+        ],
+        "affected_pairs": {
+          "pair_share": 0.10811618526503146,
+          "contribution": 0.0011372973288896475
+        }
+      }
+    }
+  }
+}

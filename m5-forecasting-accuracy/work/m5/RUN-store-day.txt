@@ -1,0 +1,22 @@
+M5 门店周内日分布对照
+
+当前离线提交配方先运行第四轮直接模型，再用已通过历史确认
+的门店日历模型调整每周的日销量比例。每店每周的总量和每店
+每天各商品的预测比例沿用直接模型。
+
+在 Python 3.12 环境中安装 requirements.txt。按 Kaggle 官方数据页
+下载 m5-forecasting-accuracy.zip。包内 store-day-profiles 目录有
+用于核对候选身份的三份冻结记录。生成提交稿使用以下命令。
+
+python run_store_day_submission.py --archive m5-forecasting-accuracy.zip --out-dir replay
+
+要复现三种候选的开发和确认对照，按 protocol.json 下载赛后归档
+到 data/m5.zip。从第四轮复现包的 evidence 目录取 development.json、
+development_predictions.npz 和 confirmation.json 放到 round04。
+把上一版 M5-baseline-submission.csv 放到 submission-a 并改名为
+submission.csv，该目录的旧 manifest.json 已在本包提供。
+
+python run_store_day_profiles.py develop --out-dir experiment-replay
+python run_store_day_profiles.py confirm --out-dir experiment-replay
+
+新提交的两次重放指纹、总分和分层结果见 evidence 目录。

@@ -1,0 +1,16 @@
+{
+  "observation": "六个近期快照共有 168 个标签日，两个晚春窗和一个盛夏窗的命名事件均无同名训练标签。",
+  "competing_explanations": "补齐年度覆盖可提高迁移，也可能使较旧的需求关系稀释近期信息。",
+  "baseline": "已提交的 0.62908 混合模型，100 轮门店日总量和 200 轮店内商品份额。",
+  "change": "保留所有六块近期快照，在前面增加七个连续的 28 天快照。使用同一全局 Poisson、24 列及两个检查点。",
+  "decision": "d1213、d1577 均改善且平均至少 0.005，d1605 最多退步 0.010 才冻结并评分 d1675。d1675 改善至少 0.005 才准备提交候选。只以完整 13 块方案晋级；交叉组合用于诊断。",
+  "baseline_snapshots": 6,
+  "candidate_snapshots": 13,
+  "primary_origins": [1213, 1577],
+  "stress_origin": 1605,
+  "confirmation_origin": 1675,
+  "confirmation_dates": ["2015-08-31", "2015-09-27"],
+  "minimum_primary_mean_gain": 0.005,
+  "maximum_stress_loss": 0.010,
+  "minimum_confirmation_gain": 0.005
+}

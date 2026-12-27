@@ -1,0 +1,14 @@
+{
+  "observation": "Tweedie 在七个开发窗改善，但在含独立日的 d1605 翻盘，168 天训练目标没有覆盖该节日。",
+  "competing_explanations": "加入去年同期能改善周内节奏；换窗也可能只是普遍提高基础模型；或 Tweedie 在夏季仍有额外损失。",
+  "baseline": "固定四格对照，最近样本的 Poisson/Tweedie 和同期样本的 Poisson/Tweedie。",
+  "change": "每种损失都只把最早两个训练快照换成去年同期，沿用第四轮的取样规则及全部训练预算。",
+  "decision": "组合必须在两个夏季开发窗越过损失与取样两个对照，同时早春不明显倒退，才进入独立的 2014 年夏季窗。",
+  "development_origins": [877, 1605, 1885],
+  "summer_development_origins": [877, 1605],
+  "stress_origin": 1885,
+  "confirmation_origin": 1241,
+  "minimum_mean_gain_vs_both_poisson_arms": 0.005,
+  "maximum_window_loss_vs_both_poisson_arms": 0.005,
+  "minimum_confirmation_gain_vs_both_poisson_arms": 0.005
+}

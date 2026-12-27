@@ -1,0 +1,131 @@
+{
+  "scope": "Retrospective error attribution and event-only development screen. The confirmation window is unscored.",
+  "development_sha256": "efc7709b70e9d9e320152b51fafdbaf2fd80e06fb312a13d245c0166e3dd7504",
+  "code_sha256": "0ef7b343ee6cb2d50a7659981ceb540ec9b364b5f177f6a92aa24024c0fca4fc",
+  "event_only_weight": 0.25,
+  "windows": [
+    {
+      "origin": 1213,
+      "dates": [
+        "2014-05-26",
+        "2014-06-22"
+      ],
+      "scores": {
+        "A": 0.5008474089994103,
+        "all_days": 0.5024429982771773,
+        "event_only": 0.5010805017614574
+      },
+      "all_days_event_contribution": -0.0005295587410474294,
+      "all_days_ordinary_contribution": -0.0010660305367195828,
+      "event_only_gain": -0.0002330927620470824,
+      "open_day_network_share_rmse": {
+        "A": 0.003950208471699574,
+        "all_days": 0.004096873504654487,
+        "event_only": 0.003970807937376923
+      }
+    },
+    {
+      "origin": 1577,
+      "dates": [
+        "2015-05-25",
+        "2015-06-21"
+      ],
+      "scores": {
+        "A": 0.7380086091595494,
+        "all_days": 0.7350605806323486,
+        "event_only": 0.7362045531187281
+      },
+      "all_days_event_contribution": -0.00010842112714655114,
+      "all_days_ordinary_contribution": 0.0030564496543473273,
+      "event_only_gain": 0.0018040560408212336,
+      "open_day_network_share_rmse": {
+        "A": 0.008881833671787583,
+        "all_days": 0.008732922323221386,
+        "event_only": 0.008784244442793025
+      }
+    },
+    {
+      "origin": 1605,
+      "dates": [
+        "2015-06-22",
+        "2015-07-19"
+      ],
+      "scores": {
+        "A": 0.7292563840884663,
+        "all_days": 0.7312648018594889,
+        "event_only": 0.7311290619488151
+      },
+      "all_days_event_contribution": -0.0008622377386730204,
+      "all_days_ordinary_contribution": -0.0011461800323497324,
+      "event_only_gain": -0.001872677860348837,
+      "open_day_network_share_rmse": {
+        "A": 0.01164183053962624,
+        "all_days": 0.011728719547227198,
+        "event_only": 0.011718357319185432
+      }
+    },
+    {
+      "origin": 1675,
+      "dates": [
+        "2015-08-31",
+        "2015-09-27"
+      ],
+      "scores": {
+        "A": 0.6256310891113396,
+        "all_days": 0.6268522283276398,
+        "event_only": 0.6268132871820243
+      },
+      "all_days_event_contribution": -0.002462248765719566,
+      "all_days_ordinary_contribution": 0.0012411095494193353,
+      "event_only_gain": -0.001182198070684759,
+      "open_day_network_share_rmse": {
+        "A": 0.00619048753612147,
+        "all_days": 0.006253425097178941,
+        "event_only": 0.0062521504375725205
+      }
+    },
+    {
+      "origin": 1423,
+      "dates": [
+        "2014-12-22",
+        "2015-01-18"
+      ],
+      "scores": {
+        "A": 0.692107070826765,
+        "all_days": 0.6981210412128994,
+        "event_only": 0.6972072753292043
+      },
+      "all_days_event_contribution": 0.0003754265336953118,
+      "all_days_ordinary_contribution": -0.006389396919829768,
+      "event_only_gain": -0.0051002045024393095,
+      "open_day_network_share_rmse": {
+        "A": 0.012110274563130219,
+        "all_days": 0.01257270362560195,
+        "event_only": 0.012519094346580988
+      }
+    },
+    {
+      "origin": 1815,
+      "dates": [
+        "2016-01-18",
+        "2016-02-14"
+      ],
+      "scores": {
+        "A": 0.7561500151418632,
+        "all_days": 0.7516328261600046,
+        "event_only": 0.7533940793921331
+      },
+      "all_days_event_contribution": -0.0015714800155088773,
+      "all_days_ordinary_contribution": 0.006088668997367538,
+      "event_only_gain": 0.0027559357497300985,
+      "open_day_network_share_rmse": {
+        "A": 0.011011372597550735,
+        "all_days": 0.01079896583377517,
+        "event_only": 0.010887485509126715
+      }
+    }
+  ],
+  "event_only_primary_mean_gain": 0.0007854816393870756,
+  "event_only_six_window_mean_gain": -0.0006380302341614427,
+  "passed": false
+}

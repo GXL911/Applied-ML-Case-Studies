@@ -1,0 +1,49 @@
+validation:
+  version: "HCDR-VAL-v1.0"
+  status: "APPROVED_FOR_LOCAL_FREEZE"
+  target_column: "TARGET"
+  identifier_column: "SK_ID_CURR"
+  positive_label: 1
+
+  # Approved primary within-labelled-distribution protocol; materialize exact assignments in P2.
+  development_fraction: 0.80
+  locked_holdout_fraction: 0.20
+  split_strategy: "stratified_random"
+  split_seed: 2026
+
+  cross_validation:
+    strategy: "StratifiedKFold"
+    n_splits: 5
+    shuffle: true
+    random_state: 2026
+    oof_required: true
+
+  holdout_policy:
+    tuning_allowed: false
+    feature_selection_allowed: false
+    calibration_fit_allowed: false
+    repeated_model_comparison_allowed: false
+    final_confirmation_runs: 1
+
+  metrics:
+    primary:
+      - "roc_auc"
+    secondary:
+      - "average_precision"
+      - "log_loss"
+      - "brier_score"
+    diagnostic:
+      - "precision"
+      - "recall"
+      - "fpr"
+      - "fnr"
+      - "calibration_curve"
+
+  early_stopping:
+    outer_validation_fold_as_early_stopping_set: false
+    preferred_strategy: "inner_split_within_outer_training_fold"
+
+  artifacts:
+    split_manifest: "artifacts/validation/split_manifest.parquet"
+    fold_manifest: "artifacts/validation/fold_assignments.parquet"
+    holdout_ids: "artifacts/validation/locked_holdout_ids.parquet"

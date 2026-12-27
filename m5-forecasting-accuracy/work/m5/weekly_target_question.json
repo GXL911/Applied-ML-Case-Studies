@@ -1,0 +1,12 @@
+{
+  "observation": "上一轮周总量调整最接近晋级，但原周预测来自逐日预测加总，跨年等权只改善了 0.00193。",
+  "competing_explanations": "周总量可能由去年同期与近期水平决定，也可能需要直接学习单店周变化，或先预测全网的共同周变化。",
+  "baseline": "继续使用已重放的门店日历提交版及上一轮相同的七个跨年开发窗。",
+  "change": "分别直接构造三种周总量预测，各与基线周总量固定各半。每一周的日比例和每天店内商品比例沿用基线。",
+  "decision": "沿用三年等权初筛与预留确认门槛。锁定开发第一且过线的候选后，才评分预留窗口。",
+  "order": ["seasonal_ratio", "store_week_ridge", "network_week_ridge"],
+  "mix_share": 0.5,
+  "ridge_penalty_per_row": 0.01,
+  "event_types": ["Cultural", "National", "Religious", "Sporting"],
+  "comparison_protocol": "cross_year_question.json"
+}

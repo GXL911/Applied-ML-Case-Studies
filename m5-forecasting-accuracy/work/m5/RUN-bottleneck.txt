@@ -1,0 +1,25 @@
+M5 基线瓶颈诊断
+
+bottleneck_question.json 保存本轮的问题、对照和事前判断规则。
+评分只使用四个已经看过的开发窗。输出分解为门店日总量、
+店内部门占比、店内同部门商品占比。事后用真实成分替换一个因素，
+并计算全部替换顺序的平均边际贡献。
+
+使用 Python 3.12 安装 requirements.txt。按 protocol.json 下载
+赛后归档到 data/m5.zip。从第四轮复现包的 evidence 目录取
+development.json、development_predictions.npz 和 confirmation.json，
+放到 round04 目录。把现有的 M5-baseline-submission.csv 放到
+submission-a 目录并改名为 submission.csv。本包已有配套的 manifest.json。
+
+python run_bottleneck_audit.py
+python run_store_timing_diagnostic.py
+
+第一条输出 volume-gap/audit.json，第二条输出
+volume-gap/store_timing.json。000 表示原始预测，100 表示替换
+门店日总量，010 表示替换店内部门占比，001 表示替换部门内商品占比。
+111 使用全部真实成分，可复算真实销量并验证评分闭合。
+
+时间拆解给每个门店与时间块一项事后比例，使块内总量与已知实际相同，
+并沿用基线预测中的逐日与商品比例。三种块宽分别为 28、7、1 天。
+结果衡量评分对不同错误的敏感度。实际前瞻收益由可用信息重新建模、
+再用对照检验。

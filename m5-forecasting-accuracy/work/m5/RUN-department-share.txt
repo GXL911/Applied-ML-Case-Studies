@@ -1,0 +1,21 @@
+M5 固定门店日总量的部门份额对照
+
+沿用 requirements.txt、固定 data/m5.zip、工作区 boosting-rounds 与
+store-day-mix 的逐行预测、以及 --outputs 中的回执和审计。重新运行请指定
+新的 --out-dir。
+
+python run_department_share.py develop --outputs outputs
+
+三组分别是私榜 0.62908 混合基线、25% 近期同星期几份额规则、预测七部门
+中心化对数份额的多输出 Ridge。Ridge 在每个起点前拟合 13 个完整的 28 天
+标签窗，输入只用星期几、该训练起点前四次同星期几的份额，以及前后两次
+同星期几之间的变化。中心化对数使用 0.5 件平滑，整店无销量日不进模型训练。
+特征仅用训练数据标准化，惩罚固定 10，预测用 softmax 变成份额。
+
+三组逐店逐日共享 100 轮门店日总量和 200 轮部门内商品比例。仅改变部门份额。
+开发窗 d1213、d1577 与压力窗 d1913、d1605 保留完整 12 层 WRMSSE。
+原有基线和 25% 规则的开发分数必须等于已存审计。
+
+只有开发结果 advance=true，才在 d1675 冻结逐行预测后评分。
+
+python run_department_share.py confirm --outputs outputs

@@ -1,0 +1,58 @@
+{
+  "environment": {
+    "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+    "code_sha256": {
+      "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+      "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+      "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "lightgbm": "4.6.0",
+      "numpy": "2.4.4",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1"
+    },
+    "features": [
+      "item",
+      "department",
+      "category",
+      "store",
+      "state",
+      "weekday",
+      "month",
+      "event_1",
+      "event_2",
+      "snap",
+      "horizon",
+      "price",
+      "price_over_last_28_days",
+      "last_1",
+      "last_7",
+      "last_14",
+      "last_28",
+      "sales_mean_7",
+      "sales_mean_28",
+      "sales_mean_84",
+      "sales_std_28",
+      "nonzero_fraction_28",
+      "same_weekday_mean_4",
+      "sales_52_weeks_ago"
+    ]
+  },
+  "development_sha256": "85eb00da75c9edd3639b9b04b7ad95ff4cd3610c2036c0ed8744c25cf9d4674e",
+  "selected": "global",
+  "mean_global_minus_per_store": -0.026922143800940452,
+  "winning_windows": 0,
+  "median_fit_seconds": {
+    "global": 11.587009899999885,
+    "per_store": 14.403090199999724
+  },
+  "median_fit_time_ratio": 1.2430377055257256,
+  "selection_rule": {
+    "minimum_mean_wrmsse_gain": 0.005,
+    "minimum_winning_windows": 2,
+    "maximum_median_fit_time_ratio": 3.0,
+    "default": "global"
+  }
+}

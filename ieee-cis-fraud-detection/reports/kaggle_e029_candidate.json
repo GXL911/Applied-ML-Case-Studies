@@ -1,0 +1,58 @@
+{
+  "status": "READY_FOR_KAGGLE",
+  "candidate": "e029",
+  "run_directory": "artifacts/experiments/kaggle-e029-20261130T120755527662Z",
+  "driver_sha256": "e419dd8341dd6b4bed2b27e1b7a5bca1fb8f931b5a2d78c9144c97bfdb103c83",
+  "related_source_sha256": {
+    "baseline.py": "7de120f261ca046fd8d43f858d3c575db79faa3e16896de0464a54c55cdaa612",
+    "d3_chain_experiment.py": "2640e2742e3563cdac76c31f86676d4b6191c3f1a84e38f5ea2ffdcd4b1e9398",
+    "kaggle_batch_submission.py": "75a63eae6d3fd78f6850e560e587187367fd86a2b76b48d681c18e753eab0dc9",
+    "parallel_experiments.py": "8257596e1ebc6407d31456e130cf894fb9705240153e524ecc4af271ab967e44",
+    "proxy_behavior_experiment.py": "29f4c76f41c994f1747ab9650d4490f97de8ea7df37ed82305bb75cd6ce600cb",
+    "rolling_validation.py": "6a3dfe8b989a225f6837ceae7441ec7b5b4863220d3f2c79d275ebea4db4409b"
+  },
+  "data_files": {
+    "train_transaction.csv": {
+      "bytes": 683351067,
+      "sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642"
+    },
+    "train_identity.csv": {
+      "bytes": 26529680,
+      "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c"
+    },
+    "test_transaction.csv": {
+      "bytes": 613194934,
+      "sha256": "2a8e51f1d335a86025d2b7f45beb9b78d0ab1edd726ef531d8b71a8a0065c011"
+    },
+    "test_identity.csv": {
+      "bytes": 25797161,
+      "sha256": "3e5978cb13ca5e72f52babc4349ae0125e14b87ca8bfabe952ab67bb4ff1e10b"
+    },
+    "sample_submission.csv": {
+      "bytes": 6080314,
+      "sha256": "50d7e0d6fcfc6e498efc297001f252101512ccdcb34aefbde6db98f8242a3626"
+    }
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "control_submission_ref": 59141464,
+  "control_score_receipt_sha256": "c041e1c436967f6364d47c10324bb804e1b89d3d3776e04e793539503a1a49aa",
+  "control_manifest_sha256": "a1fb34e7f0c8a18490cc69c0a65f5d352bfaedf7609d778bbb174fe89c4a8cd6",
+  "control_model_sha256": "0e743bcda5c01f0c3091e8052aacfa53597fb131b02f6713ea989bd7613cd6cd",
+  "control_csv_sha256": "85fe42d667142e0c805392b286cc5e8cec82e121f3dcc712b29f60ba613cf0ec",
+  "chain_study_sha256": "6b4f0df14da4dd02578c5648f7a6e28402f110c8bd9cac4cc704553e0a9b1426",
+  "local_replay_sha256": "138247317a51fd5e1f9e1c48f5fe2aa2e9fcaa56c4974a8eb18abc3c49750c99",
+  "candidate_csv_sha256": "35ddc70c8b3889136189d9a8eb1b897e357b2d09f90b41fd862fba45cc68d7ae",
+  "eligible_ids_sha256": "222953d593aff5c10df0f8deef1ae15ca6b69443ae3959dbc5be8fb2bb9b031d",
+  "train_rows": 590540,
+  "test_rows": 506691,
+  "eligible_rows": 64148,
+  "changed_rows": 64148,
+  "increased_scores": 26272,
+  "decreased_scores": 37876,
+  "outside_mask_changed": 0
+}

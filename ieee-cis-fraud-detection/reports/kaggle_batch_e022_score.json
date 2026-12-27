@@ -1,0 +1,30 @@
+{
+  "competition": "ieee-fraud-detection",
+  "score_type": "Kaggle late-submission ROC-AUC",
+  "run_directory": "artifacts/experiments/kaggle-e022-20261130T103721355806Z",
+  "build_report_sha256": "57d90f0578b0f26e1d6cdb9a4d3d626b47e5bc85f760a4b32b5725fcca8ad6f6",
+  "manifest_sha256": "2f23571501e7631b3b02a290c7934cf380819d9afe0bd96375137802da02953e",
+  "control_score_receipt_sha256": "c041e1c436967f6364d47c10324bb804e1b89d3d3776e04e793539503a1a49aa",
+  "control_submission_ref": 59141464,
+  "train_rows": 590540,
+  "train_positives": 20663,
+  "test_rows": 506691,
+  "model_features": 403,
+  "submissions": {
+    "e022": {
+      "ref": 59153753,
+      "fileName": "e022.csv",
+      "date": "2026-11-30T10:38:34.640000",
+      "description": "IEEE-CIS E022 full batch 20261130T103721355806Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.929268",
+      "privateScore": "0.902202",
+      "csv_sha256": "5334ec483d0249fd0ff9ab0a8a9f4405dcee4971698613b7466ec75973541955",
+      "model_sha256": "95c2a47c03c9cde51060ded218ab2afd809fd5ddf6b2e20dc94186a667741c6a"
+    }
+  },
+  "e022_minus_e014": {
+    "public_auc": -0.001622,
+    "private_auc": 0.000880
+  }
+}

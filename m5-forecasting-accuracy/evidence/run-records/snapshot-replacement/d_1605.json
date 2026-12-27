@@ -1,0 +1,213 @@
+{
+  "scores": {
+    "0": {
+      "wrmsse": 0.7725086746711679,
+      "by_level": {
+        "Total": 0.6715689769558579,
+        "State": 0.6838255263582612,
+        "Store": 0.7300683133814082,
+        "Category": 0.7053012075595152,
+        "Department": 0.777591498503786,
+        "State × category": 0.7215154379515301,
+        "State × department": 0.7793902337074615,
+        "Store × category": 0.7768798057926669,
+        "Store × department": 0.8268373285772032,
+        "Item": 0.893905355245235,
+        "State × item": 0.8642501996260024,
+        "Store × item": 0.838970212395086
+      }
+    },
+    "1": {
+      "wrmsse": 0.7489075704584581,
+      "by_level": {
+        "Total": 0.6276612232731497,
+        "State": 0.6480278137560903,
+        "Store": 0.6911190341014338,
+        "Category": 0.6693590373255518,
+        "Department": 0.747019705658462,
+        "State × category": 0.6970055538991636,
+        "State × department": 0.7609266094552725,
+        "Store × category": 0.7526088529667897,
+        "Store × department": 0.8100311634316313,
+        "Item": 0.8853530555615455,
+        "State × item": 0.8597258700984393,
+        "Store × item": 0.8380529259739679
+      }
+    },
+    "2": {
+      "wrmsse": 0.7433039449594991,
+      "by_level": {
+        "Total": 0.622521069400802,
+        "State": 0.6417567594153575,
+        "Store": 0.6826936360205162,
+        "Category": 0.6634807486093861,
+        "Department": 0.7414021241690248,
+        "State × category": 0.6913907189057681,
+        "State × department": 0.7557406879313829,
+        "Store × category": 0.7439252997186012,
+        "Store × department": 0.8034112835341713,
+        "Item": 0.8813807949866489,
+        "State × item": 0.8569940662991831,
+        "Store × item": 0.8349501505231461
+      }
+    }
+  },
+  "excluded_undefined_scale": [],
+  "max_official_weight_error": null,
+  "origin": 1605,
+  "dates": [
+    "2015-06-22",
+    "2015-07-19"
+  ],
+  "stamps": {
+    "prior": {
+      "environment": {
+        "dataset_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+        "code_sha256": {
+          "protocol.json": "e5db96bc44bff344ce53aa15aca1acd719e9f761646d65e0afa8a2863b2a6e54",
+          "run_experiment.py": "6bb0bbc6d1294380a05c503dd925bd7c3c4629b3dc13906166c1b31dd822d3fb",
+          "m5_metrics.py": "2ffb750166e845652a6742871574f58131e9ce8d1d021decaed9290db4db61ee"
+        },
+        "versions": {
+          "python": "3.12.3",
+          "lightgbm": "4.6.0",
+          "numpy": "2.4.4",
+          "pandas": "3.1.1",
+          "scipy": "1.17.1"
+        },
+        "features": [
+          "item",
+          "department",
+          "category",
+          "store",
+          "state",
+          "weekday",
+          "month",
+          "event_1",
+          "event_2",
+          "snap",
+          "horizon",
+          "price",
+          "price_over_last_28_days",
+          "last_1",
+          "last_7",
+          "last_14",
+          "last_28",
+          "sales_mean_7",
+          "sales_mean_28",
+          "sales_mean_84",
+          "sales_std_28",
+          "nonzero_fraction_28",
+          "same_weekday_mean_4",
+          "sales_52_weeks_ago"
+        ]
+      },
+      "source_predictions": {
+        "round02/baseline_predictions.npz": "a16aa1d1b1d13f1628732eb3255106e65fbe1c03df71039909bc536b7e513bc6",
+        "round03/confirmation_predictions.npz": "3897b1ae51c9913140bdbae2d9f032e920eed6711760265432297772552daca4",
+        "round04/confirmation_predictions.npz": "4279b86facb6dcd05b16e9752a1490650d1ef9ac4cfc07aecf05fa6ebcde0bd9"
+      },
+      "official_baseline": {
+        "candidate": "direct",
+        "submission_ref": "59120733",
+        "file_name": "M5-round01-direct-submission.csv",
+        "description": "M5 late replay | frozen R1 global direct | sha c8f851a2ec",
+        "status": "SubmissionStatus.COMPLETE",
+        "timestamp_as_returned": "2026-11-29 20:10:06.233000",
+        "kaggle_public_wrmsse": "0.70733",
+        "kaggle_private_wrmsse": "0.63721",
+        "submission_sha256": "c8f851a2ec7239553a0aefdd27647b34acfaa939412cb39eea61c5cb284f7040",
+        "historical_local_public_wrmsse": 0.7073765508645079,
+        "preexisting_local_evaluation_wrmsse": 0.6372173287233077,
+        "public_wrmsse_difference_vs_round01": "0.00000",
+        "private_wrmsse_difference_vs_round01": "0.00000"
+      },
+      "code_sha256": "a478c23b82a559f4d8091cfa655806e99296eb4ed51bae898f7dcb322db92233",
+      "question_sha256": "40aeb7c740b2bcbec6ab0a231dbe0806208efd015a09cdc2e204ff7a44d0e074",
+      "split_sha256": "db8e60da899866857bd87158ea3b4560c5f4761c0c13b85fd90ab23cfc9a216a",
+      "trial_files": {
+        "run_tweedie_trial.py": "09128e610785f96affa9f1269d1f8998c762eec910a0d066ea33bec38bf58840",
+        "tweedie_question.json": "e179506620cd26771c916b4f01ac4ecdf1fc48cbc65958ad615a088db6f25910",
+        "run_cross_year_screen.py": "04dc3ea6c2c77f36889f46bd568d604b74db79a84a37df37294484b0d0345282",
+        "run_store_day_profiles.py": "6d1125c49a69625860ecd971496fa59aec3e49640ec8fd96ba61c6ff2d632b85",
+        "score_round02_confirmation.py": "37eb94fea341fd88b5dcc8c5c30c091d0ff635c05fc3779fc35a84a43864fa6c"
+      },
+      "factorial_files": {
+        "run_seasonal_tweedie.py": "c0eea3474d2cb265b0ce575967cd4a0b59ffc6ff84887834ba4c71e9eea51784",
+        "seasonal_tweedie_question.json": "1eca9ba48763f07b755a2ea5442b45e85f90e661e36b807933098527cd64bf04",
+        "run_round04.py": "80f6558abd2b5f20869957ea974925165f7832de0406914db89285f696610bd1",
+        "round04_protocol.json": "8775718ec4389fbda69cd8a6dfbd8fc92064bd5c2b3d7396c79ff8046b2ad8b9"
+      }
+    },
+    "code_sha256": "1d1be06db05a31ac2fc6ad6503850d346a2f0f9f3e847f65f68150f21d85c290",
+    "protocol_sha256": "b7596024a935ffcc26d093276215d0d07ee78638d14b182e14179247e4ed0395"
+  },
+  "predictions_sha256": "c243af334b3bb291a75accfc7ad7d961aa74a2a06955c25153977801ff8b3148",
+  "fresh_fit_timing": {
+    "1": {
+      "fit_seconds": 15.371372500000007,
+      "predict_seconds": 0.6014116999999715
+    }
+  },
+  "training_rows_by_arm": {
+    "0": 5122320,
+    "1": 5122320,
+    "2": 5122320
+  },
+  "training_origins": {
+    "0": [
+      1437,
+      1465,
+      1493,
+      1521,
+      1549,
+      1577
+    ],
+    "2": [
+      1213,
+      1241,
+      1493,
+      1521,
+      1549,
+      1577
+    ],
+    "1": [
+      1241,
+      1465,
+      1493,
+      1521,
+      1549,
+      1577
+    ]
+  },
+  "gain_by_level_vs_zero": {
+    "1": {
+      "Total": 0.04390775368270827,
+      "State": 0.035797712602170906,
+      "Store": 0.03894927927997438,
+      "Category": 0.0359421702339634,
+      "Department": 0.030571792845323964,
+      "State × category": 0.024509884052366426,
+      "State × department": 0.01846362425218906,
+      "Store × category": 0.024270952825877212,
+      "Store × department": 0.016806165145571872,
+      "Item": 0.008552299683689424,
+      "State × item": 0.004524329527563098,
+      "Store × item": 0.000917286421118102
+    },
+    "2": {
+      "Total": 0.04904790755505595,
+      "State": 0.042068766942903735,
+      "Store": 0.04737467736089196,
+      "Category": 0.04182045895012909,
+      "Department": 0.036189374334761104,
+      "State × category": 0.030124719045761972,
+      "State × department": 0.023649545776078584,
+      "Store × category": 0.03295450607406569,
+      "Store × department": 0.023426045043031807,
+      "Item": 0.01252456025858606,
+      "State × item": 0.007256133326819292,
+      "Store × item": 0.004020061871939817
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "origin": 1787,
+  "dates": [
+    "2015-12-21",
+    "2016-01-17"
+  ],
+  "scores": {
+    "A": {
+      "wrmsse": 0.854093207039206,
+      "by_level": {
+        "Total": 0.7399282977062509,
+        "State": 0.7764063747117219,
+        "Store": 0.8055080244455927,
+        "Category": 0.81936206137521,
+        "Department": 0.9017126371404268,
+        "State × category": 0.8495619720880369,
+        "State × department": 0.9111329167289729,
+        "Store × category": 0.8597358457335087,
+        "Store × department": 0.9062816125653128,
+        "Item": 0.9300228324922627,
+        "State × item": 0.8922542220978992,
+        "Store × item": 0.8572116873852772
+      }
+    },
+    "volume_and_timing": {
+      "wrmsse": 0.861415989788556,
+      "by_level": {
+        "Total": 0.7570655088067866,
+        "State": 0.7817649452120345,
+        "Store": 0.8005100609433601,
+        "Category": 0.8422470855280566,
+        "Department": 0.9254682424884069,
+        "State × category": 0.8585747070470898,
+        "State × department": 0.9216687628824611,
+        "Store × category": 0.8598774615798314,
+        "Store × department": 0.9084956233117765,
+        "Item": 0.9322834614019515,
+        "State × item": 0.8922495646713312,
+        "Store × item": 0.8567864535895853
+      }
+    }
+  },
+  "gain": {
+    "volume_and_timing": -0.007322782749350054
+  },
+  "excluded_undefined_scale": [],
+  "promote": false,
+  "lock_sha256": "b879a5fa2819ad46749812cc3ef7257de9ba40331fcd426a8da805427544f54a",
+  "baseline_timing": {
+    "snapshots": [
+      1423,
+      1451,
+      1479,
+      1507,
+      1535,
+      1563,
+      1591,
+      1619,
+      1647,
+      1675,
+      1703,
+      1731,
+      1759
+    ],
+    "rows": 11098360,
+    "input_array_bytes": 1191793120,
+    "feature_seconds": 1.6021084999956656,
+    "fit_seconds": 131.0476270000072,
+    "predict_seconds": 2.350568799993198
+  },
+  "aggregate_timing": {
+    "rows": 25480,
+    "trees": 160,
+    "seconds": 0.41696889999730047
+  }
+}

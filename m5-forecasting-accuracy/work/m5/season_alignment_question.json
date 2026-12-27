@@ -1,0 +1,13 @@
+{
+  "observation": "第四轮的同期窗口配方在四个开发窗赢了三窗，在预留的 2014 年窗口提升 0.04835 WRMSSE。",
+  "competing_explanations": "收益可能来自与预测季节的对齐，也可能来自训练样本覆盖了较早年份。",
+  "baseline": "复用第四轮已确认的同期直接模型，在四个已用历史开发窗与它逐窗比较。",
+  "change": "只把两个旧起点由 o−392、o−364 改成 o−420、o−336，同样保留四个近期起点与 378 天的平均旧样本年龄。",
+  "decision": "若同期方案至少赢三窗且平均优势达到 0.005 WRMSSE，就支持它优于这组年龄匹配的错位对照；反向过线就推翻这个优先排序；其余结果保留机制上的不确定性。",
+  "development_origins": [1549, 1857, 1885, 1913],
+  "control_old_offsets": [392, 364],
+  "placebo_old_offsets": [420, 336],
+  "minimum_average_advantage": 0.005,
+  "minimum_window_wins": 3,
+  "scope": "This tests the two old-window placements at matched mean age. The spacing between old windows also changes. Both arms use six equal-length snapshots. This is a mechanism check on used development periods and does not promote a new submission recipe."
+}

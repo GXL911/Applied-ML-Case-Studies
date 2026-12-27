@@ -1,0 +1,24 @@
+M5 全网周内日份额的 Ridge 残差校准
+
+沿用 requirements.txt、固定的 data/m5.zip、既有 boosting-rounds、
+tweedie、round02、snapshot-replacement、store-day-mix 以及 --outputs
+目录中的基线回执、逐行预测签名和误差拆解。可指定新的 --out-dir。
+
+以下两组缓存任务可以并行，同一个起点只生成一次。
+
+python cache_network_residual_inputs.py 1045 1073 1101 1129 1157 1185 --outputs outputs
+python cache_network_residual_inputs.py 1409 1437 1465 1493 1521 1549 1577 --outputs outputs
+python run_network_residual.py develop --outputs outputs
+
+每份缓存只有 28 天 × 10 家店的 100 轮预测日总量。每个外层起点使用起点
+前最后六个完整的 28 天标签窗，用平滑一单位后的真实与预测全网日份额对数
+差作为响应。系数用固定惩罚 10 的 Ridge 拟合，截距免惩罚。日历列为星期几、
+月内七天分组、按预计门店周销量加权的 SNAP 覆盖及四种事件类型在前一天、
+当天、后一天的指示和周末交互。重归一后的全网日修正最终不超过 10%，
+调节各店周内形状并对齐原门店周总量和原全网周总量。各店逐日商品份额沿用基线。
+
+开发过线后才准备 d1675 的校准缓存和冻结预测。下列两组可并行。
+
+python cache_network_residual_inputs.py 1507 1535 1563 --outputs outputs
+python cache_network_residual_inputs.py 1591 1619 1647 --outputs outputs
+python run_network_residual.py confirm --outputs outputs

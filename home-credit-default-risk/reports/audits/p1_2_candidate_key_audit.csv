@@ -1,0 +1,7 @@
+table,candidate_key,role,rows,incomplete_key_rows,complete_key_rows,distinct_complete_keys,duplicate_excess_rows,status
+bureau,SK_ID_BUREAU,Expected entity key,1716428,0,1716428,1716428,0,UNIQUE_IN_OBSERVED_DATA
+bureau_balance,SK_ID_BUREAU + MONTHS_BALANCE,Monthly snapshot candidate,27299925,0,27299925,27299925,0,UNIQUE_IN_OBSERVED_DATA
+previous_application,SK_ID_PREV,Expected entity key,1670214,0,1670214,1670214,0,UNIQUE_IN_OBSERVED_DATA
+POS_CASH_balance,SK_ID_PREV + MONTHS_BALANCE,Monthly snapshot candidate,10001358,0,10001358,10001358,0,UNIQUE_IN_OBSERVED_DATA
+credit_card_balance,SK_ID_PREV + MONTHS_BALANCE,Monthly snapshot candidate,3840312,0,3840312,3840312,0,UNIQUE_IN_OBSERVED_DATA
+installments_payments,SK_ID_PREV + NUM_INSTALMENT_VERSION + NUM_INSTALMENT_NUMBER,Exploratory candidate; uniqueness not assumed,13605401,0,13605401,12951918,653483,GRAIN_REVIEW_NOT_AUTOMATIC_FAILURE

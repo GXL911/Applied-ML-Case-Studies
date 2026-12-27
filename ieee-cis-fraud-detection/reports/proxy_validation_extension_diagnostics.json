@@ -1,0 +1,844 @@
+{
+  "source_report_sha256": "36673c43e4235d93d20c5bc4d1c7ed8731e9262ad47af22eef2e139d5e5ab70b",
+  "comparison": "e014_minus_e001",
+  "development_windows": {
+    "earlier1": {
+      "product_pairs": {
+        "counts": {
+          "C": {
+            "positives": 1289,
+            "negatives": 7820
+          },
+          "H": {
+            "positives": 352,
+            "negatives": 1671
+          },
+          "R": {
+            "positives": 318,
+            "negatives": 2659
+          },
+          "S": {
+            "positives": 98,
+            "negatives": 1253
+          },
+          "W": {
+            "positives": 1551,
+            "negatives": 67279
+          }
+        },
+        "cells": [
+          {
+            "positive": "C",
+            "negative": "C",
+            "pair_share": 0.03462712911234388,
+            "recent_auc": 0.8944586695608523,
+            "gap_auc": 0.896691213673043,
+            "delta": 0.002232544112190699,
+            "contribution": 7.730659322183046e-05
+          },
+          {
+            "positive": "C",
+            "negative": "H",
+            "pair_share": 0.007399224136410054,
+            "recent_auc": 0.9290804343153108,
+            "gap_auc": 0.9405400110217701,
+            "delta": 0.01145957670645925,
+            "contribution": 8.479197655947571e-05
+          },
+          {
+            "positive": "C",
+            "negative": "R",
+            "pair_share": 0.011774109502522041,
+            "recent_auc": 0.9504290506268361,
+            "gap_auc": 0.9572769968119165,
+            "delta": 0.0068479461850803995,
+            "contribution": 8.06284682505147e-05
+          },
+          {
+            "positive": "C",
+            "negative": "S",
+            "pair_share": 0.005548311096901135,
+            "recent_auc": 0.9572965921354304,
+            "gap_auc": 0.9657151772905617,
+            "delta": 0.008418585155131176,
+            "contribution": 4.670892943642147e-05
+          },
+          {
+            "positive": "C",
+            "negative": "W",
+            "pair_share": 0.29791286695004904,
+            "recent_auc": 0.9614567620763258,
+            "gap_auc": 0.9675968317889249,
+            "delta": 0.00614006971259901,
+            "contribution": 0.0018292057713535348
+          },
+          {
+            "positive": "H",
+            "negative": "C",
+            "pair_share": 0.00945597319437164,
+            "recent_auc": 0.7424352621483375,
+            "gap_auc": 0.7299501569402465,
+            "delta": -0.012485105208091141,
+            "contribution": -0.0001180588201766196
+          },
+          {
+            "positive": "H",
+            "negative": "H",
+            "pair_share": 0.002020579438336958,
+            "recent_auc": 0.8060820276372341,
+            "gap_auc": 0.810730169740493,
+            "delta": 0.0046481421032588,
+            "contribution": 9.391940360313032e-06
+          },
+          {
+            "positive": "H",
+            "negative": "R",
+            "pair_share": 0.003215272726833017,
+            "recent_auc": 0.854688408150706,
+            "gap_auc": 0.8561863226093199,
+            "delta": 0.0014979144586139696,
+            "contribution": 4.81620350591034e-06
+          },
+          {
+            "positive": "H",
+            "negative": "S",
+            "pair_share": 0.0015151322778193946,
+            "recent_auc": 0.8748775665675107,
+            "gap_auc": 0.8815819306391932,
+            "delta": 0.006704364071682507,
+            "contribution": 1.0157998407258828e-05
+          },
+          {
+            "positive": "H",
+            "negative": "W",
+            "pair_share": 0.08135401797239508,
+            "recent_auc": 0.8834426671702234,
+            "gap_auc": 0.8865401824019111,
+            "delta": 0.0030975152316878563,
+            "contribution": 0.00025199530982850137
+          },
+          {
+            "positive": "R",
+            "negative": "C",
+            "pair_share": 0.008542612147188017,
+            "recent_auc": 0.843573163473757,
+            "gap_auc": 0.8297857453071467,
+            "delta": -0.013787418166610369,
+            "contribution": -0.00011778056590844646
+          },
+          {
+            "positive": "R",
+            "negative": "H",
+            "pair_share": 0.0018254098334975926,
+            "recent_auc": 0.8822062637143427,
+            "gap_auc": 0.877968226008604,
+            "delta": -0.004238037705738665,
+            "contribution": -7.736155702788934e-06
+          },
+          {
+            "positive": "R",
+            "negative": "R",
+            "pair_share": 0.0029047066111730097,
+            "recent_auc": 0.9103365572246624,
+            "gap_auc": 0.903901783665775,
+            "delta": -0.006434773558887462,
+            "contribution": -1.8691129297901685e-05
+          },
+          {
+            "positive": "R",
+            "negative": "S",
+            "pair_share": 0.0013687842737118393,
+            "recent_auc": 0.922006053396377,
+            "gap_auc": 0.9187459531087654,
+            "delta": -0.0032601002876116187,
+            "contribution": -4.4623740044062285e-06
+          },
+          {
+            "positive": "R",
+            "negative": "W",
+            "pair_share": 0.07349595941824329,
+            "recent_auc": 0.927806119658858,
+            "gap_auc": 0.9224481626823663,
+            "delta": -0.005357956976491679,
+            "contribution": -0.0003937881885089259
+          },
+          {
+            "positive": "S",
+            "negative": "C",
+            "pair_share": 0.0026326289007057406,
+            "recent_auc": 0.6138798997860013,
+            "gap_auc": 0.589035179289107,
+            "delta": -0.024844720496894408,
+            "contribution": -6.540692921008052e-05
+          },
+          {
+            "positive": "S",
+            "negative": "H",
+            "pair_share": 0.000562547684536994,
+            "recent_auc": 0.6910746345216722,
+            "gap_auc": 0.6878747908499127,
+            "delta": -0.0031998436717595477,
+            "contribution": -1.8000646484286866e-06
+          },
+          {
+            "positive": "S",
+            "negative": "R",
+            "pair_share": 0.000895161156902374,
+            "recent_auc": 0.7653790361575243,
+            "gap_auc": 0.7573393403995671,
+            "delta": -0.008039695757957188,
+            "contribution": -7.196823355836065e-06
+          },
+          {
+            "positive": "S",
+            "negative": "S",
+            "pair_share": 0.0004218266000747178,
+            "recent_auc": 0.8010244800234539,
+            "gap_auc": 0.7996481912797042,
+            "delta": -0.0013762887437496947,
+            "contribution": -5.805552014970382e-07
+          },
+          {
+            "positive": "S",
+            "negative": "W",
+            "pair_share": 0.02264969818549636,
+            "recent_auc": 0.8122985278179109,
+            "gap_auc": 0.806782508779311,
+            "delta": -0.005516019038599848,
+            "contribution": -0.00012493616640973836
+          },
+          {
+            "positive": "W",
+            "negative": "C",
+            "pair_share": 0.04166538188770004,
+            "recent_auc": 0.5739691082891822,
+            "gap_auc": 0.5622528819786261,
+            "delta": -0.01171622631055618,
+            "contribution": -0.0004881610435120421
+          },
+          {
+            "positive": "W",
+            "negative": "H",
+            "pair_share": 0.008903178150172221,
+            "recent_auc": 0.651143776664232,
+            "gap_auc": 0.6605305895194737,
+            "delta": 0.009386812855241749,
+            "contribution": 8.357246711254406e-05
+          },
+          {
+            "positive": "W",
+            "negative": "R",
+            "pair_share": 0.01416729545260798,
+            "recent_auc": 0.7197966882058646,
+            "gap_auc": 0.7270254011230062,
+            "delta": 0.007228712917141618,
+            "contribution": 0.00010241131163922901
+          },
+          {
+            "positive": "W",
+            "negative": "S",
+            "pair_share": 0.006676051599141707,
+            "recent_auc": 0.7540031583773412,
+            "gap_auc": 0.7687273303581398,
+            "delta": 0.01472417198079863,
+            "contribution": 9.829933189844821e-05
+          },
+          {
+            "positive": "W",
+            "negative": "W",
+            "pair_share": 0.3584661416908659,
+            "recent_auc": 0.766380782838449,
+            "gap_auc": 0.775681401146715,
+            "delta": 0.009300618308266043,
+            "contribution": 0.003333956760303556
+          }
+        ]
+      },
+      "W_and_peer_pairs": {
+        "counts": {
+          "W_no_peer": {
+            "positives": 168,
+            "negatives": 20271
+          },
+          "W_peer": {
+            "positives": 1383,
+            "negatives": 47008
+          },
+          "other_no_peer": {
+            "positives": 1574,
+            "negatives": 10659
+          },
+          "other_peer": {
+            "positives": 483,
+            "negatives": 2744
+          }
+        },
+        "cells": [
+          {
+            "positive": "W_no_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.011698798782507725,
+            "recent_auc": 0.6824830099767202,
+            "gap_auc": 0.6820692709030729,
+            "delta": -0.00041373907364731697,
+            "contribution": -4.840250171061106e-06
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "W_peer",
+            "pair_share": 0.02712925524977175,
+            "recent_auc": 0.6559792760705372,
+            "gap_auc": 0.666052282894097,
+            "delta": 0.01007300682355992,
+            "contribution": 0.00027327317324904964
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.006151521692208072,
+            "recent_auc": 0.48154421258136426,
+            "gap_auc": 0.4643220126966257,
+            "delta": -0.017222199884738585,
+            "contribution": -0.00010594273617851277
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "other_peer",
+            "pair_share": 0.001583617180168773,
+            "recent_auc": 0.5420462827988338,
+            "gap_auc": 0.5760381958906011,
+            "delta": 0.03399191309176732,
+            "contribution": 5.383017755892656e-05
+          },
+          {
+            "positive": "W_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.09630618283457253,
+            "recent_auc": 0.793628902485565,
+            "gap_auc": 0.7975043368431506,
+            "delta": 0.00387543435758559,
+            "contribution": 0.00037322828980502197
+          },
+          {
+            "positive": "W_peer",
+            "negative": "W_peer",
+            "pair_share": 0.22333190482401385,
+            "recent_auc": 0.7724365742333608,
+            "gap_auc": 0.7844917060316682,
+            "delta": 0.012055131798307465,
+            "contribution": 0.002692295547420546
+          },
+          {
+            "positive": "W_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.050640205359070024,
+            "recent_auc": 0.6356315483532531,
+            "gap_auc": 0.6245329394493615,
+            "delta": -0.011098608903891537,
+            "contribution": -0.0005620358340930706
+          },
+          {
+            "positive": "W_peer",
+            "negative": "other_peer",
+            "pair_share": 0.013036562858175078,
+            "recent_auc": 0.6853103807373585,
+            "gap_auc": 0.7167811345176435,
+            "delta": 0.031470753780284966,
+            "contribution": 0.0004102704598508359
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.10960660287897118,
+            "recent_auc": 0.9603308147912182,
+            "gap_auc": 0.9668003946775324,
+            "delta": 0.006469579886314266,
+            "contribution": 0.0007091086733930273
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "W_peer",
+            "pair_share": 0.2541752843044091,
+            "recent_auc": 0.9516277420783442,
+            "gap_auc": 0.9622021675404354,
+            "delta": 0.01057442546209118,
+            "contribution": 0.0026877575981828087
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.057633899663901825,
+            "recent_auc": 0.9003230025678797,
+            "gap_auc": 0.9065433843631018,
+            "delta": 0.006220381795222178,
+            "contribution": 0.0003585048602569965
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "other_peer",
+            "pair_share": 0.014836984771343147,
+            "recent_auc": 0.9210049603431861,
+            "gap_auc": 0.9439407592770273,
+            "delta": 0.0229357989338411,
+            "contribution": 0.00034029809949998876
+          },
+          {
+            "positive": "other_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.03363404649970971,
+            "recent_auc": 0.8871684125237606,
+            "gap_auc": 0.8666186015923164,
+            "delta": -0.02054981093144415,
+            "contribution": -0.0006911732964284354
+          },
+          {
+            "positive": "other_peer",
+            "negative": "W_peer",
+            "pair_share": 0.07799660884309378,
+            "recent_auc": 0.8707090692108969,
+            "gap_auc": 0.8560518133911746,
+            "delta": -0.014657255819722152,
+            "contribution": -0.0011432162488840287
+          },
+          {
+            "positive": "other_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.01768562486509821,
+            "recent_auc": 0.7688410361717671,
+            "gap_auc": 0.7284977925710191,
+            "delta": -0.04034324360074797,
+            "contribution": -0.0007134954721641026
+          },
+          {
+            "positive": "other_peer",
+            "negative": "other_peer",
+            "pair_share": 0.0045528993929852225,
+            "recent_auc": 0.8063140961797318,
+            "gap_auc": 0.8034107165492639,
+            "delta": -0.0029033796304679814,
+            "contribution": -1.321879535716333e-05
+          }
+        ]
+      }
+    },
+    "earlier0": {
+      "product_pairs": {
+        "counts": {
+          "C": {
+            "positives": 1146,
+            "negatives": 9159
+          },
+          "H": {
+            "positives": 237,
+            "negatives": 2025
+          },
+          "R": {
+            "positives": 246,
+            "negatives": 3115
+          },
+          "S": {
+            "positives": 149,
+            "negatives": 1181
+          },
+          "W": {
+            "positives": 1574,
+            "negatives": 72118
+          }
+        },
+        "cells": [
+          {
+            "positive": "C",
+            "negative": "C",
+            "pair_share": 0.035746578220391796,
+            "recent_auc": 0.9035205932348559,
+            "gap_auc": 0.9008360062018552,
+            "delta": -0.002684587033000661,
+            "contribution": -9.596480036460767e-05
+          },
+          {
+            "positive": "C",
+            "negative": "H",
+            "pair_share": 0.007903354175815416,
+            "recent_auc": 0.9498899015362076,
+            "gap_auc": 0.9510826708034387,
+            "delta": 0.0011927692672311636,
+            "contribution": 9.42687796895571e-06
+          },
+          {
+            "positive": "C",
+            "negative": "R",
+            "pair_share": 0.01215750531242717,
+            "recent_auc": 0.975585118452346,
+            "gap_auc": 0.9756938083192569,
+            "delta": 0.00010868986691093874,
+            "contribution": 1.3213976343767398e-06
+          },
+          {
+            "positive": "C",
+            "negative": "S",
+            "pair_share": 0.004609314213154571,
+            "recent_auc": 0.9715965261491947,
+            "gap_auc": 0.9749627981138237,
+            "delta": 0.003366271964629023,
+            "contribution": 1.5516205211908317e-05
+          },
+          {
+            "positive": "C",
+            "negative": "W",
+            "pair_share": 0.28146868960565735,
+            "recent_auc": 0.9678308509028276,
+            "gap_auc": 0.9688402011498801,
+            "delta": 0.001009350247052448,
+            "contribution": 0.00028410049139099904
+          },
+          {
+            "positive": "H",
+            "negative": "C",
+            "pair_share": 0.007392616961808775,
+            "recent_auc": 0.7144921667512023,
+            "gap_auc": 0.7232424080347061,
+            "delta": 0.008750241283503856,
+            "contribution": 6.468718213234999e-05
+          },
+          {
+            "positive": "H",
+            "negative": "H",
+            "pair_share": 0.0016344632981398373,
+            "recent_auc": 0.8139292597801739,
+            "gap_auc": 0.821817992394645,
+            "delta": 0.007888732614471011,
+            "contribution": 1.289384392719159e-05
+          },
+          {
+            "positive": "H",
+            "negative": "R",
+            "pair_share": 0.002514248480842268,
+            "recent_auc": 0.8888040040365457,
+            "gap_auc": 0.8903901768359171,
+            "delta": 0.001586172799371491,
+            "contribution": 3.988032551173099e-06
+          },
+          {
+            "positive": "H",
+            "negative": "S",
+            "pair_share": 0.0009532351383225421,
+            "recent_auc": 0.8783802613104106,
+            "gap_auc": 0.8876086560413294,
+            "delta": 0.009228394730918873,
+            "contribution": 8.796830127822471e-06
+          },
+          {
+            "positive": "H",
+            "negative": "W",
+            "pair_share": 0.05820949340012285,
+            "recent_auc": 0.8684684371593063,
+            "gap_auc": 0.8715639265839868,
+            "delta": 0.003095489424680578,
+            "contribution": 0.00018018687123609419
+          },
+          {
+            "positive": "R",
+            "negative": "C",
+            "pair_share": 0.007673349251497715,
+            "recent_auc": 0.8833028421997289,
+            "gap_auc": 0.888135265237356,
+            "delta": 0.004832423037627035,
+            "contribution": 3.708086969869573e-05
+          },
+          {
+            "positive": "R",
+            "negative": "H",
+            "pair_share": 0.0016965315246514766,
+            "recent_auc": 0.9237599116731908,
+            "gap_auc": 0.9301816721870922,
+            "delta": 0.006421760513901436,
+            "contribution": 1.0894719155595852e-05
+          },
+          {
+            "positive": "R",
+            "negative": "R",
+            "pair_share": 0.002609726271254,
+            "recent_auc": 0.9512547468973888,
+            "gap_auc": 0.9557974135118559,
+            "delta": 0.004542666614467108,
+            "contribution": 1.1855116405323276e-05
+          },
+          {
+            "positive": "R",
+            "negative": "S",
+            "pair_share": 0.0009894339410436513,
+            "recent_auc": 0.9474952327846733,
+            "gap_auc": 0.9550952410455519,
+            "delta": 0.007600008260878545,
+            "contribution": 7.519706125525365e-06
+          },
+          {
+            "positive": "R",
+            "negative": "W",
+            "pair_share": 0.06041998049126676,
+            "recent_auc": 0.9438696562566724,
+            "gap_auc": 0.9490174413793834,
+            "delta": 0.00514778512271104,
+            "contribution": 0.00031102907668743434
+          },
+          {
+            "positive": "S",
+            "negative": "C",
+            "pair_share": 0.004647679018183575,
+            "recent_auc": 0.638249244700815,
+            "gap_auc": 0.6271075283708912,
+            "delta": -0.01114171632992377,
+            "contribution": -5.178312121314002e-05
+          },
+          {
+            "positive": "S",
+            "negative": "H",
+            "pair_share": 0.0010275739722482521,
+            "recent_auc": 0.7602087994034302,
+            "gap_auc": 0.7602253707846549,
+            "delta": 1.6571381224625074e-05,
+            "contribution": 1.702832003062809e-08
+          },
+          {
+            "positive": "S",
+            "negative": "R",
+            "pair_share": 0.0015806878634831137,
+            "recent_auc": 0.861120148232734,
+            "gap_auc": 0.862580930117315,
+            "delta": 0.0014607818845809948,
+            "contribution": 2.309040196153169e-06
+          },
+          {
+            "positive": "S",
+            "negative": "S",
+            "pair_share": 0.0005992912894939189,
+            "recent_auc": 0.8448078922992118,
+            "gap_auc": 0.8560030459910553,
+            "delta": 0.01119515369184345,
+            "contribution": 6.709158092067467e-06
+          },
+          {
+            "positive": "S",
+            "negative": "W",
+            "pair_share": 0.03659584184227133,
+            "recent_auc": 0.8325430860794697,
+            "gap_auc": 0.8330716754104152,
+            "delta": 0.0005285893309454993,
+            "contribution": 1.934417155479351e-05
+          },
+          {
+            "positive": "W",
+            "negative": "C",
+            "pair_share": 0.04909695821893254,
+            "recent_auc": 0.5066994463059991,
+            "gap_auc": 0.4970314088266684,
+            "delta": -0.00966803747933064,
+            "contribution": -0.00047467123218177025
+          },
+          {
+            "positive": "W",
+            "negative": "H",
+            "pair_share": 0.01085504316992449,
+            "recent_auc": 0.6598735626774593,
+            "gap_auc": 0.6549814108899242,
+            "delta": -0.0048921517875351,
+            "contribution": -5.310451884751676e-05
+          },
+          {
+            "positive": "W",
+            "negative": "R",
+            "pair_share": 0.016698004678673967,
+            "recent_auc": 0.7922553696606778,
+            "gap_auc": 0.785033479434062,
+            "delta": -0.007221890226615895,
+            "contribution": -0.00012059115679290201
+          },
+          {
+            "positive": "W",
+            "negative": "S",
+            "pair_share": 0.006330768387002875,
+            "recent_auc": 0.7731548974820511,
+            "gap_auc": 0.7784618165425248,
+            "delta": 0.005306919060473593,
+            "contribution": 3.359687542042922e-05
+          },
+          {
+            "positive": "W",
+            "negative": "W",
+            "pair_share": 0.38658963127338974,
+            "recent_auc": 0.7562174283900736,
+            "gap_auc": 0.7491355495210043,
+            "delta": -0.007081878869069339,
+            "contribution": -0.002737780940716326
+          }
+        ]
+      },
+      "W_and_peer_pairs": {
+        "counts": {
+          "W_no_peer": {
+            "positives": 141,
+            "negatives": 18726
+          },
+          "W_peer": {
+            "positives": 1433,
+            "negatives": 53392
+          },
+          "other_no_peer": {
+            "positives": 1380,
+            "negatives": 11984
+          },
+          "other_peer": {
+            "positives": 398,
+            "negatives": 3496
+          }
+        },
+        "cells": [
+          {
+            "positive": "W_no_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.008992199449197873,
+            "recent_auc": 0.707899965383587,
+            "gap_auc": 0.7146956141686418,
+            "delta": 0.006795648785054799,
+            "contribution": 6.110782926191197e-05
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "W_peer",
+            "pair_share": 0.02563876497872332,
+            "recent_auc": 0.7205223190660486,
+            "gap_auc": 0.7298310953695616,
+            "delta": 0.009308776303512943,
+            "contribution": 0.00023866552788527718
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.005754700320366726,
+            "recent_auc": 0.5081320010605157,
+            "gap_auc": 0.5077496946282988,
+            "delta": -0.0003823064322169512,
+            "contribution": -2.200058947957149e-06
+          },
+          {
+            "positive": "W_no_peer",
+            "negative": "other_peer",
+            "pair_share": 0.0016787743925235376,
+            "recent_auc": 0.6816990440949738,
+            "gap_auc": 0.7064669652855543,
+            "delta": 0.024767921190580522,
+            "contribution": 4.157975185078767e-05
+          },
+          {
+            "positive": "W_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.09138880716808903,
+            "recent_auc": 0.7536024152319948,
+            "gap_auc": 0.7400307471488604,
+            "delta": -0.013571668083134316,
+            "contribution": -0.0012402985573988705
+          },
+          {
+            "positive": "W_peer",
+            "negative": "W_peer",
+            "pair_share": 0.26056985967737956,
+            "recent_auc": 0.7623142260714888,
+            "gap_auc": 0.7554168215033247,
+            "delta": -0.006897404568164133,
+            "contribution": -0.0017972557404646449
+          },
+          {
+            "positive": "W_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.05848571318500368,
+            "recent_auc": 0.575530400152052,
+            "gap_auc": 0.5627903382691227,
+            "delta": -0.012740061882929274,
+            "contribution": -0.0007451116052441995
+          },
+          {
+            "positive": "W_peer",
+            "negative": "other_peer",
+            "pair_share": 0.017061586556639925,
+            "recent_auc": 0.7288439304973803,
+            "gap_auc": 0.734175315104412,
+            "delta": 0.0053313846070317025,
+            "contribution": 9.096187993960913e-05
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.08800876056661748,
+            "recent_auc": 0.9610302733392462,
+            "gap_auc": 0.96571979283241,
+            "delta": 0.00468951949316381,
+            "contribution": 0.00041271879824633916
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "W_peer",
+            "pair_share": 0.25093259340878143,
+            "recent_auc": 0.9597551932005229,
+            "gap_auc": 0.96463942652213,
+            "delta": 0.004884233321607102,
+            "contribution": 0.0012256133342044568
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.05632259888018498,
+            "recent_auc": 0.9085529800603703,
+            "gap_auc": 0.9118253383738705,
+            "delta": 0.003272358313500126,
+            "contribution": 0.0001843077246835062
+          },
+          {
+            "positive": "other_no_peer",
+            "negative": "other_peer",
+            "pair_share": 0.01643055788427292,
+            "recent_auc": 0.9531120452359633,
+            "gap_auc": 0.9613359367227141,
+            "delta": 0.008223891486750904,
+            "contribution": 0.00013512312510704003
+          },
+          {
+            "positive": "other_peer",
+            "negative": "W_no_peer",
+            "pair_share": 0.025382236743125914,
+            "recent_auc": 0.8673265934500013,
+            "gap_auc": 0.8568920647239187,
+            "delta": -0.010434528726082618,
+            "contribution": -0.00026485167842837704
+          },
+          {
+            "positive": "other_peer",
+            "negative": "W_peer",
+            "pair_share": 0.07237041462079348,
+            "recent_auc": 0.8710155794706225,
+            "gap_auc": 0.8630175619632474,
+            "delta": -0.007998017507375053,
+            "contribution": -0.0005788198431530977
+          },
+          {
+            "positive": "other_peer",
+            "negative": "other_no_peer",
+            "pair_share": 0.016243764024864944,
+            "recent_auc": 0.7595856451818505,
+            "gap_auc": 0.7429749297220415,
+            "delta": -0.016610715459809057,
+            "contribution": -0.00026982054221331433
+          },
+          {
+            "positive": "other_peer",
+            "negative": "other_peer",
+            "pair_share": 0.004738668143435234,
+            "recent_auc": 0.8520872382507503,
+            "gap_auc": 0.8511709002679301,
+            "delta": -0.0009163379828202798,
+            "contribution": -4.342221607810163e-06
+          }
+        ]
+      }
+    }
+  }
+}

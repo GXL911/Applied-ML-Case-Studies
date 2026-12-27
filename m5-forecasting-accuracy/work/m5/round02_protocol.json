@@ -1,0 +1,19 @@
+{
+  "development_origins": [1857, 1885, 1913],
+  "confirmation_origin": 1577,
+  "confirmation_reason": "Same weekdays and season as the original final window, 364 days earlier. Its score is read only after the candidate and development decision are frozen.",
+  "original_final_origin": 1941,
+  "intermittent_screen": {
+    "nonzero_days_last_28": [1, 7],
+    "minimum_layer12_error_share": 0.15,
+    "minimum_windows": 2
+  },
+  "selection": {
+    "minimum_mean_wrmsse_gain": 0.005,
+    "minimum_development_wins": 2,
+    "confirmation_requires_gain_above": 0.0
+  },
+  "signed_bias": "Predicted units minus actual units divided by actual units within each frequency bucket. Positive is overforecast.",
+  "contribution": "Additive weighted RMSSE only at the item-store layer. Recalculate other layers from their aggregated predictions.",
+  "candidate": "One scalar added to the unchanged round-one global model. Test recency if the intermittent screen passes. Otherwise choose a factor using the largest persistent group and the pre-origin trend breakdown. Record the decision and exact formula before fitting B."
+}

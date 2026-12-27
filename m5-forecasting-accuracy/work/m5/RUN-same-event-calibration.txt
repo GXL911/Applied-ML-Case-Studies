@@ -1,0 +1,18 @@
+M5 门店同名节日校正单因素对照
+
+沿用 requirements.txt、已锁定的 data/m5.zip、工作区的 boosting-rounds
+预测 / store-day-mix 冻结记录，以及 --outputs 目录中的 Kaggle 回执。
+可用 --out-dir 指定新的运行目录。
+
+python run_same_event_calibration.py develop --outputs outputs
+
+开发窗 d1213、d1577 和压力窗 d1605 复用已存预测。每个节日读取起点前最近
+两次同名事件，并以每次日期之前最近四个普通同星期几作为参照。备选节日预测
+与原节日预测各占一半。按原门店周总量重新归一，保留每日店内商品份额。
+
+只有打分结果给出 advance=true，才可以在 d1675 冻结预测并评分。
+
+python run_same_event_calibration.py confirm --outputs outputs
+
+逐日贡献是对完整 28 天 WRMSSE 的事后分摊，合计等于总差值。所有已评分窗
+保留 12 层分数，且候选构造先物理截断销量后可逐值重放。此次试验未使用原私榜。

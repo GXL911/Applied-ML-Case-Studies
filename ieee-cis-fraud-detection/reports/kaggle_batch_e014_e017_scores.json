@@ -1,0 +1,35 @@
+{
+  "competition": "ieee-fraud-detection",
+  "score_type": "Kaggle late-submission ROC-AUC",
+  "run_directory": "artifacts/experiments/kaggle-batch-20261130T054155480430Z",
+  "build_report_sha256": "2d033df476944c3cadf0a6f758b9e76f7feacc982c56679b03a6db74fe8fb3da",
+  "manifest_sha256": "a1fb34e7f0c8a18490cc69c0a65f5d352bfaedf7609d778bbb174fe89c4a8cd6",
+  "train_rows": 590540,
+  "train_positives": 20663,
+  "test_rows": 506691,
+  "model_features": 396,
+  "submissions": {
+    "e014": {
+      "ref": 59141464,
+      "fileName": "e014.csv",
+      "date": "2026-11-30T05:43:19.590000",
+      "description": "IEEE-CIS E014 full batch 20261130T054155480430Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.930890",
+      "privateScore": "0.901322",
+      "csv_sha256": "85fe42d667142e0c805392b286cc5e8cec82e121f3dcc712b29f60ba613cf0ec",
+      "model_sha256": "0e743bcda5c01f0c3091e8052aacfa53597fb131b02f6713ea989bd7613cd6cd"
+    },
+    "e017": {
+      "ref": 59141492,
+      "fileName": "e017.csv",
+      "date": "2026-11-30T05:43:56.860000",
+      "description": "IEEE-CIS E017 full batch 20261130T054155480430Z",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.931391",
+      "privateScore": "0.900856",
+      "csv_sha256": "69315aa2aa2ea7dcb690a386dc7857011ac30408cb46fcc20bfdbfa0a64a3a74",
+      "model_sha256": "0cb5d904deffd05a70c7361e89a630cf454c7acf2a8ae075810ad8694bfbcdd6"
+    }
+  }
+}
