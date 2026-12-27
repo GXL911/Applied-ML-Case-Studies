@@ -51,7 +51,7 @@ pytest
 # 2. IEEE-CIS Fraud Detection
 cd ../ieee-cis-fraud-detection
 python -m pip install pytest -r requirements.txt
-pytest
+python -m pytest
 
 # 3. M5 Forecasting — Syntax & Replay Entry Check
 cd ../m5-forecasting-accuracy
