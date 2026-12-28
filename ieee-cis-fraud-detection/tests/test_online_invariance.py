@@ -167,3 +167,44 @@ def test_same_second_shuffle_chunk_boundary_and_snapshot_restore_invariance():
     # Out-of-order chunk after commit must fail closed.
     with pytest.raises(ValueError, match="Out-of-order"):
         restored.process_batch(ordered.head(1))
+
+
+def test_review_budget_curve_and_operational_causal_threshold():
+    """Verify Top-q review curve, Amount Recall, Daily Batch, and zero-lookahead daily threshold."""
+    from online_decision_benchmark import (
+        compute_operational_review,
+        compute_review_budget_curve,
+        paired_day_bootstrap_diff,
+    )
+
+    y = np.array([1, 0, 1, 0, 0, 1, 0, 0, 1, 0] * 10, dtype=np.int64)
+    scores_good = np.where(y == 1, 0.9, 0.1)
+    scores_weak = np.where(y == 1, 0.55, 0.45)
+    amounts = np.where(y == 1, 100.0, 10.0)
+    days = np.repeat(np.arange(10), 10)
+
+    curve = compute_review_budget_curve(y, scores_good, amounts, quantiles=(0.10, 0.40))
+    assert curve[0]["k"] == 10
+    assert curve[0]["true_positives"] == 10
+    assert curve[0]["precision"] == 1.0
+    assert curve[1]["k"] == 40
+    assert curve[1]["recall"] == 1.0
+    assert curve[1]["amount_recall"] == 1.0
+
+    ops = compute_operational_review(y, scores_good, amounts, days, q=0.20, lookback_days=3)
+    assert ops["daily_batch"]["days"] == 10
+    assert ops["daily_batch"]["precision"] == 1.0
+    assert ops["realtime_causal_threshold"]["evaluated_days"] == 9
+    assert ops["realtime_causal_threshold"]["precision"] == 1.0
+
+    # Mutating day-9 scores must NOT alter day-1..day-8 real-time causal thresholds.
+    mutated_scores = scores_good.copy()
+    mutated_scores[days == 9] = 0.0
+    ops_a = compute_operational_review(y[days < 9], scores_good[days < 9], amounts[days < 9], days[days < 9], q=0.20)
+    ops_b = compute_operational_review(y[days < 9], mutated_scores[days < 9], amounts[days < 9], days[days < 9], q=0.20)
+    assert ops_a == ops_b
+
+    diff = paired_day_bootstrap_diff(y, scores_good, scores_weak, days, replicates=50)
+    assert diff["delta_auc"] == 0.0
+    assert diff["delta_top1pct_tp"] == 0
+

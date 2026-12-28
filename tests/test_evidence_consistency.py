@@ -75,6 +75,42 @@ def test_m5_frozen_dev_selection_conflict_matches_archived_json():
     assert m5["primary_mean_gain"] < m5["rules"]["minimum_primary_mean_gain"]
 
 
+def test_ieee_cis_clean_room_online_decision_benchmark_matches_archived_controls():
+    bench = _load_json("ieee-cis-fraud-detection/reports/online_decision_benchmark.json")
+    assert bench["status"] == "ONLINE_DECISION_BENCHMARK_COMPLETE"
+
+    # 1. Clean-room F3 matches archived E040 residual audit to 6 decimal places on both windows.
+    long84_f3 = bench["windows"]["long84"]["results"]["F3_competition_batch"]
+    assert math.isclose(long84_f3["e031"]["all"]["roc_auc"], 0.879725, abs_tol=1e-6)
+    assert math.isclose(long84_f3["e039"]["all"]["roc_auc"], 0.885111, abs_tol=1e-6)
+    assert math.isclose(long84_f3["e040"]["all"]["roc_auc"], 0.889960, abs_tol=1e-6)
+
+    w3_f3 = bench["windows"]["w3"]["results"]["F3_competition_batch"]
+    assert math.isclose(w3_f3["e031"]["all"]["roc_auc"], 0.905214, abs_tol=1e-6)
+    assert math.isclose(w3_f3["e039"]["all"]["roc_auc"], 0.909297, abs_tol=1e-6)
+    assert math.isclose(w3_f3["e040"]["all"]["roc_auc"], 0.910607, abs_tol=1e-6)
+
+    # 2. Removing batch lookahead (F3 -> F1) reverses w3 single-model winner from E040 to E031.
+    w3_f1 = bench["windows"]["w3"]["results"]["F1_strict_online"]
+    assert w3_f1["e031"]["all"]["roc_auc"] > w3_f1["e040"]["all"]["roc_auc"]
+    assert w3_f1["e031"]["all"]["roc_auc"] > w3_f1["e039"]["all"]["roc_auc"]
+
+    # 3. Naive unbounded unlabeled streaming (F1) underperforms frozen cutoff (F0) on long84.
+    l84_comps = bench["windows"]["long84"]["paired_comparisons"]
+    for recipe in ("e031", "e039", "e040"):
+        ci = l84_comps[f"F1_minus_F0_{recipe}_all"]["delta_auc_ci95"]
+        assert ci[1] < 0.0
+
+    # 4. Causal delayed feedback (F2 7d > F2 30d) dominates both F1 and non-causal F3.
+    w3_res = bench["windows"]["w3"]["results"]
+    assert (
+        w3_res["F2_delayed_7d"]["e040"]["all"]["roc_auc"]
+        > w3_res["F2_delayed_30d"]["e040"]["all"]["roc_auc"]
+        > w3_res["F3_competition_batch"]["e040"]["all"]["roc_auc"]
+        > w3_res["F1_strict_online"]["e040"]["all"]["roc_auc"]
+    )
+
+
 def test_readme_contains_verified_figures_and_zero_broken_local_links():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for token in (
@@ -88,6 +124,8 @@ def test_readme_contains_verified_figures_and_zero_broken_local_links():
         "0.002651",
         "0.59519",
         "0.58589",
+        "0.943711",
+        "0.902922",
     ):
         assert token in readme, f"Expected verified figure {token!r} in README.md"
 
