@@ -197,3 +197,116 @@ def test_forecast_origin_cutoff_invariance_and_negative_inputs():
         metrics.evaluate(prep_a, truth, bad_pred)
     with pytest.raises(ValueError):
         metrics.prepare(np.zeros((10, len(panel))), np.ones((10, len(panel))))
+
+
+def test_reconciliation_preserves_store_totals_and_closure_leads():
+    """Verify StoreDecomposition, department share allocation, and store-total reconciliation."""
+    from run_bottleneck_audit import StoreDecomposition
+    from run_department_volume_shares import allocate
+    from run_store_timing_diagnostic import adjust_store_totals
+
+    panel = _make_micro_panel()
+    decomp = StoreDecomposition(panel)
+    rng = np.random.default_rng(123)
+    point = rng.uniform(1.0, 10.0, size=(28, len(panel)))
+    dept_forecast = rng.uniform(5.0, 25.0, size=(28, decomp.by_store_department.shape[0]))
+
+    # 1. Exact multiplicative decomposition round-trip.
+    rebuilt = decomp.combine(decomp.components(point))
+    np.testing.assert_allclose(rebuilt, point, rtol=1e-12, atol=1e-12)
+
+    # 2. Department-share allocation conserves every store's daily total and freezes closure leads.
+    closure_leads = [2, 15]
+    allocated = allocate(point, dept_forecast, decomp, weight=0.50, closure_leads=closure_leads)
+    np.testing.assert_allclose(
+        (decomp.by_store @ allocated.T).T,
+        (decomp.by_store @ point.T).T,
+        rtol=1e-12,
+        atol=1e-9,
+    )
+    np.testing.assert_array_equal(allocated[closure_leads], point[closure_leads])
+    assert np.all(allocated >= 0.0) and np.isfinite(allocated).all()
+
+    # 3. Weekly store-total reconciliation matches target totals and fails closed on zero blocks.
+    store_indices = [np.flatnonzero(decomp.store_codes == s) for s in range(decomp.by_store.shape[0])]
+    observed = rng.uniform(2.0, 12.0, size=(28, len(panel)))
+    adjusted = adjust_store_totals(point, observed, store_indices, width=7)
+    for positions in store_indices:
+        got_weekly = adjusted[:, positions].sum(axis=1).reshape(4, 7).sum(axis=1)
+        exp_weekly = observed[:, positions].sum(axis=1).reshape(4, 7).sum(axis=1)
+        np.testing.assert_allclose(got_weekly, exp_weekly, rtol=1e-12, atol=1e-9)
+
+    zero_block = point.copy()
+    zero_block[:7, store_indices[0]] = 0.0
+    with pytest.raises(ValueError, match="zero forecast block"):
+        adjust_store_totals(zero_block, observed, store_indices, width=7)
+
+
+def test_submission_id_order_and_duplicate_rejection():
+    """Verify official <item_id>_<store_id>_<block> ordering and fail-closed checks."""
+    from run_submission import FORECAST_COLUMNS, assert_ids
+
+    panel = _make_micro_panel()
+    assert len(FORECAST_COLUMNS) == 28 and FORECAST_COLUMNS[0] == "F1" and FORECAST_COLUMNS[-1] == "F28"
+
+    valid_ids = panel["item_id"] + "_" + panel["store_id"] + "_evaluation"
+    checked = assert_ids(panel, valid_ids, "evaluation")
+    assert checked.tolist() == valid_ids.tolist()
+
+    # Swapped row order must fail closed.
+    swapped = pd.Series(list(reversed(valid_ids.tolist())))
+    with pytest.raises(ValueError, match="Unexpected training IDs"):
+        assert_ids(panel, swapped, "evaluation")
+
+    # Wrong block suffix must fail closed.
+    wrong_block = panel["item_id"] + "_" + panel["store_id"] + "_validation"
+    with pytest.raises(ValueError, match="Unexpected training IDs"):
+        assert_ids(panel, wrong_block, "evaluation")
+
+    # Duplicate IDs must fail closed even on a 2-row panel.
+    dup_panel = pd.concat([panel.iloc[[0]], panel.iloc[[0]]], ignore_index=True)
+    dup_ids = dup_panel["item_id"] + "_" + dup_panel["store_id"] + "_evaluation"
+    with pytest.raises(ValueError, match="Unexpected training IDs"):
+        assert_ids(dup_panel, dup_ids, "evaluation")
+
+
+def test_micro_replay_csv_precision_and_sha256_determinism(tmp_path):
+    """Independent micro-replays must produce byte-identical CSV SHA-256 and matching WRMSSE."""
+    from replay_final_models import csv_precision
+    from run_bottleneck_audit import StoreDecomposition
+    from run_department_volume_shares import allocate
+    from run_experiment import digest
+    from run_submission import FORECAST_COLUMNS, assert_ids
+
+    panel = _make_micro_panel()
+    ids = assert_ids(panel, panel["item_id"] + "_" + panel["store_id"] + "_evaluation", "evaluation")
+    rng = np.random.default_rng(2026)
+    history = rng.integers(1, 6, size=(40, len(panel))).astype(np.float64)
+    prices = rng.uniform(1.5, 4.5, size=(28, len(panel)))
+    truth = rng.integers(1, 6, size=(28, len(panel))).astype(np.float64)
+    raw_point = rng.uniform(0.5, 8.0, size=(28, len(panel)))
+    decomp = StoreDecomposition(panel)
+    dept_fc = rng.uniform(4.0, 20.0, size=(28, decomp.by_store_department.shape[0]))
+
+    def _build_replay_csv(dest: Path) -> tuple[Path, np.ndarray]:
+        reconciled = allocate(csv_precision(raw_point), dept_fc, decomp, weight=0.50, closure_leads=[])
+        frame = pd.DataFrame(reconciled.T, index=ids, columns=FORECAST_COLUMNS)
+        frame.index.name = "id"
+        frame.to_csv(dest, float_format="%.10f")
+        return dest, reconciled
+
+    csv_a, pred_a = _build_replay_csv(tmp_path / "replay_a.csv")
+    csv_b, pred_b = _build_replay_csv(tmp_path / "replay_b.csv")
+
+    assert digest(csv_a) == digest(csv_b)
+
+    reloaded = pd.read_csv(csv_a).set_index("id").reindex(ids)[FORECAST_COLUMNS].to_numpy(dtype=np.float64).T
+    np.testing.assert_allclose(reloaded, pred_a, rtol=0.0, atol=1e-10)
+    np.testing.assert_allclose(pred_a, pred_b, rtol=0.0, atol=0.0)
+
+    metrics = M5Metrics(panel, expected_total_series=None)
+    prepared, _ = metrics.prepare(history, prices)
+    score_direct = metrics.evaluate(prepared, truth, csv_precision(pred_a))
+    score_reloaded = metrics.evaluate(prepared, truth, reloaded)
+    assert math.isclose(score_direct["wrmsse"], score_reloaded["wrmsse"], rel_tol=1e-12, abs_tol=1e-12)
+

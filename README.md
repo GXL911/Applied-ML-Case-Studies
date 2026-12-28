@@ -63,7 +63,7 @@ To keep frozen offline decisions distinct from post-hoc leaderboard observations
 | :--- | :--- | :--- | :---: | :--- |
 | **[Home Credit](home-credit-default-risk/README.md)** | **`E015`** (Locked P5 Holdout winner, DeLong `p=0.083871`, `OOF 0.785220` / `Private 0.78621`) | **Best Private (`E039`)**: `OOF 0.788632` / Public `0.79670` / **Private `0.79164`**<br>**Best Public (`E030`)**: `OOF 0.787480` / **Public `0.79906`** / Private `0.78941` | **R1 / R3** *(exact historical replay open items noted in subdir)* | 133 `pytest` + `ruff` |
 | **[IEEE-CIS](ieee-cis-fraud-detection/README.md)** | **`E031`** (`F1` Strict Online `w3`: `0.902922`) · **`E012`** (3-window past-only `0.881505`) | **Best Private (`E040`, Competition Batch)**: Public `0.938807` / **Private `0.912659`**<br>**Best Public (`E039`, Competition Batch)**: **Public `0.941146`** | **R1 / R2 / R3** *(clean-room `online_decision_benchmark.py` verified to 6 decimals on raw CSVs)* | 36 `pytest` *(incl. 7 future-invariance & operational review tests)* |
-| **[M5](m5-forecasting-accuracy/README.md)** | **`364d` Incumbent** (Official dev winner; Public `0.67794` / **Private `0.59519`**) | **Post-hoc Best Private (`728d`, `advance: false`)**: Public `0.70492` / **Private `0.58589`** | **R1 / R2** *(ZIP-to-CSV SHA-256 replay pipeline)* | 7 real `pytest` WRMSSE reference tests + `compileall` |
+| **[M5](m5-forecasting-accuracy/README.md)** | **`364d` Incumbent** (Official dev winner; Public `0.67794` / **Private `0.59519`**) | **Post-hoc Best Private (`728d`, `advance: false`)**: Public `0.70492` / **Private `0.58589`** | **R1 / R2** *(ZIP-to-CSV SHA-256 replay pipeline)* | 10 real `pytest` WRMSSE, reconciliation & replay tests + `compileall` |
 
 > **Reproducibility Tiers (`R0–R4`)**: **R0** archived logs readable · **R1** unit tests, contracts & evidence checks run with zero Kaggle downloads · **R2** deterministic submission replay from saved artifacts · **R3** clean-room training runs from official raw Kaggle CSVs · **R4** cross-machine full numerical reproduction.
 
@@ -72,7 +72,7 @@ To keep frozen offline decisions distinct from post-hoc leaderboard observations
 ## Unified CLI & Quick Verification
 
 ```bash
-# 1. Zero-download offline verification across all suites (182 tests)
+# 1. Zero-download offline verification across all suites (185 tests)
 python -m case_studies verify --case all
 
 # 2. Clean-room IEEE-CIS F0-F3 online-vs-batch & review-budget benchmark (requires official raw CSVs)
