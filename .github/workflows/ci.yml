@@ -13,6 +13,19 @@ permissions:
   contents: read
 
 jobs:
+  evidence-consistency:
+    name: Evidence Consistency (README vs Archived JSONs)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install --upgrade pip && python -m pip install pytest
+      - name: Verify README claims against archived receipts
+        run: python -m pytest tests/test_evidence_consistency.py -q
+
   home-credit:
     name: Home Credit (ruff + pytest)
     runs-on: ubuntu-latest
@@ -36,7 +49,7 @@ jobs:
         run: python -m pytest -q
 
   ieee-cis-fraud:
-    name: IEEE-CIS Fraud (pytest)
+    name: IEEE-CIS Fraud (pytest + online invariance)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -56,7 +69,7 @@ jobs:
         run: python -m pytest -q
 
   m5-forecasting:
-    name: M5 Forecasting (syntax check)
+    name: M5 Forecasting (WRMSSE pytest + syntax)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -66,5 +79,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest numpy pandas scipy
+      - name: Run WRMSSE reference unit tests
+        run: python -m pytest -q
       - name: Compile Python modules
         run: python -m compileall -q work/m5
