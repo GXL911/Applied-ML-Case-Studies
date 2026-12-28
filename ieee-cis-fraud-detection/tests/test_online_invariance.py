@@ -208,3 +208,117 @@ def test_review_budget_curve_and_operational_causal_threshold():
     assert diff["delta_auc"] == 0.0
     assert diff["delta_top1pct_tp"] == 0
 
+
+def test_a3_same_second_cross_chunk_and_mid_second_snapshot_invariance():
+    """Splitting same-second rows across chunks or JSON snapshots must never leak A into B."""
+    stream = pl.DataFrame({
+        ID: [1, 2, 3],
+        TIME: [100, 100, 101],
+        "key": ["X", "X", "X"],
+        "TransactionAmt": [50.0, 75.0, 20.0],
+        "C13": [1.0, 2.0, 3.0],
+        TARGET: [1, 0, 0],
+    })
+    full = strict_online_entity_statistics(stream, ("key",))
+    np.testing.assert_allclose(full["online_proxy_event_count"].to_numpy(), [0.0, 0.0, 2.0])
+
+    # Split RIGHT inside the same-second tie: Chunk 1 = [A(t=100)], Chunk 2 = [B(t=100), C(t=101)].
+    tracker = StrictOnlineEntityTracker(("key",))
+    p1 = tracker.process_batch(stream.slice(0, 1))
+    # Even across a JSON snapshot/restore mid-second, pending same-second buffer stays isolated.
+    restored = StrictOnlineEntityTracker.from_snapshot(json.loads(json.dumps(tracker.snapshot())))
+    p2 = restored.process_batch(stream.slice(1, 2))
+    chunked = pl.concat([p1, p2])
+    np.testing.assert_array_equal(
+        full.select(ONLINE_FEATURES).to_numpy(),
+        chunked.select(ONLINE_FEATURES).to_numpy(),
+    )
+    assert chunked["online_proxy_event_count"][1] == 0.0
+    assert chunked["online_proxy_event_count"][2] == 2.0
+
+
+def test_a4_tie_aware_weighted_metrics_match_sklearn_exact():
+    """Differential test: tie-aware fast weighted AUC & AP match sklearn sample_weight to <1e-12."""
+    from sklearn.metrics import average_precision_score, roc_auc_score
+    from online_decision_benchmark import _prepare_sorted_ties, weighted_metrics_from_sorted_ties
+
+    # Exact 2-sample tie corner case: must yield AUC = 0.5, AP = 0.5.
+    y_tie = np.array([1, 0], dtype=np.int64)
+    s_tie = np.array([0.8, 0.8], dtype=np.float64)
+    w_tie = np.array([1.0, 1.0], dtype=np.float64)
+    _, ys, _, gs = _prepare_sorted_ties(s_tie, y_tie, np.array([0, 0]))
+    auc_t, ap_t, _ = weighted_metrics_from_sorted_ties(ys, w_tie, gs, 2.0, 1.0, 1.0)
+    assert abs(auc_t - 0.5) < 1e-12
+    assert abs(ap_t - 0.5) < 1e-12
+
+    rng = np.random.default_rng(2026)
+    for _ in range(25):
+        n = 120
+        # Force heavy discrete ties (only 8 distinct score levels).
+        scores = rng.choice([0.05, 0.1, 0.2, 0.35, 0.5, 0.65, 0.8, 0.95], size=n)
+        y = rng.integers(0, 2, size=n)
+        if y.sum() == 0 or y.sum() == n:
+            continue
+        days = rng.integers(0, 10, size=n)
+        dw = rng.integers(0, 4, size=10).astype(np.float64)
+        w = dw[days]
+        if (w * y).sum() == 0 or (w * (1 - y)).sum() == 0:
+            continue
+
+        order, ys, ds, gs = _prepare_sorted_ties(scores, y, days)
+        ws = dw[ds]
+        fast_auc, fast_ap, _ = weighted_metrics_from_sorted_ties(
+            ys, ws, gs, float(ws.sum()), float((ws * ys).sum()), float((ws * (1 - ys)).sum())
+        )
+        sk_auc = float(roc_auc_score(y, scores, sample_weight=w))
+        sk_ap = float(average_precision_score(y, scores, sample_weight=w))
+        assert abs(fast_auc - sk_auc) < 1e-12
+        assert abs(fast_ap - sk_ap) < 1e-12
+
+
+def test_a1_a2_causal_online_cdf_blend_invariance_and_avg_rank_ties():
+    """Causal CDF blend is strictly invariant to future scores; batch avg_rank handles ties properly."""
+    from online_decision_benchmark import avg_rank_normalize, causal_online_cdf_blend
+
+    # Average tie rank check.
+    np.testing.assert_allclose(avg_rank_normalize(np.array([0.2, 0.8, 0.8])), [1 / 3, 2.5 / 3, 2.5 / 3])
+
+    rng = np.random.default_rng(7)
+    days = np.repeat(np.arange(10), 20)
+    s1 = rng.uniform(0, 1, size=len(days))
+    s2 = rng.uniform(0, 1, size=len(days))
+    base = causal_online_cdf_blend(s1, s2, days, w_primary=0.75)
+
+    s1_mut = s1.copy()
+    s2_mut = s2.copy()
+    s1_mut[days >= 5] = 0.9999
+    s2_mut[days >= 5] = 0.0001
+    mutated = causal_online_cdf_blend(s1_mut, s2_mut, days, w_primary=0.75)
+    np.testing.assert_array_equal(base[days < 5], mutated[days < 5])
+
+
+def test_b1_freeze_labels_after_time_matches_live_within_delay_horizon():
+    """Inside [cutoff, cutoff + delay), History-Only (F2-H) and Live (F2-L) are bit-identical."""
+    cutoff = 10 * DAY
+    stream = pl.DataFrame({
+        ID: [1, 2, 3, 4],
+        TIME: [0, 20 * DAY, 35 * DAY, 55 * DAY],
+        "key": ["A", "A", "A", "A"],
+        "TransactionAmt": [10.0, 20.0, 30.0, 40.0],
+        "C13": [1.0, 1.0, 2.0, 3.0],
+        TARGET: [1, 1, 0, 1],
+    })
+    live = strict_online_entity_statistics(stream, ("key",), label_delay_days=30.0)
+    hist_only = strict_online_entity_statistics(
+        stream, ("key",), label_delay_days=30.0, freeze_labels_after_time=float(cutoff)
+    )
+    # Rows 0, 1, 2 (t <= 35d, before tx2@20d + 30d = 50d matures) must be bit-identical!
+    np.testing.assert_array_equal(
+        live.head(3).select(ONLINE_FEATURES + DELAYED_LABEL_FEATURES).to_numpy(),
+        hist_only.head(3).select(ONLINE_FEATURES + DELAYED_LABEL_FEATURES).to_numpy(),
+    )
+    # At row 3 (t = 55d > 20d + 30d): live observes tx2's label (2 labels), hist_only stays frozen at 1!
+    assert live["online_delayed_label_count"][3] == 2.0
+    assert hist_only["online_delayed_label_count"][3] == 1.0
+
+

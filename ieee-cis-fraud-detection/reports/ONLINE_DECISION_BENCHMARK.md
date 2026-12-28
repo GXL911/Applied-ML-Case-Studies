@@ -1,74 +1,87 @@
-# IEEE-CIS Clean-Room Online-vs-Batch (`F0–F3`) & Review-Budget Benchmark
+# IEEE-CIS Clean-Room Online-vs-Batch (`F0–F3`), History-vs-Live (`B1`), State Ablation (`B4`) & Review-Budget Benchmark
 
 **Clean-room execution from official raw Kaggle CSVs (`train_transaction.csv`, `train_identity.csv`) with zero dependency on legacy local caches.**
-Full machine-readable receipt: [`online_decision_benchmark.json`](online_decision_benchmark.json) · Runner: [`online_decision_benchmark.py`](../online_decision_benchmark.py)
+Full machine-readable receipt (incl. source CSV SHA-256s, library versions, prediction SHA-256 digests, and 1,000-replicate 1-day & 3-day moving-block CIs): [`online_decision_benchmark.json`](online_decision_benchmark.json) · Runner: [`online_decision_benchmark.py`](../online_decision_benchmark.py)
 
 ---
 
-## 1. Clean-Room Verification Against Archived Controls
+## 1. Exact Clean-Room Parity Across All 8 Archived Controls (`E031`, `E039`, `E040`, `E042`)
 
-Rebuilding `F3_competition_batch` from raw CSVs reproduced all six archived controls in [`e040_residual_results.json`](e040_residual_results.json) to **6 decimal places** (and exact integer `W` Top-1% fraud hits):
+Rebuilding `F3_competition_batch` from raw CSVs reproduced **all 8 archived controls** in [`e040_residual_results.json`](e040_residual_results.json) (including `e042_original_batch` = `0.75 * avg_rank(E040) + 0.25 * avg_rank(E039)`) to **6 decimal places and exact integer `W` Top-1% fraud hits**:
 
-| Window | `E031` AUC / W-AP / W Top-1% | `E039` AUC / W-AP / W Top-1% | `E040` AUC / W-AP / W Top-1% |
-| :--- | :---: | :---: | :---: |
-| `long84` (84d, `243,181` rows) | `0.879725` / `0.1588` / `569` | `0.885111` / `0.1660` / `585` | `0.889960` / `0.1610` / `550` |
-| `w3` (28d, `78,544` rows) | `0.905214` / `0.2474` / `244` | `0.909297` / `0.2744` / `264` | `0.910607` / `0.2275` / `235` |
+| Window *(Note: `w3` is the final 28d of `long84`)* | `E031` AUC / W Top-1% | `E039` AUC / W Top-1% | `E040` AUC / W Top-1% | `E042_original_batch` AUC / W Top-1% |
+| :--- | :---: | :---: | :---: | :---: |
+| `long84` (84d, `243,181` val rows, `8,897` frauds) | `0.879725` / `569` | `0.885111` / `585` | `0.889960` / `550` | **`0.892696`** / **`562`** |
+| `w3` (28d, `78,544` val rows, `2,774` frauds) | `0.905214` / `244` | `0.909297` / `264` | `0.910607` / `235` | **`0.913259`** / **`248`** |
 
 ---
 
-## 2. Information-Availability Protocols (`F0–F3`)
+## 2. Information-Availability Protocols (`F0–F3`) & Causal Blends
 
-| Protocol | Information Available at Decision Time `t` | Deployment Meaning |
+| Protocol | Information Available at Decision Time `t` | Scope & Caveats |
 | :--- | :--- | :--- |
-| **`F0_frozen_history`** | Static entity snapshot frozen at training cutoff | Zero-state static batch deployment |
-| **`F1_strict_online`** | Strictly causal streaming `X_{1:t}` (`t' < t`, no same-second or future lookahead) | Real-time unlabeled transaction scoring |
-| **`F2_delayed_30d`** | `F1` + causal delayed fraud labels maturing strictly at `t_i + 30d <= t` | Production chargeback feedback (30-day lag) |
-| **`F2_delayed_7d`** | `F1` + causal delayed fraud labels maturing strictly at `t_i + 7d <= t` | Fast investigator/dispute feedback (7-day lag) |
-| **`F3_competition_batch`** | Full unlabeled train + eval batch (`feature_labels("batch")`) | Kaggle offline benchmark (non-causal) |
+| **`F0_frozen_history`** | Static entity snapshot frozen at training cutoff (`fit` only) | Strictly causal static deployment |
+| **`F1_strict_online`** | Strictly causal streaming `X_{1:t}` (`t' < t`, pending same-second buffer) | Strictly causal unlabeled streaming |
+| **`F2_delayed_30d` / `F2_delayed_7d`** | `F1` + simulated complete delayed labels maturing strictly at `t_i + d <= t` | Controlled simulation (`P(label)=1`, fixed delay `d`; ignores selective labels) |
+| **`F3_competition_batch`** | Full unlabeled train + eval batch (`feature_labels("batch")`) | Non-causal Kaggle competition convention |
+
+* **Causal vs. Batch Blends (`A1/A2`)**: `e042_original_batch` is restricted strictly to `F3_competition_batch`. Online protocols evaluate strictly causal `blend75_online_prob` (`0.75*p40 + 0.25*p39`) and `blend75_online_cdf` (prior-day `< d` empirical CDF); fixed probability blending outperformed expanding CDF blending across every online setting (`long84 F1: 0.886144 vs 0.879374`; `w3 F1: 0.905241 vs 0.889611`).
 
 ---
 
-## 3. Main Empirical Findings
+## 3. Core Findings (1,000-Replicate Tie-Aware Bootstrap, 1-Day Cluster & 3-Day Moving Block)
 
-### Finding A — Removing Competition Lookahead (`F3 → F1`) Reverses the `w3` Winner
+### Finding A (`A6`) — Batch-Dependence Interaction `I` Is Strictly Significant on `w3`
 
-On `w3` (`78,544` transactions), `E039` and `E040` beat `E031` under `F3` (Batch), but **lose to `E031` under `F1` (Strict Online)** on overall AUC, overall AP, `W`-group AP, Amount Recall, and `W` Top-1% hits:
+On `w3`, switching from `F3` (Batch) to `F1` (Strict Online) flips the single-model point-estimate winner from `E040` (`0.910607`) to `E031` (`0.902922 > 0.901741`). While the standalone online gap `E040 − E031 = −0.001181` crosses zero (`1d CI [−0.007445, +0.004507]`), the **4-way batch-dependence interaction** `I = (M(E040, F3) − M(E031, F3)) − (M(E040, F1) − M(E031, F1))` is **strictly positive under both 1-day cluster and 3-day moving-block CIs**:
 
-| Window & Protocol | `E031` (AUC / W-AP / W Top-1%) | `E039` (AUC / W-AP / W Top-1%) | `E040` (AUC / W-AP / W Top-1%) | `E042` Rank Blend (AUC / W-AP / W Top-1%) |
+| `w3` Interaction Test | `I_AUC` | 1-Day Cluster 95% CI | 3-Day Moving-Block 95% CI | `I_AP` (3-Day CI) |
 | :--- | :---: | :---: | :---: | :---: |
-| **`long84` · `F0` Frozen** | `0.873845` / `0.1382` / `512` | `0.878578` / `0.1310` / `460` | `0.888123` / `0.1369` / `489` | `0.888893` / `0.1381` / `490` |
-| **`long84` · `F1` Strict Online** | `0.870761` / `0.1308` / `495` | `0.874498` / `0.1249` / `444` | `0.882782` / `0.1317` / `493` | `0.884048` / `0.1325` / `475` |
-| **`long84` · `F3` Batch** | `0.879725` / `0.1588` / `569` | `0.885111` / `0.1660` / `585` | `0.889960` / `0.1610` / `550` | `0.892636` / `0.1694` / `564` |
-| **`long84` · `F2` Delayed 30d** | `0.911583` / `0.3685` / `1126` | `0.916678` / `0.3742` / `1114` | `0.922674` / `0.3985` / `1173` | `0.922890` / `0.3966` / `1160` |
-| **`long84` · `F2` Delayed 7d** | `0.938193` / `0.5362` / `1580` | `0.941583` / `0.5408` / `1572` | `0.943711` / `0.5529` / `1584` | `0.944794` / `0.5525` / `1586` |
-| **`w3` · `F0` Frozen** | **`0.903260`** / **`0.2229`** / **`232`** | `0.902001` / `0.2110` / `224` | `0.902533` / `0.2040` / `210` | `0.906422` / `0.2164` / `219` |
-| **`w3` · `F1` Strict Online** | **`0.902922`** / **`0.2118`** / **`229`** | `0.901209` / `0.2061` / `222` | `0.901741` / `0.1981` / `200` | `0.905703` / `0.2104` / `204` |
-| **`w3` · `F3` Batch** | `0.905214` / `0.2474` / `244` | `0.909297` / `0.2744` / `264` | `0.910607` / `0.2275` / `235` | `0.913795` / `0.2677` / `252` |
-| **`w3` · `F2` Delayed 30d** | `0.921025` / `0.4215` / `362` | `0.922923` / `0.4259` / `364` | `0.926284` / `0.4367` / `378` | `0.926914` / `0.4365` / `377` |
-| **`w3` · `F2` Delayed 7d** | `0.936776` / `0.5089` / `442` | `0.938974` / `0.5153` / `448` | `0.942257` / `0.5232` / `451` | `0.942370` / `0.5245` / `454` |
+| **`E040` vs `E031` (`F3` vs `F1`)** | **`+0.006573`** | `[+0.001936, +0.012810]` | **`[+0.002492, +0.012585]`** | `+0.009828` `[+0.000354, +0.021354]` |
+| **`E039` vs `E031` (`F3` vs `F1`)** | **`+0.005795`** | `[+0.000418, +0.012661]` | **`[+0.000661, +0.013234]`** | `+0.014711` `[+0.007284, +0.022278]` |
 
-### Finding B — Paired Day-Block Bootstrap 95% CIs (500 Replicates, `E040`)
+This confirms that `E040` and `E039` rely statistically significantly more on non-causal complete-batch lookahead than `E031` on `w3`.
 
-| Paired Comparison (`E040`, All Transactions) | `long84` ΔAUC `[95% CI]` | `long84` ΔAP `[95% CI]` | `w3` ΔAUC `[95% CI]` | `w3` ΔAP `[95% CI]` |
-| :--- | :---: | :---: | :---: | :---: |
-| **Batch Lookahead (`F3 − F1`)** | **`+0.007177`** `[+0.004967, +0.009553]` | **`+0.015085`** `[+0.011268, +0.018409]` | **`+0.008866`** `[+0.005254, +0.013653]` | **`+0.019433`** `[+0.012613, +0.027499]` |
-| **Unlabeled Online Drift (`F1 − F0`)** | **`−0.005341`** `[−0.006537, −0.004191]` | **`−0.002794`** `[−0.003882, −0.001680]` | `−0.000792` `[−0.001726, +0.000054]` | `−0.001483` `[−0.003117, +0.000167]` |
-| **30-Day Delayed Feedback (`F2_30d − F1`)** | **`+0.039892`** `[+0.036154, +0.044562]` | **`+0.098285`** `[+0.087901, +0.109836]` | **`+0.024543`** `[+0.020042, +0.029584]` | **`+0.087739`** `[+0.073450, +0.102101]` |
-| **7-Day Delayed Feedback (`F2_7d − F1`)** | **`+0.060929`** `[+0.055651, +0.067302]` | **`+0.170774`** `[+0.153911, +0.188382]` | **`+0.040516`** `[+0.033603, +0.047166]` | **`+0.138751`** `[+0.122146, +0.155636]` |
+### Finding B (`B1`) — Decomposing `F2` Into Historical Supervision (`Δ_history`) vs. Live Feedback (`Δ_live`)
 
-### Finding C — Naive Unlabeled Streaming (`F1`) Underperforms Frozen History (`F0`) Over 84 Days
+Evaluating the **exact same trained `F2` LightGBM booster** with validation-period labels frozen (`F2-H`, `freeze_labels_after_time = start - GAP`) vs. live (`F2-L`) separates historical supervised entity features from true validation-period feedback:
 
-On `long84`, updating unbounded cumulative unlabeled entity counts online (`F1`) degraded AUC across all three models (`E031 −0.003084`, `E039 −0.004080`, `E040 −0.005341`, all 95% CIs strictly below zero). Unbounded cumulative counters drift outside training-cutoff support over multi-month horizons unless bounded/windowed or paired with delayed fraud labels (`F2`).
+| Window & Protocol (`E040`) | `F2-H` AUC (`W-AP`) | `F2-L` AUC (`W-AP`) | `Δ_history = H − F1` `[95% CI]` | `Δ_live = L − H` `[95% CI]` | Max `\|L − H\|` |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **`long84` · `F2_delayed_7d`** | `0.914535` (`0.3570`) | `0.943711` (`0.5529`) | **`+0.031753`** `[+0.028486, +0.035388]` | **`+0.029176`** `[+0.025061, +0.033790]` | `0.98` |
+| **`long84` · `F2_delayed_30d`** | `0.911725` (`0.3393`) | `0.922674` (`0.3985`) | **`+0.028943`** `[+0.025787, +0.032369]` | **`+0.010949`** `[+0.008270, +0.014040]` | `0.91` |
+| **`w3` · `F2_delayed_7d`** | `0.928560` (`0.4408`) | `0.942257` (`0.5232`) | **`+0.026819`** `[+0.021048, +0.033517]` | **`+0.013696`** `[+0.009231, +0.018413]` | `0.98` |
+| **`w3` · `F2_delayed_30d` *(Negative Control)*** | `0.926284` (`0.4367`) | `0.926284` (`0.4367`) | **`+0.024543`** `[+0.020030, +0.029358]` | **`+0.000000`** `[0.0, 0.0]` | **`0.0`** |
 
-### Finding D — Operational Review Constraints (Window Top-1% vs. Daily Batch vs. Real-Time Causal Threshold)
+* **Mathematical negative control passed**: On 28-day `w3` under 30-day label delay, `F2-H30` and `F2-L30` are **bit-for-bit identical (`max_abs_diff = 0.0`)**.
+* **Temporal turn-on (`long84` `F2-7d`)**: `Δ_live` is exactly **`+0.0000`** on Days 1–7, then rises monotonically across Days 8–30 (`+0.0165`), Days 31–60 (`+0.0366`), and Days 61–84 (`+0.0442`).
 
-Evaluating `E040` at a 1% target review budget on **All Transactions**:
+### Finding C (`B4`) — Why `F1` Underperforms `F0` on `long84`: Systemic 5-Feature Drift, Not One Counter
 
-| Window & Protocol | Window Top-1% TP / Amount Recall | Daily 1% Batch TP / Precision | Real-Time 7d-Quantile Precision / Flag Rate |
+Swapping individual entity statistics from frozen (`F0`) to online-updated (`F1`) on the same trained `E040` booster over `long84` shows that **all 5 unlabeled statistics individually degraded AUC**:
+
+| Ablation (`long84`, `E040` trained on `F1`) | All AUC | `Δ` vs `U0` (All Frozen) | `W-AP` |
 | :--- | :---: | :---: | :---: |
-| `long84` · `F1_strict_online` | `2,187` / `14.2%` | `2,040` (`−6.7%`) / `83.9%` | `86.7%` @ `1.08%` |
-| `long84` · `F2_delayed_7d` | **`2,360`** / **`23.5%`** | **`2,336`** / **`96.1%`** | **`96.3%`** @ `1.07%` |
-| `w3` · `F1_strict_online` | `683` / `15.9%` | `650` (`−4.8%`) / `82.8%` | `83.5%` @ `1.03%` |
-| `w3` · `F2_delayed_7d` | **`746`** / **`23.3%`** | **`727`** / **`92.6%`** | **`93.9%`** @ `1.06%` |
+| `U0_all_frozen` | `0.888123` | `+0.000000` | `0.1369` |
+| `U1_only_event_count` | `0.886936` | `−0.001187` | `0.1352` |
+| `U2_only_previous_days` | `0.887629` | `−0.000495` | `0.1366` |
+| `U3_only_amount_mean` | `0.886948` | `−0.001175` | `0.1359` |
+| `U4_only_amount_std` | `0.887381` | `−0.000742` | `0.1355` |
+| `U5_only_c13_distinct` | `0.887351` | `−0.000773` | `0.1359` |
+| `U7_online_except_event_count` | `0.884350` | `−0.003774` | `0.1330` |
+| `U6_all_online` | `0.882782` | **`−0.005341`** | `0.1317` |
 
-*(Full 7-point `0.1%–10.0%` curves for every window, protocol, and recipe on both All and `ProductCD=W` are archived in [`online_decision_benchmark.json`](online_decision_benchmark.json).)*
+Notice also that overall Top-1% hits stayed unchanged (`2,187` vs `2,187`, `ΔTP@1% = 0`), meaning the unlabeled-state drift penalized mid-range ranking rather than the top 1% head.
+
+### Finding D (`A8`) — Fixed-Budget Daily Review & Calibrated Real-Time Thresholds (`long84`, `E040`)
+
+Holding the **daily 1% review budget strictly identical (`2,432` reviewed transactions across 84 days)**:
+
+| Mode (`long84`, `E040`) | Reviewed / Flagged | Fraud Hits (TP) | False Positives (FP) | Precision | Recall | Amount Recall |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Daily 1% Batch · `F1` Strict Online** | `2,432` (84d) | `2,040` | `392` | `83.88%` | `22.93%` | `13.22%` |
+| **Daily 1% Batch · `F2` Delayed 7d *(sim.)*** | `2,432` (84d) | **`2,336`** (`+296` / **`+14.5%`**) | **`96`** (**`−75.5%`**) | **`96.05%`** | **`26.26%`** | **`23.39%`** (**`+77.0%`** rel.) |
+| **Real-Time 7d-Quantile · `F1` Strict Online** | `2,591` (`1.08%`, 83d) | `2,246` | `345` | `86.68%` | `25.55%` | `14.52%` |
+| **Real-Time 7d-Quantile · `F2` Delayed 7d *(sim.)*** | `2,559` (`1.07%`, 83d) | **`2,464`** | **`95`** | **`96.29%`** | **`28.03%`** | **`24.48%`** |
+
+*(Caveat: `F2` assumes complete simulated label arrival after a fixed lag `d`, and captured fraud dollar volume is not identical to net prevented financial loss after review costs and chargeback recovery.)*

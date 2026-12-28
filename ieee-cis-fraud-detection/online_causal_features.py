@@ -4,11 +4,14 @@ Implements F1 (Strict Online: X_{1:t}) and F2 (Delayed Feedback: X_{1:t}, Y_{i: 
 semantics so streaming transaction features satisfy future-information invariance:
 modifying, appending, or mutating any row strictly after time `t` never alters
 predictions or features computed at or before time `t`.
+
+Same-second transactions split across consecutive streaming chunks are held in a
+pending timestamp buffer and committed ONLY once a strictly later timestamp arrives
+(or ``flush()`` is called explicitly), ensuring chunk-boundary invariance even when
+a chunk boundary falls inside a same-second tie.
 """
 from __future__ import annotations
 
-from collections import defaultdict
-from copy import deepcopy
 from dataclasses import dataclass
 import heapq
 import math
@@ -56,12 +59,14 @@ class StrictOnlineEntityTracker:
     Invariants enforced by construction:
       1. Strict temporal causality: features at timestamp `t` depend ONLY on
          events with strictly earlier timestamps `t' < t` (same-second ties
-         never leak into one another regardless of row order).
+         never leak into one another—even when split across consecutive chunks).
       2. Delayed-feedback safety (optional): labels `Y_i` emitted at `t_i` enter
-         entity state ONLY when `t_i + label_delay_seconds <= t`.
+         entity state ONLY when `t_i + label_delay_seconds <= t`. If
+         ``freeze_labels_after_time`` is set, labels with ``t_i > cutoff`` are
+         never enqueued (enabling controlled History-Only vs. Live-Feedback ablations).
       3. Chunk & snapshot invariance: processing a sorted stream 1-by-1, in
-         arbitrary chunks, or across JSON snapshot/restore produces identical
-         outputs.
+         arbitrary chunks (including mid-second splits), or across JSON
+         snapshot/restore produces bit-identical outputs.
     """
 
     def __init__(
@@ -69,6 +74,7 @@ class StrictOnlineEntityTracker:
         keys: tuple[str, ...],
         *,
         label_delay_days: float | None = None,
+        freeze_labels_after_time: float | None = None,
     ) -> None:
         if not keys:
             raise ValueError("keys must be a non-empty tuple of column names")
@@ -76,9 +82,44 @@ class StrictOnlineEntityTracker:
             raise ValueError("label_delay_days must be non-negative")
         self.keys = tuple(keys)
         self.label_delay_seconds = None if label_delay_days is None else float(label_delay_days) * DAY
+        self.freeze_labels_after_time = (
+            None if freeze_labels_after_time is None else float(freeze_labels_after_time)
+        )
         self._state: dict[tuple[Any, ...], _EntityBucket] = {}
         self._pending_labels: list[tuple[float, tuple[Any, ...], int]] = []
-        self._last_committed_time: float | None = None
+        self._last_seen_time: float | None = None
+        self._pending_time: float | None = None
+        self._pending_updates: list[tuple[tuple[Any, ...], float | None, float | None, int | None]] = []
+
+    def _commit_pending_second(self) -> None:
+        """Commit buffered updates for ``self._pending_time`` into strictly-past state."""
+        if self._pending_time is None:
+            return
+        t_float = self._pending_time
+        include_labels = self.label_delay_seconds is not None
+        for key_tuple, amt, c13, lbl in self._pending_updates:
+            bucket = self._state.setdefault(key_tuple, _EntityBucket())
+            bucket.events += 1
+            bucket.last_time = t_float
+            if amt is not None:
+                bucket.amount_n += 1
+                bucket.amount_sum += amt
+                bucket.amount_sq += amt * amt
+            if c13 is not None:
+                bucket.c13_seen.add(c13)
+            if include_labels and lbl is not None:
+                if self.freeze_labels_after_time is None or t_float <= self.freeze_labels_after_time:
+                    assert self.label_delay_seconds is not None
+                    heapq.heappush(
+                        self._pending_labels,
+                        (t_float + self.label_delay_seconds, key_tuple, lbl),
+                    )
+        self._pending_updates.clear()
+        self._pending_time = None
+
+    def flush(self) -> None:
+        """Explicitly commit the final buffered timestamp (call only after stream end)."""
+        self._commit_pending_second()
 
     def _release_mature_labels(self, current_time: float) -> None:
         while self._pending_labels and self._pending_labels[0][0] <= current_time:
@@ -141,11 +182,11 @@ class StrictOnlineEntityTracker:
         min_time = ordered[TIME].drop_nulls().min()
         if (
             min_time is not None
-            and self._last_committed_time is not None
-            and float(min_time) < self._last_committed_time
+            and self._last_seen_time is not None
+            and float(min_time) < self._last_seen_time
         ):
             raise ValueError(
-                f"Out-of-order batch timestamp {min_time} < last committed {self._last_committed_time}"
+                f"Out-of-order batch timestamp {min_time} < last seen {self._last_seen_time}"
             )
 
         rows = ordered.to_dicts()
@@ -155,18 +196,20 @@ class StrictOnlineEntityTracker:
         n_rows = len(rows)
         while idx < n_rows:
             t_val = rows[idx][TIME]
-            # Group all same-second rows so ties never leak into one another.
             end = idx + 1
             while end < n_rows and rows[end][TIME] == t_val:
                 end += 1
 
             if t_val is not None:
                 t_float = float(t_val)
+                # Commit any earlier buffered timestamp strictly before querying t_float.
+                if self._pending_time is not None and t_float > self._pending_time:
+                    self._commit_pending_second()
+
                 if include_labels:
                     self._release_mature_labels(t_float)
 
-                # Phase 1: Query pre-existing strictly-past state for every row at timestamp t.
-                valid_updates: list[tuple[tuple[Any, ...], float | None, float | None, int | None]] = []
+                # Phase 1: Query strictly-past state (t' < t_float) for every row at t_float.
                 for pos in range(idx, end):
                     row = rows[pos]
                     key_tuple = tuple(row[k] for k in self.keys)
@@ -184,26 +227,11 @@ class StrictOnlineEntityTracker:
                     c13_raw = row["C13"]
                     c13 = float(c13_raw) if c13_raw is not None and math.isfinite(float(c13_raw)) else None
                     lbl = int(row[TARGET]) if has_target and row[TARGET] is not None else None
-                    valid_updates.append((key_tuple, amt, c13, lbl))
+                    # Phase 2: Buffer updates for t_float; committed only once t' > t_float arrives.
+                    self._pending_updates.append((key_tuple, amt, c13, lbl))
 
-                # Phase 2: Commit all rows at timestamp t into state for strictly later timestamps.
-                for key_tuple, amt, c13, lbl in valid_updates:
-                    bucket = self._state.setdefault(key_tuple, _EntityBucket())
-                    bucket.events += 1
-                    bucket.last_time = t_float
-                    if amt is not None:
-                        bucket.amount_n += 1
-                        bucket.amount_sum += amt
-                        bucket.amount_sq += amt * amt
-                    if c13 is not None:
-                        bucket.c13_seen.add(c13)
-                    if include_labels and lbl is not None:
-                        assert self.label_delay_seconds is not None
-                        heapq.heappush(
-                            self._pending_labels,
-                            (t_float + self.label_delay_seconds, key_tuple, lbl),
-                        )
-                self._last_committed_time = t_float
+                self._pending_time = t_float
+                self._last_seen_time = t_float
 
             idx = end
 
@@ -214,11 +242,17 @@ class StrictOnlineEntityTracker:
         })
 
     def snapshot(self) -> dict[str, Any]:
-        """Serialize tracker state into JSON-compatible primitives for exact checkpoint/restore."""
+        """Serialize tracker state (including pending same-second buffer) for exact restore."""
         return {
             "keys": list(self.keys),
             "label_delay_seconds": self.label_delay_seconds,
-            "last_committed_time": self._last_committed_time,
+            "freeze_labels_after_time": self.freeze_labels_after_time,
+            "last_seen_time": self._last_seen_time,
+            "pending_time": self._pending_time,
+            "pending_updates": [
+                [list(k), amt, c13, lbl]
+                for k, amt, c13, lbl in self._pending_updates
+            ],
             "state": [
                 {
                     "key": list(k),
@@ -245,8 +279,14 @@ class StrictOnlineEntityTracker:
         tracker = cls(
             tuple(data["keys"]),
             label_delay_days=None if delay_sec is None else float(delay_sec) / DAY,
+            freeze_labels_after_time=data.get("freeze_labels_after_time"),
         )
-        tracker._last_committed_time = data["last_committed_time"]
+        tracker._last_seen_time = data.get("last_seen_time", data.get("last_committed_time"))
+        tracker._pending_time = data.get("pending_time")
+        tracker._pending_updates = [
+            (tuple(k), amt, c13, lbl)
+            for k, amt, c13, lbl in data.get("pending_updates", [])
+        ]
         for item in data["state"]:
             key_tuple = tuple(item["key"])
             tracker._state[key_tuple] = _EntityBucket(
@@ -272,7 +312,12 @@ def strict_online_entity_statistics(
     keys: tuple[str, ...],
     *,
     label_delay_days: float | None = None,
+    freeze_labels_after_time: float | None = None,
 ) -> pl.DataFrame:
     """Compute strictly causal F1 (online) / F2 (delayed-feedback) features for a full stream."""
-    tracker = StrictOnlineEntityTracker(keys, label_delay_days=label_delay_days)
+    tracker = StrictOnlineEntityTracker(
+        keys,
+        label_delay_days=label_delay_days,
+        freeze_labels_after_time=freeze_labels_after_time,
+    )
     return tracker.process_batch(stream)
