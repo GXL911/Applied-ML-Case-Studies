@@ -120,7 +120,7 @@ def test_ieee_cis_clean_room_online_decision_benchmark_matches_archived_controls
     ):
         assert b4[u_key]["delta_vs_U0_auc"] < 0.0
 
-    # 5. Fixed 2,432 daily reviews on long84: F2-7d reduces false positives 392 -> 96 (-75.5%).
+    # 5. Daily 1% (2,432 total over 84 days) on long84: F2-7d reduces false positives 392 -> 96 (-75.5%).
     l84_res = bench["windows"]["long84"]["results"]
     f1_db = l84_res["F1_strict_online"]["e040"]["all"]["operational_review_1pct"]["daily_batch"]
     f2_db = l84_res["F2_delayed_7d"]["e040"]["all"]["operational_review_1pct"]["daily_batch"]
@@ -158,3 +158,40 @@ def test_readme_contains_verified_figures_and_zero_broken_local_links():
         if not (ROOT / href).exists():
             broken.append(href)
     assert broken == [], f"Broken local links in README.md: {broken}"
+
+
+def test_review_claims_match_scope_and_budget():
+    windows = _load_json(
+        "ieee-cis-fraud-detection/reports/online_decision_benchmark.json"
+    )["windows"]
+    page = (ROOT / "README.md").read_text(encoding="utf-8")
+    totals = []
+    recalls = []
+    for mode in ("F1_strict_online", "F2_delayed_7d"):
+        data = windows["long84"]["results"][mode]["e040"]["all"]
+        daily = data["operational_review_1pct"]["daily_batch"]
+        recalls.append(daily["amount_recall"])
+        totals.append((daily["total_reviewed"], daily["days"]))
+        assert daily["true_positives"] + daily["false_positives"] == daily["total_reviewed"]
+    assert f"{recalls[0]:.2%} to {recalls[1]:.2%}" in page
+    assert totals == [(2432, 84), (2432, 84)]
+    assert "`2,432` total across 84 days" in page
+    assert "`2,432` daily reviews" not in page
+    assert "separate **AUC** decomposition" in page
+    low = []
+    amounts = []
+    for model in ("e039", "e040"):
+        w = windows["w3"]["results"]["F3_competition_batch"][model]["product_w"]
+        curve = {r["k"]: r for r in w["review_budget_curve"]}
+        row = curve[610]
+        assert row["q"] == 0.01
+        amounts.append(row["fraud_amount_caught"])
+        expected = (
+            f"| {model.upper()} | {w['roc_auc']:.6f} | 610 | "
+            f"{row['true_positives']} | {row['fraud_amount_caught']:,.2f} |"
+        )
+        assert expected in page
+        low.append(curve[61])
+    assert f"{amounts[1] - amounts[0]:,.2f} more" in page
+    for metric in ("true_positives", "fraud_amount_caught"):
+        assert low[1][metric] < low[0][metric]

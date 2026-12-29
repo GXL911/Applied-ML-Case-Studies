@@ -7,7 +7,7 @@ Instead of leaderboard chasing, each case study investigates a concrete decision
 | Case Study | Core Research Question | Key Archived Finding (Verified by CI against JSON Receipts) |
 | :--- | :--- | :--- |
 | **[Home Credit Default Risk](home-credit-default-risk/README.md)** | *How do controlled statistical gates separate real signal from noise?* | Locked P5 Holdout (`61,503` rows, DeLong `p = 0.083871`) rejected a `+0.000905` blend and selected **`E015`** (`Private 0.78621`); subsequent feature work (`E039`) reached **`OOF 0.788632` / `Private 0.79164`** without reopening P5 |
-| **[IEEE-CIS Fraud Detection](ieee-cis-fraud-detection/README.md)** | *When does more information help — and when does it hurt — under temporal drift and fixed review budgets?* | **(1) High-Cardinality Drift**: Dropping raw `card1` alone explained **`93.76%`** (`+0.018715 / +0.019960`) of the gain; adding frequency added `+0.001245` (zero-crossing 95% CI in 4/4 windows).<br>**(2) Information Availability & Batch Dependence (`F0–F3`)**: On `w3`, removing batch lookahead (`F3 → F1`) flips the single-model point estimate from `E040` to `E031` (`0.902922 > 0.901741`) with a statistically significant 4-way batch-dependence interaction **`I = +0.006573`** (`3d block CI [+0.002492, +0.012585]`). Under fixed `2,432` daily reviews on `long84`, simulated 7-day label feedback (`F2`) cuts false positives by **`−75.5%`** (`392 → 96`) and lifts Fraud Amount Recall **`+77.0%`** (`13.22% → 23.39%`), decomposing nearly evenly into historical supervision (`Δ_history = +0.031753`) and live feedback (`Δ_live = +0.029176`).<br>**(3) AUC vs. Top-1% Review Conflict**: On `w3` (`ProductCD=W`, 610 reviews), `E040` beat `E039` by `+0.001310` AUC yet caught **29 fewer frauds (`235` vs. `264`, `-10.98%`)** |
+| **[IEEE-CIS Fraud Detection](ieee-cis-fraud-detection/README.md)** | *When does more information help — and when does it hurt — under temporal drift and fixed review budgets?* | **(1) High-Cardinality Drift**: Dropping raw `card1` alone explained **`93.76%`** (`+0.018715 / +0.019960`) of the gain; adding frequency added `+0.001245` (zero-crossing 95% CI in 4/4 windows).<br>**(2) Information Availability & Batch Dependence (`F0–F3`)**: On `w3`, removing batch lookahead (`F3 → F1`) flips the single-model point estimate from `E040` to `E031` (`0.902922 > 0.901741`) with a statistically significant 4-way batch-dependence interaction **`I = +0.006573`** (`3d block CI [+0.002492, +0.012585]`). On `long84`, rank E040 scores at day end and review the top 1% each day (`2,432` total across 84 days). With simulated complete 7-day feedback, false positives fall from 392 to 96 and amount recall rises from 13.22% to 23.39%. The separate **AUC** decomposition attributes `+0.031753` to historical supervision and `+0.029176` to live feedback.<br>**(3) AUC vs. Top-1% Review Conflict**: On `w3` (F3, ProductCD=W), E040 had higher W AUC than E039 but caught **29 fewer frauds (235 vs. 264)** at 610 reviews, covering **19,021.97 more** in labeled fraud amount |
 | **[M5 Forecasting — Accuracy](m5-forecasting-accuracy/README.md)** | *Why can frozen historical backtests select the wrong future model?* | Frozen dev promotion gate (`min primary gain = 0.005`) rejected `728d` (`primary_mean_gain = 0.002651`, `advance: false`) and kept **`364d`** (`Private WRMSSE 0.59519`), yet `728d` achieved **`0.58589`** post-hoc on Private |
 
 > **Chinese Full Walkthroughs (中文完整复盘)**：
@@ -23,13 +23,13 @@ Instead of leaderboard chasing, each case study investigates a concrete decision
 
 Executed cleanly from official raw Kaggle CSVs with zero legacy cache dependencies ([full report](ieee-cis-fraud-detection/reports/ONLINE_DECISION_BENCHMARK.md) · [JSON receipt](ieee-cis-fraud-detection/reports/online_decision_benchmark.json)), reproducing all **8 archived `F3` controls** (`E031`, `E039`, `E040`, `E042_original_batch`) to **6 decimal places**:
 
-| Protocol (Information Available at Decision Time `t`) | `long84` `E040` AUC / `W-AP` / Daily-1% FP (`2,432` reviews) | `w3` `E031` vs `E040` AUC (`W` Top-1% Hits) | Key Verified Finding |
+| Protocol (Information Available at Decision Time `t`) | `long84` `E040` AUC / `W-AP` / Daily-1% FP (`2,432` total across 84 days) | `w3` `E031` vs `E040` AUC (`W` Top-1% Hits) | Key Verified Finding |
 | :--- | :---: | :---: | :--- |
 | **`F0` Frozen History** (static train-cutoff snapshot) | `0.888123` / `0.1369` / `391` FP | **`0.903260`** (`232`) vs `0.902533` (`210`) | Beats naive unlabeled streaming (`F1`) over 84d (`F1−F0 = −0.005341`); `B4` shows **all 5** unlabeled statistics individually degraded AUC |
-| **`F1` Strict Online** (causal streaming `X_{1:t}`, `t' < t`) | `0.882782` / `0.1317` / `392` FP | **`0.902922`** (`229`) vs `0.901741` (`200`) | Point-estimate flip to `E031`; 4-way interaction **`I = +0.006573`** (`3d CI [+0.002492, +0.012585]`) proves `E040` relies significantly more on batch lookahead |
+| **`F1` Strict Online** (causal streaming `X_{1:t}`, `t' < t`) | `0.882782` / `0.1317` / `392` FP | **`0.902922`** (`229`) vs `0.901741` (`200`) | Point-estimate flip to `E031`; 4-way interaction **`I = +0.006573`** (`3d CI [+0.002492, +0.012585]`) supports greater dependence on batch lookahead for `E040` in this window |
 | **`F3` Competition Batch** (unlabeled full batch, non-causal) | `0.889960` / `0.1610` / `384` FP | `0.905214` (`244`) vs **`0.910607`** (`235`) | Inflates `E040` by **`+0.0072` (`long84`) / `+0.0089` (`w3`)** over `F1` (`95% CI > 0`) |
 | **`F2` Delayed 30d *(sim.)*** (`t_i + 30d <= t`) | `0.922674` / `0.3985` / `233` FP | `0.921025` (`362`) vs **`0.926284`** (`378`) | On 28d `w3`, `F2-H30 == F2-L30` (`max diff = 0.0`) proves **`+0.024543` came 100% from historical training labels** |
-| **`F2` Delayed 7d *(sim.)*** (`t_i + 7d <= t`) | **`0.943711`** / **`0.5529`** / **`96` FP** (`−75.5%`) | `0.936776` (`442`) vs **`0.942257`** (`451`) | Splits into `Δ_history = +0.031753` + `Δ_live = +0.029176` (`long84`); under fixed `2,432` daily reviews, lifts Fraud Amount Recall **`+77.0%`** (`13.22% → 23.39%`) |
+| **`F2` Delayed 7d *(sim.)*** (`t_i + 7d <= t`) | **`0.943711`** / **`0.5529`** / **`96` FP** (`−75.5%`) | `0.936776` (`442`) vs **`0.942257`** (`451`) | AUC gain splits into `Δ_history = +0.031753` + `Δ_live = +0.029176` (`long84`); at 1% per day (`2,432` total across 84 days), lifts Fraud Amount Recall **`+77.0%`** (`13.22% → 23.39%`) |
 
 *(Note: `w3` is the final 28 days of `long84` with a later training cutoff; `F2` uses simulated complete label observation at fixed lag `d` rather than selective-label production feedback.)*
 
@@ -44,7 +44,21 @@ In [`E031_BOTTLENECK_RESULTS.md`](ieee-cis-fraud-detection/reports/E031_BOTTLENE
 | `W−1` cutoff (140 days) | `+0.007876` | `−0.000596` | `+0.007280` | `108.2%` |
 | `W1` cutoff (84 days) | **`+0.018715`** | `+0.001245` *(95% CI crosses 0)* | **`+0.019960`** | **`93.76%`** |
 
-### 3. Overall AUC vs. Finite Review-Budget Conflict (IEEE-CIS `W3`, Top-1% = 610 Reviews)
+### 3. Which review queue would you choose? (IEEE-CIS w3)
+
+On the same ProductCD=W subset, using F3 competition-batch scores and ranking the entire window, E040 has higher AUC but catches fewer cases at 610 reviews. It captures more fraud amount. The preferred model depends on the objective and budget.
+
+| Model | W AUC | Reviews | Fraud hits | Fraud amount captured |
+| --- | ---: | ---: | ---: | ---: |
+| E039 | 0.868318 | 610 | 264 | 67,236.60 |
+| E040 | 0.872741 | 610 | 235 | 86,258.57 |
+
+[Archived review curves](ieee-cis-fraud-detection/reports/online_decision_benchmark.json) · `windows.w3.results.F3_competition_batch → e039/e040 → product_w.review_budget_curve`.
+
+At 61 reviews E040 trails on both measures. These are descriptive, post-hoc rankings. The amounts are sums of TransactionAmt on labeled frauds, without recovery or cost assumptions. This window-level exercise is separate from the 84-day daily review simulation above.
+
+**Overall AUC and W-group metrics**
+
 
 From [`e040_residual_results.json`](ieee-cis-fraud-detection/reports/e040_residual_results.json), optimizing overall ROC-AUC diverged sharply from fraud capture inside a fixed 1% manual-review budget on `ProductCD=W`:
 
